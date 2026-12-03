@@ -63,6 +63,12 @@ A schedule is a call flow step that checks the current date and time and branche
 
 Do Not Disturb is a status a user activates to stop incoming calls from ringing their devices. Calls that arrive while DND is on are treated as unanswered and follow the no-answer path — typically forwarding to [voicemail](#voicemail) or another destination. DND can be toggled from [Voxbi Desktop](#voxbi-desktop), Voxbi Mobile, or a desk phone.
 
+### Call Forwarding
+
+Call forwarding redirects incoming calls from one [extension](#extension) to another destination — an internal extension, an external [phone number](#phone-number), or [voicemail](#voicemail). Forwarding rules can apply always, when busy, or when unanswered after a set number of seconds.
+
+> **See also:** User Forward
+
 ### Twinning (Fixed Mobile Convergence)
 
 > Also known as: **FMC (Fixed Mobile Convergence)**, **simultaneous ring**
@@ -75,7 +81,11 @@ Mobile twinning is [twinning](#twinning-fixed-mobile-convergence) applied specif
 
 ### Voicemail
 
-Voicemail records a caller's message when a call goes unanswered or is directed there by a call forwarding rule or call flow. The user receives the recording by email or can listen to it in [Voxbi Desktop](#voxbi-desktop) or Voxbi Mobile. Each [extension](#extension) can have its own voicemail box with a personal greeting.
+Voicemail records a caller's message when a call goes unanswered or is directed there by a [call forwarding](#call-forwarding) rule or call flow. The user receives the recording by email or can listen to it in [Voxbi Desktop](#voxbi-desktop) or Voxbi Mobile. Each [extension](#extension) can have its own voicemail box with a personal greeting.
+
+### Call Pickup
+
+Call pickup lets one user answer a call that is ringing on another [extension](#extension). A directed pickup targets a specific extension by number. A group pickup answers the first ringing call within a shared pickup group. Both work from any SIP device without physically going to the ringing phone.
 
 ### Call Recording
 
@@ -91,27 +101,57 @@ In the telecom context, a mobile number is a [phone number](#phone-number) from 
 
 > **See also:** FMC SIP Trunk
 
+### Integration
+
+An integration is a configured connection between Voxbi Cockpit and a third-party service. Once set up, data flows between the two systems automatically — for example, a CRM receives a log entry every time a call ends, or contacts from Microsoft 365 appear in the Voxbi directory. Each integration has its own setup page in Cockpit where you enter credentials, choose what to sync, and enable or disable the connection.
+
+### Microsoft Teams Integration
+
+The Microsoft Teams integration makes Teams the user-facing calling interface while Voxbi acts as the PBX underneath. Users make and receive business calls directly inside Teams without installing [Voxbi Desktop](#voxbi-desktop). All call flows, call queues, [schedules](#schedule-time-based-routing), and recording rules configured in Voxbi Cockpit still apply. The connection between Teams and Voxbi uses [Microsoft Teams Direct Routing](#microsoft-teams-direct-routing).
+
+### Microsoft Teams Direct Routing
+
+Direct Routing is the mechanism Microsoft provides for connecting an external PBX or carrier to Microsoft Teams. It uses a certified Session Border Controller (SBC) to carry calls between the Teams infrastructure and the Voxbi SIP trunk. Direct Routing is the alternative to Operator Connect: with Direct Routing you bring your own carrier and PBX; with Operator Connect, Microsoft manages the carrier relationship.
+
+> **See also:** Operator Connect, [Microsoft Teams Integration](#microsoft-teams-integration)
+
+### Time and Attendance
+
+Time and attendance is the practice of recording when employees start and end work, how long they take for breaks, and when they are absent. Organizations use this data to verify that actual working hours match contracted hours, calculate overtime, process payroll, and meet legal reporting requirements. [Tempus](#tempus) is the time and attendance module built into Voxbi.
+
 ### Clock In / Clock Out
 
 > Also known as: **punch in / punch out**, **time stamp**
 
 Clocking in records the moment an employee starts a work period. Clocking out records when it ends. Together these two actions are the foundation of every attendance calculation in [Tempus](#tempus). An employee can clock in and out using a physical badge reader, the Voxbi Mobile or [Voxbi Desktop](#voxbi-desktop) apps, or directly from Voxbi Cockpit.
 
+### Work Shift
+
+A work shift is a scheduled work period with a defined start time, end time, and expected break duration. Shifts are assigned to individual employees and tell [Tempus](#tempus) what hours the employee is expected to work on a given day. Actual attendance events are compared against the shift to identify overtime, early departures, or missed clock-ins.
+
+> **See also:** Work Schedule, [Overtime](#overtime)
+
 ### Absence
 
 An absence is any period when an employee is not working during their scheduled hours. Absences include annual leave, sick leave, public holidays, home office days, unpaid leave, and any other category defined by the organization. Each absence type has its own balance and approval rules in [Tempus](#tempus).
 
-> **See also:** Leave Request, Contract Hours
+> **See also:** [Leave Request](#leave-request), Contract Hours
+
+### Leave Request
+
+> Also known as: **absence request**, **holiday request**
+
+A leave request is an employee's formal application for a planned [absence](#absence). The employee submits it through Voxbi Cockpit or the Voxbi apps, specifying the absence type and dates. A manager then reviews the request and approves or rejects it in Cockpit. When approved, [Tempus](#tempus) deducts the days from the employee's balance and updates the team calendar.
 
 ### Overtime
 
-Overtime is the working time an employee accumulates beyond their contract hours or the hours defined in their work shift. [Tempus](#tempus) calculates overtime from the difference between the actual hours recorded in attendance events and the expected hours in the employee's schedule. Depending on company policy, overtime may be approved automatically, sent to a manager for review, or compensated as additional [leave](#absence).
+Overtime is the working time an employee accumulates beyond their contract hours or the hours defined in their [work shift](#work-shift). [Tempus](#tempus) calculates overtime from the difference between the actual hours recorded in attendance events and the expected hours in the employee's schedule. Depending on company policy, overtime may be approved automatically, sent to a manager for review, or compensated as additional [leave](#absence).
 
-> **See also:** Contract Hours, Work Shift
+> **See also:** Contract Hours, [Work Shift](#work-shift)
 
 ### Break
 
-A break is a pause within a work shift. Breaks can be scheduled, defined as part of the shift, or recorded by the employee by clocking out and back in during the day. [Tempus](#tempus) tracks break time separately from productive hours, so a break is not counted toward the employee's worked time for the shift.
+A break is a pause within a [work shift](#work-shift). Breaks can be scheduled, defined as part of the shift, or recorded by the employee by clocking out and back in during the day. [Tempus](#tempus) tracks break time separately from productive hours, so a break is not counted toward the employee's worked time for the shift.
 
 ### Onsite / Remote / Home Office
 
@@ -137,6 +177,16 @@ A log of your last inbound and outbound calls, shown in reverse chronological or
 
 > **See also:** Missed Call Notification
 
+### Favorites
+
+A list of contacts or [extensions](#extension) you have starred for quick access. Favorites appear near the top of the app so you can call or message your most-used contacts without searching the Directory.
+
+> **See also:** Favorite Contact, [Speed Dial](#speed-dial)
+
+### Speed Dial
+
+A one-tap shortcut assigned to a specific phone number or [extension](#extension). Where [Favorites](#favorites) surface contacts you use often, a Speed Dial fires the call immediately without an extra tap to open the contact.
+
 ### Mute
 
 Silences your microphone during an active call. The other party can no longer hear you, but the call stays connected. Your audio resumes when you unmute. Mute does not affect what you can hear.
@@ -145,7 +195,7 @@ Silences your microphone during an active call. The other party can no longer he
 
 ### Away
 
-A presence status that signals you are logged in but not at your desk. Calls still ring through unless you have also set Call Forwarding or [Do Not Disturb (DND)](#do-not-disturb-dnd). You can set Away manually, or the app may set it automatically after a period of inactivity, depending on your configuration.
+A presence status that signals you are logged in but not at your desk. Calls still ring through unless you have also set [Call Forwarding](#call-forwarding) or [Do Not Disturb (DND)](#do-not-disturb-dnd). You can set Away manually, or the app may set it automatically after a period of inactivity, depending on your configuration.
 
 ### Ringtone
 
@@ -179,17 +229,35 @@ Call history is the list of CDRs for a tenant, viewable in Voxbi Cockpit. You ca
 
 > **See also:** CDR (Call Detail Record), Analytics
 
+### Server
+
+A server is the physical or virtual machine that runs the PBX software for a tenant. In a standard deployment, one server handles all call processing, routing, and media for that tenant. In a high availability setup, two servers are configured so one can take over if the other fails.
+
+> **See also:** High Availability (HA), Failover
+
 ### Contact
 
-A contact is a phone book entry stored in Voxbi Cockpit. It holds a name, company, and one or more phone numbers. Contacts appear in the dial pad search of [Voxbi Desktop](#voxbi-desktop) and Voxbi Mobile and are used to display caller names on incoming calls. A contact can be global — visible to everyone in the organization — or personal, visible only to the user who created it.
+A contact is a phone book entry stored in Voxbi Cockpit. It holds a name, company, and one or more phone numbers. Contacts appear in the dial pad search of [Voxbi Desktop](#voxbi-desktop) and Voxbi Mobile and are used to display caller names on incoming calls. A contact can be [global](#global-contact) — visible to everyone in the organization — or personal, visible only to the user who created it.
 
-> **See also:** Global Contact, Personal Contact, Contact Group
+> **See also:** [Global Contact](#global-contact), Personal Contact, Contact Group
+
+### Global Contact
+
+A global contact is a [contact](#contact) visible to all users in the organization. Global contacts are typically managed by an [administrator](#administrator) in Voxbi Cockpit and include entries like partner companies, vendors, or shared customer numbers.
+
+> **See also:** [Contact](#contact)
 
 ### Location (Cockpit)
 
 A location is a named physical site configured in Voxbi Cockpit — an office, branch, or home. Locations give presence geographic context and can affect which outbound route a user's calls use, including the emergency caller ID the PBX presents when dialing emergency services.
 
 > **See also:** Presence, Outbound Route
+
+### Call Notes
+
+Call notes are free-text annotations a user adds to a call record during or after a call. Notes are attached to the call entry in [call history](#call-history) and, when marked as shared, are visible to other users who view the same record.
+
+> **See also:** [Call History](#call-history)
 
 ### Transfer (Attended / Blind)
 
@@ -214,6 +282,12 @@ A device pair is a saved combination of a microphone and speaker selected by the
 
 > **See also:** Audio Devices
 
+### Validator
+
+A validator is a person designated to review and approve or reject employee [leave requests](#leave-request), [home office requests](#home-office), and [timepoint corrections](#correction-tempus) in [Tempus](#tempus). Validators are configured in approval chains in Voxbi Cockpit. Each request shows which validator decided on it, visible in the **Accepted by** column of the absence list.
+
+> **See also:** Approval Chain, [Leave Request](#leave-request)
+
 ### Recordings (Cockpit)
 
 Recordings is the section of Voxbi Cockpit where [call recordings](#call-recording) are stored and managed. Administrators can play, download, or delete recordings, and configure retention policies that automatically remove recordings after a set number of days.
@@ -226,9 +300,21 @@ Home office is a presence status and a type of [absence](#absence) request indic
 
 > **See also:** [Absence](#absence), Home Office Balance
 
+### Public Holiday
+
+A public holiday is a nationally or regionally designated non-working day that appears on the Calendar and [Tempus](#tempus) calendars. Public holidays are pre-loaded based on the country and region configured for the tenant. They appear as a distinct color category and are excluded from [absence](#absence) calculations.
+
+> **See also:** Calendar (Tempus), [Absence](#absence)
+
 ### Correction (Tempus)
 
 A correction is an employee's request to change an existing time point — to adjust its timestamp, change its status, or remove it entirely. Corrections require a reason and are subject to approval. Each correction is recorded separately rather than overwriting the original time point, preserving the audit trail.
+
+> **See also:** Time Point, Attendance Event
+
+### Travel Time
+
+Travel time is an additional time point entry that can be added to a day's record in [Tempus](#tempus) to account for time spent traveling to or from a work site. It is a separate entry that does not overlap with clock-in or clock-out records.
 
 > **See also:** Time Point, Attendance Event
 

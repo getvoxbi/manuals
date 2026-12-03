@@ -19,7 +19,7 @@ locale: en
 
 Your choices save by themselves and apply on every computer where you sign in to Voxbi.
 
-Related: [Ring your mobile with your extension](#ring-your-mobile-with-your-extension). To change how loud calls ring, see Choose where calls ring.
+Related: [Ring your mobile with your extension](#ring-your-mobile-with-your-extension). To change how loud calls ring, see [Choose where calls ring](audio.md#choose-where-calls-ring).
 
 ## Ring your mobile with your extension
 
@@ -89,7 +89,7 @@ Related: [A phone button does nothing](#a-phone-button-does-nothing).
 
 The left sidebar now shows your 3 most recent calls, with the time or date. Select one, then **Call** to call back or **Open call detail** to open it in your history. If the list is missing, make the window taller or expand the sidebar, see [Collapse or expand the sidebar](../main-interface/get-around.md#collapse-or-expand-the-sidebar).
 
-Related: [Open call details automatically](#open-call-details-automatically). To read a call's details, see Open the details of a call.
+Related: [Open call details automatically](#open-call-details-automatically). To read a call's details, see [Open the details of a call](../history/open-a-call.md#open-the-details-of-a-call).
 
 ## Open call details automatically
 
@@ -124,7 +124,7 @@ Related: [Phone links do nothing in your browser](#phone-links-do-nothing-in-you
 ### A twinning is not saved
 
 1. If the form reads "Enter a valid phone number with country code." although the number is right, another of your twinnings uses it. Change or delete that twinning first.
-2. If the form stays open with no message, check the services that save twinnings: the **HPP** and **Cockpit** tiles on the **Diagnostics** page. See Check the status of Voxbi services.
+2. If the form stays open with no message, check the services that save twinnings: the **HPP** and **Cockpit** tiles on the **Diagnostics** page. See [Check the status of Voxbi services](diagnostics.md#check-the-status-of-voxbi-services).
 3. When both read **Reachable**, select **Create twinning** again. If they do not, ask your administrator.
 
 ### A phone button does nothing

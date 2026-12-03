@@ -18,7 +18,7 @@ To open a page, select its name in the sidebar. Your sidebar lists only the page
 | **Dashboard** | You turned it on in Settings (the gear icon at the right end of the top bar), under **Experimental** > **Dashboard**. |
 | **Voxbi** | Always: the list of your colleagues. |
 | **Contacts** and **History** | Your account can make calls: the top of your sidebar has the number field, a keypad button and the green call button. |
-| **Calendar** | Your company set it up for you, or you can add calendars. |
+| **Calendar** | Your company set it up for you, or you can [add calendars](../calendar/add-calendars.md). |
 | **Tempus** | HR has added you to Tempus (time tracking, absences and schedules). |
 | **Conference** | Always. |
 
@@ -82,7 +82,7 @@ The tutorial is a tour of the main pages. The phone and tablet apps do not have 
 
 If a real call comes in, the tour ends so you can answer it.
 
-Related: [Open the user guide](#open-the-user-guide), Check your version and updates.
+Related: [Open the user guide](#open-the-user-guide), [Check your version and updates](../settings/about-and-feedback.md#check-your-version-and-updates).
 
 ## Troubleshooting
 
@@ -90,7 +90,7 @@ Related: [Open the user guide](#open-the-user-guide), Check your version and upd
 
 It is not a fault: your account does not have that page, or you have not turned on **Dashboard**.
 
-To turn on **Dashboard**, see [Open a page from the sidebar](#open-a-page-from-the-sidebar). For **Contacts** and **History**, ask your administrator. For **Tempus**, ask HR. For **Calendar**, see There is no Calendar in your left menu.
+To turn on **Dashboard**, see [Open a page from the sidebar](#open-a-page-from-the-sidebar). For **Contacts** and **History**, ask your administrator. For **Tempus**, ask HR. For **Calendar**, see [There is no Calendar in your left menu](../calendar/view-your-calendar.md#there-is-no-calendar-in-your-left-menu).
 
 ### You cannot expand the sidebar
 

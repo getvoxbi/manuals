@@ -44,7 +44,7 @@ A device pair is a microphone and speaker you saved together in Settings. In the
 
 On a large video, hosts, such as the person who created the room, have a **Host** tag next to their name. A colleague's status, such as Meeting, shows there too. If a host asks you to unmute or to turn on your camera, select **Turn on** in the message at the bottom right.
 
-Related: [Your camera or microphone does not turn on](#your-camera-or-microphone-does-not-turn-on), Save a pair of devices.
+Related: [Your camera or microphone does not turn on](#your-camera-or-microphone-does-not-turn-on), [Save a pair of devices](../settings/audio.md#save-a-pair-of-devices).
 
 ## Share your screen
 

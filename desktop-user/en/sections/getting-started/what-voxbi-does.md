@@ -26,7 +26,7 @@ Voxbi is your work phone on your computer. The sidebar on the left holds the num
 
 If **Latest calls** is missing, see [Show your latest calls in the sidebar](../settings/phone.md#show-your-latest-calls-in-the-sidebar). If the number field, **Contacts** or **History** is missing, calls are turned off for your account. Ask your administrator, the person who manages Voxbi in your company.
 
-Related: [Make calls](../main-interface/make-calls.md), [Answer and manage calls](../main-interface/answer-and-manage-calls.md), Browse call history, Open a call.
+Related: [Make calls](../main-interface/make-calls.md), [Answer and manage calls](../main-interface/answer-and-manage-calls.md), [Browse call history](../history/browse-call-history.md), [Open a call](../history/open-a-call.md).
 
 ## Where your calls ring
 
@@ -52,7 +52,7 @@ Do not disturb stops calls from ringing you and leaves your status as it is.
 
 Its button is at the left of the top bar: a moon on a Mac, a circle with a line on other computers. If you do not see it, ask your administrator.
 
-Related: Find colleagues, [Status and do not disturb](../main-interface/status-and-do-not-disturb.md), Find and call contacts.
+Related: [Find colleagues](../voxbi/find-colleagues.md), [Status and do not disturb](../main-interface/status-and-do-not-disturb.md), [Find and call contacts](../contacts/find-contacts.md).
 
 ## Meetings
 
@@ -68,11 +68,11 @@ Related: [Create a conference](../conference/create-a-conference.md), [Find and 
 
 **Calendar** shows your meetings in a week, month or year view. If your company records working time in Voxbi, your absences and home office days appear there too.
 
-You can also add calendars.
+You can also [add calendars](../calendar/add-calendars.md).
 
 If you do not see Calendar in the sidebar, ask your administrator.
 
-Related: View your calendar, Meetings and reminders.
+Related: [View your calendar](../calendar/view-your-calendar.md), [Meetings and reminders](../calendar/meetings-and-reminders.md).
 
 ## Attendance
 
@@ -91,12 +91,12 @@ On the Tempus page you can:
 
 A person in your company approves or rejects your requests. Until they decide, a request shows as pending.
 
-Related: Timepoints and corrections, Hours and overtime, Request time off, Home office.
+Related: [Timepoints and corrections](../tempus/timepoints-and-corrections.md), [Hours and overtime](../tempus/hours-and-overtime.md), [Request time off](../tempus/request-time-off.md), [Home office](../tempus/home-office.md).
 
 ## Where Voxbi runs
 
 This manual covers Voxbi in a web browser at `voxbi.team`, and the Voxbi app for macOS 13 (Ventura) or later.
 
-The Mac app opens the same Voxbi as the browser, so you sign in with the same account and see the same pages. It adds a menu bar icon, a popup for incoming calls and keyboard shortcuts that work in other apps. It can also start when you sign in to your Mac.
+The Mac app opens the same Voxbi as the browser, so you sign in with the same account and see the same pages. It adds a menu bar icon, a popup for incoming calls and keyboard shortcuts that work in other apps. It can also [start when you sign in to your Mac](../settings/advanced.md#start-voxbi-when-you-sign-in-to-your-computer).
 
 Related: [Sign in](sign-in.md), [Permissions](permissions.md), [Notifications and the desktop app](../main-interface/notifications-and-desktop-app.md).

@@ -66,7 +66,7 @@ Related: [Use the keypad](make-calls.md#use-the-keypad).
 
 To change how loud the other person sounds, select the speaker button, right of the microphone button (1), and move the slider. The slider sets one volume for all your calls.
 
-Related: Choose your microphone and speaker, Save a pair of devices, Test your microphone and speakers.
+Related: [Choose your microphone and speaker](../settings/audio.md#choose-your-microphone-and-speaker), [Save a pair of devices](../settings/audio.md#save-a-pair-of-devices), [Test your microphone and speakers](../settings/audio.md#test-your-microphone-and-speakers).
 
 ## Control a call on your deskphone
 

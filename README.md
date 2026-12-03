@@ -37,7 +37,7 @@ Today the repository holds one manual, `desktop-user`, in `en`.
 | `applies_to` | `app`, `platforms` (list) and `min_version`. Says which app and platforms the manual covers. `min_version` can be empty. |
 | `support` | `label` and `url` of the support link. Optional. |
 | `glossary_exclude` | Glossary terms the site never links in this manual, because a common word collides with them. Optional. |
-| `visibility` | `hidden` or `public`. With `hidden` the site builds the manual's pages but does not link them from its list of manuals. With `public` it does. |
+| `visibility` | `hidden` or `public`. With `hidden` the site builds the manual's pages but keeps them out of search engines (`noindex`), the sitemap, `llms.txt`, the list of manuals and the site navigation; they open only by direct link. With `public` the manual is listed and indexed. A missing or unknown value counts as `hidden`. |
 | `license` | License identifier. Always `CC-BY-ND-4.0`. |
 | `groups` | List of `{ title, sections }`. Gives the order of the sections. `title` is a label for the group, empty for no label. `sections` lists section ids. |
 | `sections` | Object keyed by section id (the folder name under `sections/`). |

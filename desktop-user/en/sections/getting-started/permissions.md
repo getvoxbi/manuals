@@ -27,7 +27,7 @@ To allow it after you blocked it:
 
 If the row says access is blocked, select **Open system settings** on it (Mac app) or repeat step 2. If it says no working microphone was found, connect one and select **Run again**.
 
-Related: [Dial a number](../main-interface/make-calls.md#dial-a-number), [Answer or reject an incoming call](../main-interface/answer-and-manage-calls.md#answer-or-reject-an-incoming-call), Test your microphone and speakers, Run the diagnostic tests.
+Related: [Dial a number](../main-interface/make-calls.md#dial-a-number), [Answer or reject an incoming call](../main-interface/answer-and-manage-calls.md#answer-or-reject-an-incoming-call), [Test your microphone and speakers](../settings/audio.md#test-your-microphone-and-speakers), [Run the diagnostic tests](../settings/diagnostics.md#run-the-diagnostic-tests).
 
 ## Camera
 
@@ -44,7 +44,7 @@ To start a video call, select **Voxbi** in the sidebar to see your colleagues, r
 
 On a meeting's join screen, a blocked camera also switches off the microphone. You can still join: turn the microphone back on with the first button at the bottom left of the preview, a crossed-out microphone while off.
 
-Related: Start a video call with a colleague, [Share your camera or screen](../main-interface/answer-and-manage-calls.md#share-your-camera-or-screen), [Check your camera and microphone before joining](../conference/in-a-meeting.md#check-your-camera-and-microphone-before-joining).
+Related: [Start a video call with a colleague](../voxbi/colleague-actions.md#start-a-video-call-with-a-colleague), [Share your camera or screen](../main-interface/answer-and-manage-calls.md#share-your-camera-or-screen), [Check your camera and microphone before joining](../conference/in-a-meeting.md#check-your-camera-and-microphone-before-joining).
 
 ## Screen sharing
 
@@ -82,7 +82,7 @@ On the Mac app, to allow them after you blocked them:
 
 When you return to Voxbi, the **Call notifications** row is gone. If banners still do not show, check that Focus and Do Not Disturb are off on your Mac.
 
-Related: [Incoming or missed calls show no banner](../main-interface/notifications-and-desktop-app.md#incoming-or-missed-calls-show-no-banner), Get notified when a colleague is available, Set meeting reminders.
+Related: [Incoming or missed calls show no banner](../main-interface/notifications-and-desktop-app.md#incoming-or-missed-calls-show-no-banner), [Get notified when a colleague is available](../voxbi/colleague-actions.md#get-notified-when-a-colleague-is-available), [Set meeting reminders](../calendar/meetings-and-reminders.md#set-meeting-reminders).
 
 ## Contacts, calendars and accessibility (Mac)
 
@@ -94,4 +94,4 @@ The Mac app can also ask for your contacts, your calendars and accessibility acc
 
 Only the **Call selected number** shortcut needs accessibility (`Cmd+Shift+F8` by default). The first time you use it, Voxbi shows **Accessibility permission needed**: select **Open Accessibility settings** and switch Voxbi on.
 
-Related: Add your Mac calendars, [Call a number you selected](../main-interface/make-calls.md#call-a-number-you-selected).
+Related: [Add your Mac calendars](../calendar/add-calendars.md#add-your-mac-calendars), [Call a number you selected](../main-interface/make-calls.md#call-a-number-you-selected).

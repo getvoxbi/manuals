@@ -24,7 +24,7 @@ Check the results: your text (1), the buttons that filter the groups (2), and a 
 
 To clear the search, press Esc.
 
-Related: [Dial a number](make-calls.md#dial-a-number), Call a colleague, Search your contacts, Open the details of a call.
+Related: [Dial a number](make-calls.md#dial-a-number), [Call a colleague](../voxbi/colleague-actions.md#call-a-colleague), [Search your contacts](../contacts/find-contacts.md#search-your-contacts), [Open the details of a call](../history/open-a-call.md#open-the-details-of-a-call).
 
 ## Open a page, a setting or an action from search
 
@@ -34,7 +34,7 @@ Related: [Dial a number](make-calls.md#dial-a-number), Call a colleague, Search 
 
 **Toggle do not disturb** runs at once, without asking. Check the first round icon at the left of the top bar: it is red while do not disturb is on. It is a moon on a Mac and a circle with a line elsewhere.
 
-Related: [Turn do not disturb on or off](status-and-do-not-disturb.md#turn-do-not-disturb-on-or-off), Ask for time off, [A page or setting is missing from the results](#a-page-or-setting-is-missing-from-the-results).
+Related: [Turn do not disturb on or off](status-and-do-not-disturb.md#turn-do-not-disturb-on-or-off), [Ask for time off](../tempus/request-time-off.md#ask-for-time-off), [A page or setting is missing from the results](#a-page-or-setting-is-missing-from-the-results).
 
 ## Open the Voxbi assistant
 
@@ -64,7 +64,7 @@ The assistant asks before it calls: nothing dials until you select Call on the c
 
 A contact is saved only when you select **Save contact**. Do not disturb, the status colleagues see, and the theme change at once: select **Undo** on the card to change them back.
 
-Related: [Dial a number](make-calls.md#dial-a-number), [Turn do not disturb on or off](status-and-do-not-disturb.md#turn-do-not-disturb-on-or-off), Change the theme.
+Related: [Dial a number](make-calls.md#dial-a-number), [Turn do not disturb on or off](status-and-do-not-disturb.md#turn-do-not-disturb-on-or-off), [Change the theme](../settings/appearance.md#change-the-theme).
 
 ## Ask the assistant about a call
 
@@ -78,7 +78,7 @@ To ask about text in a call's details or a contact, highlight it, then select th
 
 No Ask the assistant button in the call details? Ask your administrator to turn on "Access own call recordings and transcriptions" for your user.
 
-Related: Open the details of a call, Read the AI summary of a call.
+Related: [Open the details of a call](../history/open-a-call.md#open-the-details-of-a-call), [Read the AI summary of a call](../history/open-a-call.md#read-the-ai-summary-of-a-call).
 
 ## Manage your assistant chats
 

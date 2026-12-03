@@ -35,7 +35,13 @@
       "sections": [
         "getting-started",
         "main-interface",
+        "voxbi",
+        "contacts",
+        "history",
+        "calendar",
+        "tempus",
         "conference",
+        "queues",
         "settings"
       ]
     }
@@ -217,6 +223,331 @@
         }
       ]
     },
+    "voxbi": {
+      "title": "Voxbi",
+      "menu": "left menu > Voxbi",
+      "roles": [
+        "user"
+      ],
+      "chapters": [
+        {
+          "id": "find-colleagues",
+          "title": "Find colleagues",
+          "status": "reviewed",
+          "summary": "Search, filter and sort the list of colleagues and their status.",
+          "topics": [
+            "Search the list by name or extension",
+            "Filter by availability, status, group or location",
+            "Sort the list",
+            "Change how the list is displayed",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "colleague-actions",
+          "title": "Colleague actions",
+          "status": "reviewed",
+          "summary": "Call, invite or pick up a call for a colleague from their card.",
+          "topics": [
+            "Call a colleague",
+            "Start a video call with a colleague",
+            "Pick up a colleague's ringing call",
+            "Get notified when a colleague is available",
+            "Start a conference with a colleague",
+            "Invite a colleague to the meeting you are in",
+            "Copy a colleague's number",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "personal-groups",
+          "title": "Personal groups",
+          "status": "reviewed",
+          "summary": "Create, edit and delete groups of colleagues, and show only one group.",
+          "topics": [
+            "Create a group",
+            "Show only a group's colleagues",
+            "Edit a group",
+            "Delete a group",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "status-order",
+          "title": "Status order",
+          "status": "reviewed",
+          "summary": "Choose the order in which statuses are listed.",
+          "topics": [
+            "Change the order of statuses",
+            "Reset the order to the default"
+          ]
+        },
+        {
+          "id": "change-colleague-status",
+          "title": "Change a colleague's status",
+          "status": "reviewed",
+          "summary": "Set a status for someone you manage, with a comment.",
+          "roles": [
+            "manager who validates"
+          ],
+          "topics": [
+            "Set a new status for a colleague",
+            "Troubleshooting"
+          ]
+        }
+      ]
+    },
+    "contacts": {
+      "title": "Contacts",
+      "menu": "left menu > Contacts",
+      "roles": [
+        "user"
+      ],
+      "chapters": [
+        {
+          "id": "find-contacts",
+          "title": "Find and call contacts",
+          "status": "reviewed",
+          "summary": "Search, filter and call the people in your address book.",
+          "topics": [
+            "Search your contacts",
+            "Filter contacts by type",
+            "Sort contacts and jump to a letter",
+            "Call a contact",
+            "Mark a contact as a favorite",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "add-and-edit-contacts",
+          "title": "Add and edit contacts",
+          "status": "reviewed",
+          "summary": "Create, change and delete contacts.",
+          "topics": [
+            "Add a contact",
+            "Edit a contact",
+            "Delete a contact",
+            "Save a number as a contact",
+            "Settings on this form",
+            "Troubleshooting"
+          ]
+        }
+      ]
+    },
+    "history": {
+      "title": "History",
+      "menu": "left menu > History",
+      "roles": [
+        "user"
+      ],
+      "chapters": [
+        {
+          "id": "browse-call-history",
+          "title": "Browse call history",
+          "status": "reviewed",
+          "summary": "Filter and search your calls, and call back.",
+          "topics": [
+            "Filter calls by type and period",
+            "Search the call history",
+            "Call back from the history",
+            "Scroll back through older calls",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "open-a-call",
+          "title": "Open a call",
+          "status": "reviewed",
+          "summary": "Read the details of a call, listen to it, and add a note.",
+          "topics": [
+            "Open the details of a call",
+            "Listen to a recording",
+            "Add, edit or delete a call note",
+            "Read the AI summary of a call",
+            "Read and translate a transcript",
+            "Troubleshooting"
+          ]
+        }
+      ]
+    },
+    "calendar": {
+      "title": "Calendar",
+      "menu": "left menu > Calendar",
+      "roles": [
+        "user"
+      ],
+      "chapters": [
+        {
+          "id": "view-your-calendar",
+          "title": "View your calendar",
+          "status": "reviewed",
+          "summary": "Switch views, jump to a date, and choose what to show.",
+          "topics": [
+            "Switch between week, month and year",
+            "Jump to a date",
+            "See who is off or working from home",
+            "Show or hide a calendar",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "add-calendars",
+          "title": "Add calendars",
+          "status": "reviewed",
+          "summary": "Subscribe to a calendar link or add the calendars on your Mac.",
+          "topics": [
+            "Add a calendar from a link",
+            "Add your Mac calendars",
+            "Change a calendar's color",
+            "Rename a calendar",
+            "Refresh your calendars",
+            "Remove a calendar",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "meetings-and-reminders",
+          "title": "Meetings and reminders",
+          "status": "reviewed",
+          "summary": "Create a Teams meeting and set reminders before meetings.",
+          "topics": [
+            "Create a Teams meeting",
+            "Open the details of an event",
+            "Set meeting reminders",
+            "Troubleshooting"
+          ]
+        }
+      ]
+    },
+    "tempus": {
+      "title": "Tempus",
+      "menu": "left menu > Tempus, then the tabs Overview, Timepoints, Schedules, Overtime, Absences, Home office, Validations, Team",
+      "roles": [
+        "user",
+        "manager who validates"
+      ],
+      "chapters": [
+        {
+          "id": "hours-and-overtime",
+          "title": "Hours and overtime",
+          "status": "reviewed",
+          "summary": "Check your hours, leave and overtime, and decide what happens to overtime.",
+          "topics": [
+            "Check your worked hours",
+            "Check your overtime balance",
+            "Decide what happens to your overtime",
+            "Set your overtime preference",
+            "Check your leave balance",
+            "Convert overtime to leave days",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "timepoints-and-corrections",
+          "title": "Timepoints and corrections",
+          "status": "reviewed",
+          "summary": "Review your timepoints, add one, and ask for corrections.",
+          "topics": [
+            "Review your timepoints",
+            "Add a timepoint",
+            "Add travel time",
+            "Ask for a correction",
+            "Check or cancel a correction request",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "schedules",
+          "title": "Schedules",
+          "status": "reviewed",
+          "summary": "See the hours you are expected to work.",
+          "topics": [
+            "Find your shifts",
+            "Choose another schedule",
+            "Move between weeks",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "request-time-off",
+          "title": "Request time off",
+          "status": "reviewed",
+          "summary": "Ask for leave, follow the request, and cancel or remove it.",
+          "topics": [
+            "Ask for time off",
+            "Check your request",
+            "Cancel or remove a request",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "home-office",
+          "title": "Home office",
+          "status": "reviewed",
+          "summary": "Request home office days and check your balance.",
+          "topics": [
+            "Request home office days",
+            "Select several days at once",
+            "Check your home office days",
+            "Withdraw or remove a home office day",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "validations",
+          "title": "Validations",
+          "status": "reviewed",
+          "summary": "Approve or reject the requests your team sends you.",
+          "roles": [
+            "manager who validates"
+          ],
+          "topics": [
+            "Approve or reject a request",
+            "Approve or reject all home office days of one person",
+            "Check whether it is your turn",
+            "Review a time correction before you decide",
+            "Open a request in the calendar",
+            "Find requests by person",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "team",
+          "title": "Team",
+          "status": "reviewed",
+          "summary": "See your team's timepoints, leave and pending corrections.",
+          "roles": [
+            "manager who validates"
+          ],
+          "topics": [
+            "Find a person on your team",
+            "Open an employee's record",
+            "Review an employee's timepoints and hours",
+            "Check an employee's leave and home office",
+            "Approve or reject corrections and home office days",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "edit-schedules",
+          "title": "Edit schedules",
+          "status": "reviewed",
+          "summary": "Add, change and assign schedule slots for your team.",
+          "roles": [
+            "manager who validates"
+          ],
+          "topics": [
+            "Assign an employee to a slot",
+            "Handle an assignment conflict",
+            "Send the schedule to your team",
+            "Add a slot to a schedule",
+            "Repeat a slot",
+            "Edit or delete a slot",
+            "Troubleshooting"
+          ]
+        }
+      ]
+    },
     "conference": {
       "title": "Conference",
       "menu": "left menu > Conference",
@@ -297,6 +628,30 @@
         }
       ]
     },
+    "queues": {
+      "title": "Queues",
+      "menu": "No menu entry. Queue agents work from the status changer in the sidebar and the call card",
+      "roles": [
+        "queue agent",
+        "queue manager"
+      ],
+      "chapters": [
+        {
+          "id": "take-queue-calls",
+          "title": "Take queue calls",
+          "status": "reviewed",
+          "summary": "Receive queue calls, stop receiving them, and see which queue a call came from.",
+          "roles": [
+            "queue agent"
+          ],
+          "topics": [
+            "Choose a status that takes queue calls",
+            "Answer a queue call",
+            "Troubleshooting"
+          ]
+        }
+      ]
+    },
     "settings": {
       "title": "Settings",
       "menu": "top bar > Settings (the gear icon)",
@@ -304,6 +659,21 @@
         "user"
       ],
       "chapters": [
+        {
+          "id": "user",
+          "title": "User",
+          "status": "reviewed",
+          "summary": "Manage your account details, password and sign-in options.",
+          "topics": [
+            "View your account information",
+            "Change your password",
+            "Sign in a phone with a QR code",
+            "Change your date format",
+            "Turn right to disconnect on or off",
+            "Copy your sign-in link",
+            "Troubleshooting"
+          ]
+        },
         {
           "id": "call-forwards",
           "title": "Call forwards",
@@ -330,6 +700,76 @@
             "Show your latest calls in the sidebar",
             "Open call details automatically",
             "Open phone links in Voxbi",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "audio",
+          "title": "Audio",
+          "status": "reviewed",
+          "summary": "Choose your microphone, speaker and headset, and test them.",
+          "topics": [
+            "Choose your microphone and speaker",
+            "Choose where calls ring",
+            "Test your microphone and speakers",
+            "Save a pair of devices",
+            "Control calls from a headset",
+            "Set microphone processing",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "appearance",
+          "title": "Appearance",
+          "status": "reviewed",
+          "summary": "Change the theme, text size and language.",
+          "topics": [
+            "Change the theme",
+            "Turn on high contrast",
+            "Change the text size",
+            "Change the accent color",
+            "Change the language"
+          ]
+        },
+        {
+          "id": "advanced",
+          "title": "Advanced",
+          "status": "reviewed",
+          "summary": "Set start-up, microphone detection, sounds and desktop options.",
+          "topics": [
+            "Start Voxbi when you sign in to your computer",
+            "Choose how Voxbi reacts when another app uses your microphone",
+            "Turn action sounds on or off",
+            "Control Voxbi from Shortcuts and other apps",
+            "Turn Spotlight search on or off",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "diagnostics",
+          "title": "Diagnostics",
+          "status": "reviewed",
+          "summary": "Test your connection and audio, and copy a report for your administrator.",
+          "topics": [
+            "Run the diagnostic tests",
+            "Read the results",
+            "Fix a problem the tests found",
+            "Copy a report for your administrator",
+            "Check the status of Voxbi services",
+            "Open diagnostics from the header alert",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "about-and-feedback",
+          "title": "About and feedback",
+          "status": "reviewed",
+          "summary": "Check your version, read release notes, and send feedback.",
+          "topics": [
+            "Check your version and updates",
+            "Read the release notes",
+            "Review open source licenses",
+            "Send feedback",
             "Troubleshooting"
           ]
         }

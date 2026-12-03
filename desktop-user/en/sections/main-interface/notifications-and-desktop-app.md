@@ -23,7 +23,7 @@ During a call, a notice next to the timer, such as **Reconnecting call…**, mea
 
 If Voxbi finds an audio problem on your network or your last call, an amber or red icon appears in the top bar. It sits right of the do not disturb button. Select it to open **Diagnostics**.
 
-Related: Run the diagnostic tests, Copy a report for your administrator.
+Related: [Run the diagnostic tests](../settings/diagnostics.md#run-the-diagnostic-tests), [Copy a report for your administrator](../settings/diagnostics.md#copy-a-report-for-support).
 
 ## Answer from the call popup
 
@@ -52,7 +52,7 @@ On the banner, select **Call back** to call the number at once, without confirmi
 
 To see the call first, select **Open history** on the banner, or the banner itself: History opens, filtered to that number. If the banner is gone, call back from History.
 
-Related: Call back from the history, [Incoming or missed calls show no banner](#incoming-or-missed-calls-show-no-banner).
+Related: [Call back from the history](../history/browse-call-history.md#call-back-from-the-history), [Incoming or missed calls show no banner](#incoming-or-missed-calls-show-no-banner).
 
 ## Use the menu bar icon and quit
 
@@ -113,7 +113,7 @@ Voxbi checks for a new version each time it starts, and opens **Update available
 
 To confirm, find the version **Update available** named in **Settings** > **About**.
 
-Related: Read the release notes, Check your version and updates, [The update does not install](#the-update-does-not-install).
+Related: [Read the release notes](../settings/about-and-feedback.md#read-the-release-notes), [Check your version and updates](../settings/about-and-feedback.md#check-your-version-and-updates), [The update does not install](#the-update-does-not-install).
 
 ## Troubleshooting
 

@@ -87,7 +87,7 @@ The list shows your 3 most recent calls: made, received and missed.
 
 The list hides when the sidebar is collapsed or the window is too short. Expand the sidebar or make the window taller.
 
-Related: Call back from the history.
+Related: [Call back from the history](../history/browse-call-history.md#call-back-from-the-history).
 
 ## Troubleshooting
 
@@ -101,7 +101,7 @@ Look for one of these notices. **Reconnecting…** and **Phone connection unauth
 | **Phone connection unauthorized** | See [Read connection and call quality notices](notifications-and-desktop-app.md#read-connection-and-call-quality-notices). |
 | **Phone not set up** | Open **Settings** > **Diagnostics**, run the tests and send the report to your administrator. |
 
-For the report, see Copy a report for your administrator.
+For the report, see [Copy a report for your administrator](../settings/diagnostics.md#copy-a-report-for-support).
 
 If **Microphone access is blocked** shows under the top bar, allow the microphone: see [Microphone](../getting-started/permissions.md#microphone). If there is no notice at all, call again.
 

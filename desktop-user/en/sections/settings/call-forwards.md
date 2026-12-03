@@ -90,7 +90,7 @@ Voxbi Desktop shows no message when it fails to save a change.
 2. If the form is closed, reopen the **Phone** settings and check whether your change is there.
 3. If it is not, select the gear icon at the right end of the top bar, then **Diagnostics** in the left sidebar. In the **Services** card, find the **Cockpit** tile, which saves your forwards.
 4. When the tile reads **Reachable**, repeat your change. If it fails again, ask your administrator.
-5. If the tile reads anything else, see Check the status of Voxbi services.
+5. If the tile reads anything else, see [Check the status of Voxbi services](diagnostics.md#check-the-status-of-voxbi-services).
 
 ### Your calls are not forwarded
 

@@ -46,7 +46,7 @@ Related: [Sign in with Microsoft](#sign-in-with-microsoft), [Sign out](#sign-out
 
 The page signs you in to Voxbi in your web browser. In the Mac app, sign in with your new password.
 
-Related: [Sign in with a verification code](#sign-in-with-a-verification-code), Change your password.
+Related: [Sign in with a verification code](#sign-in-with-a-verification-code), [Change your password](../settings/user.md#change-your-password).
 
 ## Sign in with a verification code
 
