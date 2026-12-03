@@ -52,7 +52,7 @@ Today the repository holds one manual, `desktop-user`, in `en`.
 | `chapters[].topics` | Titles of the topics, in order. They match the `##` headings of the file. |
 | `chapters[].roles` | Roles for this chapter. Optional. Overrides the section's roles. |
 
-A chapter listed in `manual.json` with the status `planned` has no file. The site shows it as plain text, not as a link. In this repository every listed chapter has a file.
+A chapter listed in `manual.json` with the status `planned` has no file. The site leaves it out: it gets no page, it is not in the contents, the section page or the pager, and a link to it shows as plain text. In this repository every listed chapter has a file.
 
 ## glossary.md
 
