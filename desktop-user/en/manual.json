@@ -1,0 +1,339 @@
+{
+  "title": "Voxbi desktop user's manual",
+  "slug": "desktop-user",
+  "audience": "All Voxbi desktop app users, independent of role. Includes sections for queue agents and managers, and for attendance validators.",
+  "applies_to": {
+    "app": "Voxbi Desktop",
+    "platforms": [
+      "web",
+      "macos"
+    ],
+    "min_version": ""
+  },
+  "glossary_exclude": [
+    "Right to Disconnect",
+    "Conference Room",
+    "Private Conference",
+    "Home Office Balance",
+    "Language Preference",
+    "Calendar (Tempus)",
+    "Badge",
+    "Busy",
+    "Calendar",
+    "Hold",
+    "Import",
+    "Role",
+    "Status",
+    "Tag",
+    "User"
+  ],
+  "visibility": "hidden",
+  "license": "CC-BY-ND-4.0",
+  "groups": [
+    {
+      "title": "",
+      "sections": [
+        "getting-started",
+        "main-interface",
+        "conference",
+        "settings"
+      ]
+    }
+  ],
+  "sections": {
+    "getting-started": {
+      "title": "Getting started",
+      "menu": "Before you use the app: what Voxbi does, signing in, and the permissions it asks for",
+      "roles": [
+        "user"
+      ],
+      "chapters": [
+        {
+          "id": "what-voxbi-does",
+          "title": "What Voxbi does",
+          "status": "reviewed",
+          "summary": "What you can do with Voxbi and where it runs.",
+          "topics": [
+            "Calls",
+            "Where your calls ring",
+            "Colleagues and their status",
+            "Meetings",
+            "Calendar",
+            "Attendance",
+            "Where Voxbi runs"
+          ]
+        },
+        {
+          "id": "sign-in",
+          "title": "Sign in",
+          "status": "reviewed",
+          "summary": "Sign in with your email or your Microsoft account, and sign out.",
+          "topics": [
+            "Sign in the first time",
+            "Sign in",
+            "Reset a forgotten password",
+            "Sign in with a verification code",
+            "Sign in with Microsoft",
+            "Sign out",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "permissions",
+          "title": "Permissions",
+          "status": "reviewed",
+          "summary": "What each permission is used for, and what still works without it.",
+          "topics": [
+            "Microphone",
+            "Camera",
+            "Screen sharing",
+            "Notifications",
+            "Contacts, calendars and accessibility (Mac)"
+          ]
+        }
+      ]
+    },
+    "main-interface": {
+      "title": "Main interface",
+      "menu": "On every screen: the sidebar on the left (dial field, calls, status) and the top bar (search, do not disturb, assistant, Settings)",
+      "roles": [
+        "user"
+      ],
+      "chapters": [
+        {
+          "id": "get-around",
+          "title": "Get around",
+          "status": "reviewed",
+          "summary": "Move around the sidebar and find help.",
+          "topics": [
+            "Open a page from the sidebar",
+            "Collapse or expand the sidebar",
+            "Go back and forward",
+            "Open the user guide",
+            "Replay the tutorial",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "make-calls",
+          "title": "Make calls",
+          "status": "reviewed",
+          "summary": "Dial a number, choose the line you call from, and call back.",
+          "topics": [
+            "Dial a number",
+            "Use the keypad",
+            "Choose the line you call from",
+            "Call a number you selected",
+            "Call back from your latest calls",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "answer-and-manage-calls",
+          "title": "Answer and manage calls",
+          "status": "reviewed",
+          "summary": "Answer or reject a call, then hold, mute, and end it.",
+          "topics": [
+            "Answer or reject an incoming call",
+            "Hold, mute and end a call",
+            "Handle several calls at once",
+            "Send keypad tones during a call",
+            "Choose the microphone and speaker for a call",
+            "Control a call on your deskphone",
+            "Share your camera or screen",
+            "Read caller details and call quality",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "transfer-a-call",
+          "title": "Transfer a call",
+          "status": "reviewed",
+          "summary": "Send a call to a colleague now, or talk to them first.",
+          "topics": [
+            "Transfer a call now",
+            "Talk first, then transfer",
+            "Cancel a transfer",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "conference-calls",
+          "title": "Conference calls",
+          "status": "reviewed",
+          "summary": "Merge calls into one conference, or move a call into a video room.",
+          "topics": [
+            "Merge all your calls",
+            "Choose which calls to merge",
+            "Move a call to a Voxbi room",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "status-and-do-not-disturb",
+          "title": "Status and do not disturb",
+          "status": "reviewed",
+          "summary": "Tell your team what you are doing and silence incoming calls.",
+          "topics": [
+            "Set your status",
+            "Turn do not disturb on or off",
+            "Choose a sub-status",
+            "Add a comment to your status",
+            "Set your location",
+            "Check your work time",
+            "Pin the status changer",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "search-and-assistant",
+          "title": "Search and the Voxbi assistant",
+          "status": "reviewed",
+          "summary": "Find people, calls and pages, run commands, and ask the assistant.",
+          "topics": [
+            "Search for a colleague, contact or call",
+            "Open a page, a setting or an action from search",
+            "Open the Voxbi assistant",
+            "Ask the assistant a question",
+            "Ask the assistant about a call",
+            "Manage your assistant chats",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "notifications-and-desktop-app",
+          "title": "Notifications and the desktop app",
+          "status": "reviewed",
+          "summary": "Read notices, use the tray, shortcuts and call popup, and update.",
+          "topics": [
+            "Read connection and call quality notices",
+            "Answer from the call popup",
+            "Respond to a missed-call notification",
+            "Use the menu bar icon and quit",
+            "Set keyboard shortcuts",
+            "Update the desktop app",
+            "Troubleshooting"
+          ]
+        }
+      ]
+    },
+    "conference": {
+      "title": "Conference",
+      "menu": "left menu > Conference",
+      "roles": [
+        "user"
+      ],
+      "chapters": [
+        {
+          "id": "find-and-join-rooms",
+          "title": "Find and join rooms",
+          "status": "reviewed",
+          "summary": "Open your conference rooms and join one.",
+          "topics": [
+            "Find a room",
+            "Join a room",
+            "Copy an invitation link",
+            "Renew an expired room",
+            "Delete a room",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "create-a-conference",
+          "title": "Create a room",
+          "status": "reviewed",
+          "summary": "Create a room now or for later, and invite people.",
+          "topics": [
+            "Create a room that starts now",
+            "Schedule a room for later",
+            "Invite colleagues",
+            "Invite people outside the company",
+            "Choose who can see a room",
+            "Set when a room expires",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "manage-a-room",
+          "title": "Manage a room",
+          "status": "reviewed",
+          "summary": "Change a room and who can enter it.",
+          "topics": [
+            "Edit a room",
+            "Add people to a room",
+            "Remove someone from a room",
+            "Check the details of a room",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "in-a-meeting",
+          "title": "In a meeting",
+          "status": "reviewed",
+          "summary": "Use your camera, microphone, screen share and chat in a room.",
+          "topics": [
+            "Check your camera and microphone before joining",
+            "Turn your camera and microphone on or off",
+            "Share your screen",
+            "See who is in the room",
+            "Chat during a meeting",
+            "Keep a meeting open in a small window",
+            "Leave a meeting",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "conference-invitations",
+          "title": "Conference invitations",
+          "status": "reviewed",
+          "summary": "Answer an invitation that appears while you work.",
+          "topics": [
+            "Join from an invitation",
+            "Decline an invitation",
+            "Ignore an invitation",
+            "Help a guest from outside the company join",
+            "Troubleshooting"
+          ]
+        }
+      ]
+    },
+    "settings": {
+      "title": "Settings",
+      "menu": "top bar > Settings (the gear icon)",
+      "roles": [
+        "user"
+      ],
+      "chapters": [
+        {
+          "id": "call-forwards",
+          "title": "Call forwards",
+          "status": "reviewed",
+          "summary": "Send your calls to another number and turn forwards off.",
+          "topics": [
+            "Create a forward",
+            "Turn a forward off or on",
+            "Change or delete a forward",
+            "How forwards work",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "phone",
+          "title": "Phone",
+          "status": "reviewed",
+          "summary": "Set your ringtone, mobile twinning, phone buttons and call details.",
+          "topics": [
+            "Change how incoming calls sound",
+            "Ring your mobile with your extension",
+            "Turn off, change or delete a twinning",
+            "Program your phone buttons",
+            "Show your latest calls in the sidebar",
+            "Open call details automatically",
+            "Open phone links in Voxbi",
+            "Troubleshooting"
+          ]
+        }
+      ]
+    }
+  }
+}
