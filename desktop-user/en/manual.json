@@ -57,7 +57,7 @@
         {
           "id": "what-voxbi-does",
           "title": "What Voxbi does",
-          "status": "reviewed",
+          "status": "published",
           "summary": "What you can do with Voxbi and where it runs.",
           "topics": [
             "Calls",
@@ -72,7 +72,7 @@
         {
           "id": "sign-in",
           "title": "Sign in",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Sign in with your email or your Microsoft account, and sign out.",
           "topics": [
             "Sign in the first time",
@@ -87,7 +87,7 @@
         {
           "id": "permissions",
           "title": "Permissions",
-          "status": "reviewed",
+          "status": "published",
           "summary": "What each permission is used for, and what still works without it.",
           "topics": [
             "Microphone",
@@ -109,7 +109,7 @@
         {
           "id": "get-around",
           "title": "Get around",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Move around the sidebar and find help.",
           "topics": [
             "Open a page from the sidebar",
@@ -123,7 +123,7 @@
         {
           "id": "make-calls",
           "title": "Make calls",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Dial a number, choose the line you call from, and call back.",
           "topics": [
             "Dial a number",
@@ -137,7 +137,7 @@
         {
           "id": "answer-and-manage-calls",
           "title": "Answer and manage calls",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Answer or reject a call, then hold, mute, and end it.",
           "topics": [
             "Answer or reject an incoming call",
@@ -154,7 +154,7 @@
         {
           "id": "transfer-a-call",
           "title": "Transfer a call",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Send a call to a colleague now, or talk to them first.",
           "topics": [
             "Transfer a call now",
@@ -166,7 +166,7 @@
         {
           "id": "conference-calls",
           "title": "Conference calls",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Merge calls into one conference, or move a call into a video room.",
           "topics": [
             "Merge all your calls",
@@ -178,7 +178,7 @@
         {
           "id": "status-and-do-not-disturb",
           "title": "Status and do not disturb",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Tell your team what you are doing and silence incoming calls.",
           "topics": [
             "Set your status",
@@ -194,7 +194,7 @@
         {
           "id": "search-and-assistant",
           "title": "Search and the Voxbi assistant",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Find people, calls and pages, run commands, and ask the assistant.",
           "topics": [
             "Search for a colleague, contact or call",
@@ -209,7 +209,7 @@
         {
           "id": "notifications-and-desktop-app",
           "title": "Notifications and the desktop app",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Read notices, use the tray, shortcuts and call popup, and update.",
           "topics": [
             "Read connection and call quality notices",
@@ -233,7 +233,7 @@
         {
           "id": "find-colleagues",
           "title": "Find colleagues",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Search, filter and sort the list of colleagues and their status.",
           "topics": [
             "Search the list by name or extension",
@@ -246,7 +246,7 @@
         {
           "id": "colleague-actions",
           "title": "Colleague actions",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Call, invite or pick up a call for a colleague from their card.",
           "topics": [
             "Call a colleague",
@@ -262,7 +262,7 @@
         {
           "id": "personal-groups",
           "title": "Personal groups",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Create, edit and delete groups of colleagues, and show only one group.",
           "topics": [
             "Create a group",
@@ -275,7 +275,7 @@
         {
           "id": "status-order",
           "title": "Status order",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Choose the order in which statuses are listed.",
           "topics": [
             "Change the order of statuses",
@@ -285,7 +285,7 @@
         {
           "id": "change-colleague-status",
           "title": "Change a colleague's status",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Set a status for someone you manage, with a comment.",
           "roles": [
             "manager who validates"
@@ -307,7 +307,7 @@
         {
           "id": "find-contacts",
           "title": "Find and call contacts",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Search, filter and call the people in your address book.",
           "topics": [
             "Search your contacts",
@@ -321,7 +321,7 @@
         {
           "id": "add-and-edit-contacts",
           "title": "Add and edit contacts",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Create, change and delete contacts.",
           "topics": [
             "Add a contact",
@@ -344,7 +344,7 @@
         {
           "id": "browse-call-history",
           "title": "Browse call history",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Filter and search your calls, and call back.",
           "topics": [
             "Filter calls by type and period",
@@ -357,7 +357,7 @@
         {
           "id": "open-a-call",
           "title": "Open a call",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Read the details of a call, listen to it, and add a note.",
           "topics": [
             "Open the details of a call",
@@ -380,7 +380,7 @@
         {
           "id": "view-your-calendar",
           "title": "View your calendar",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Switch views, jump to a date, and choose what to show.",
           "topics": [
             "Switch between week, month and year",
@@ -393,7 +393,7 @@
         {
           "id": "add-calendars",
           "title": "Add calendars",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Subscribe to a calendar link or add the calendars on your Mac.",
           "topics": [
             "Add a calendar from a link",
@@ -408,7 +408,7 @@
         {
           "id": "meetings-and-reminders",
           "title": "Meetings and reminders",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Create a Teams meeting and set reminders before meetings.",
           "topics": [
             "Create a Teams meeting",
@@ -430,7 +430,7 @@
         {
           "id": "hours-and-overtime",
           "title": "Hours and overtime",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Check your hours, leave and overtime, and decide what happens to overtime.",
           "topics": [
             "Check your worked hours",
@@ -445,7 +445,7 @@
         {
           "id": "timepoints-and-corrections",
           "title": "Timepoints and corrections",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Review your timepoints, add one, and ask for corrections.",
           "topics": [
             "Review your timepoints",
@@ -459,7 +459,7 @@
         {
           "id": "schedules",
           "title": "Schedules",
-          "status": "reviewed",
+          "status": "published",
           "summary": "See the hours you are expected to work.",
           "topics": [
             "Find your shifts",
@@ -471,7 +471,7 @@
         {
           "id": "request-time-off",
           "title": "Request time off",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Ask for leave, follow the request, and cancel or remove it.",
           "topics": [
             "Ask for time off",
@@ -483,7 +483,7 @@
         {
           "id": "home-office",
           "title": "Home office",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Request home office days and check your balance.",
           "topics": [
             "Request home office days",
@@ -496,7 +496,7 @@
         {
           "id": "validations",
           "title": "Validations",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Approve or reject the requests your team sends you.",
           "roles": [
             "manager who validates"
@@ -514,7 +514,7 @@
         {
           "id": "team",
           "title": "Team",
-          "status": "reviewed",
+          "status": "published",
           "summary": "See your team's timepoints, leave and pending corrections.",
           "roles": [
             "manager who validates"
@@ -531,7 +531,7 @@
         {
           "id": "edit-schedules",
           "title": "Edit schedules",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Add, change and assign schedule slots for your team.",
           "roles": [
             "manager who validates"
@@ -558,7 +558,7 @@
         {
           "id": "find-and-join-rooms",
           "title": "Find and join rooms",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Open your conference rooms and join one.",
           "topics": [
             "Find a room",
@@ -572,7 +572,7 @@
         {
           "id": "create-a-conference",
           "title": "Create a room",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Create a room now or for later, and invite people.",
           "topics": [
             "Create a room that starts now",
@@ -587,7 +587,7 @@
         {
           "id": "manage-a-room",
           "title": "Manage a room",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Change a room and who can enter it.",
           "topics": [
             "Edit a room",
@@ -600,7 +600,7 @@
         {
           "id": "in-a-meeting",
           "title": "In a meeting",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Use your camera, microphone, screen share and chat in a room.",
           "topics": [
             "Check your camera and microphone before joining",
@@ -616,7 +616,7 @@
         {
           "id": "conference-invitations",
           "title": "Conference invitations",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Answer an invitation that appears while you work.",
           "topics": [
             "Join from an invitation",
@@ -639,7 +639,7 @@
         {
           "id": "take-queue-calls",
           "title": "Take queue calls",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Receive queue calls, stop receiving them, and see which queue a call came from.",
           "roles": [
             "queue agent"
@@ -662,7 +662,7 @@
         {
           "id": "user",
           "title": "User",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Manage your account details, password and sign-in options.",
           "topics": [
             "View your account information",
@@ -677,7 +677,7 @@
         {
           "id": "call-forwards",
           "title": "Call forwards",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Send your calls to another number and turn forwards off.",
           "topics": [
             "Create a forward",
@@ -690,7 +690,7 @@
         {
           "id": "phone",
           "title": "Phone",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Set your ringtone, mobile twinning, phone buttons and call details.",
           "topics": [
             "Change how incoming calls sound",
@@ -706,7 +706,7 @@
         {
           "id": "audio",
           "title": "Audio",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Choose your microphone, speaker and headset, and test them.",
           "topics": [
             "Choose your microphone and speaker",
@@ -721,7 +721,7 @@
         {
           "id": "appearance",
           "title": "Appearance",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Change the theme, text size and language.",
           "topics": [
             "Change the theme",
@@ -734,7 +734,7 @@
         {
           "id": "advanced",
           "title": "Advanced",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Set start-up, microphone detection, sounds and desktop options.",
           "topics": [
             "Start Voxbi when you sign in to your computer",
@@ -748,7 +748,7 @@
         {
           "id": "diagnostics",
           "title": "Diagnostics",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Test your connection and audio, and copy a report for your administrator.",
           "topics": [
             "Run the diagnostic tests",
@@ -763,7 +763,7 @@
         {
           "id": "about-and-feedback",
           "title": "About and feedback",
-          "status": "reviewed",
+          "status": "published",
           "summary": "Check your version, read release notes, and send feedback.",
           "topics": [
             "Check your version and updates",

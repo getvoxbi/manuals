@@ -47,7 +47,7 @@ Today the repository holds one manual, `desktop-user`, in `en`.
 | `sections.<id>.chapters` | List of chapters in reading order. |
 | `chapters[].id` | File name without `.md`. Also the URL part. |
 | `chapters[].title` | Chapter title. If it differs from the front matter `title`, `manual.json` wins. |
-| `chapters[].status` | `planned`, `written` or `reviewed`. A `planned` chapter has no file. |
+| `chapters[].status` | `planned`, `written` or `published`. A `planned` chapter has no file. |
 | `chapters[].summary` | One line shown under the chapter on its section page. |
 | `chapters[].topics` | Titles of the topics, in order. They match the `##` headings of the file. |
 | `chapters[].roles` | Roles for this chapter. Optional. Overrides the section's roles. |
