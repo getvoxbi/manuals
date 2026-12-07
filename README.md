@@ -16,12 +16,12 @@ LICENSE
 <manual>/<locale>/sections/<section>/images/<figure>.svg
 ```
 
-- `<manual>` is the manual's `slug`, for example `desktop-user`. It is also the URL part: `https://www.voxbi.com/manuals/<manual>/`.
+- `<manual>` is the manual's `slug`, for example `voxbi-desktop`. It is also the URL part: `https://www.voxbi.com/manuals/<manual>/`.
 - `<locale>` is a language code, for example `en`.
 - `<section>` and `<chapter>` are file names without `.md`. They are also the URL parts.
 - Only these paths exist. Anything else in a manual folder is not part of the manual.
 
-Today the repository holds one manual, `desktop-user`, in `en`.
+Today the repository holds one manual, `voxbi-desktop`, in `en`.
 
 ## manual.json
 
@@ -70,7 +70,7 @@ A chapter file starts with front matter between two `---` lines.
 ```markdown
 ---
 title: Call forwards
-manual: desktop-user
+manual: voxbi-desktop
 section: settings
 roles: [user]
 applies_to: { app: Voxbi Desktop, platforms: [web, macos], min_version: "" }
