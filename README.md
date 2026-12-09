@@ -81,7 +81,7 @@ With [Smart IVR](#smart-ivr) on, callers speak instead of pressing keys.
 - The `> Not to be confused with:` line is optional and comes last. It links other entries and can end with a sentence that says how they differ.
 - A link to another entry is `[text](#id)`. No link leaves the glossary.
 - The id of an entry is the slug of its title, by the rule for headings below: `IVR (interactive voice response)` is `ivr-interactive-voice-response`.
-- The first sentence of an entry is its short definition: the card text in a manual and the description in the structured data of the glossary page. It has at most 200 characters; the site shortens a longer one.
+- The first sentence of an entry says what the term is, for example "A DID is a phone number that rings one extension directly". It is the card text in a manual and the description that search engines read from the glossary page. It has at most 200 characters. The site cuts a longer one at 200, so a longer one is an error to fix, with no exception.
 - At most 500 entries, a title of at most 80 characters, the file at most 256 KB.
 
 `glossary/<locale>/ids.txt` lists every id ever published, one per line. A renamed entry keeps its old id as a line `old -> new`, and the site gives entry `new` the anchor `old` too, so links to the old id still land on it. An id is never removed without such a line.

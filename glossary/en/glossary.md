@@ -99,6 +99,7 @@ The cost is an ongoing subscription (OpEx) rather than a capital investment (Cap
 
 ### Extension
 
+An extension is a short internal number on a [PBX](#pbx), such as 1000, that can belong to a user or to a phone.
 Dialing an extension initiates an [internal call](#internal-call).
 
 ### DID (direct inward dialing)
