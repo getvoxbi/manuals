@@ -105,7 +105,9 @@ Dialing an extension initiates an [internal call](#internal-call).
 
 > Also known as: **DDI (Direct Dialing Inward, common in Europe)**
 
-The default rule on our PBX is to append the root to an extension: if the root is +352 20 33 33, dialing +352 20 33 33 1000 will ring the extension 1000, but more complex rules and number replacements are also possible.
+A DID is a phone number that rings one extension directly, with no operator or menu in between.
+
+By default our PBX appends the extension to the root: if the root is +352 20 33 33, dialing +352 20 33 33 1000 rings extension 1000. More complex rules and number replacements are also possible.
 
 ### Phone number
 
