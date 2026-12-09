@@ -1,7 +1,7 @@
 {
-  "title": "Voxbi desktop user's manual",
+  "title": "Voxbi Desktop user's manual",
   "slug": "voxbi-desktop",
-  "audience": "All Voxbi desktop app users, independent of role. Includes sections for queue agents and managers, and for attendance validators.",
+  "audience": "All Voxbi Desktop app users, independent of role. Includes sections for queue agents and managers, and for attendance validators.",
   "applies_to": {
     "app": "Voxbi Desktop",
     "platforms": [
@@ -11,17 +11,12 @@
     "min_version": ""
   },
   "glossary_exclude": [
-    "Right to Disconnect",
-    "Conference Room",
-    "Private Conference",
-    "Home Office Balance",
-    "Language Preference",
-    "Calendar (Tempus)",
+    "Conference room",
+    "Private conference",
+    "Home office balance",
     "Badge",
-    "Busy",
     "Calendar",
     "Hold",
-    "Import",
     "Role",
     "Status",
     "Tag",
@@ -60,13 +55,13 @@
           "status": "published",
           "summary": "What you can do with Voxbi and where it runs.",
           "topics": [
-            "Calls",
-            "Where your calls ring",
-            "Colleagues and their status",
-            "Meetings",
-            "Calendar",
-            "Attendance",
-            "Where Voxbi runs"
+            "Place and answer calls",
+            "See where your calls ring",
+            "Check who is free and set your status",
+            "Start or join a meeting",
+            "See your calendar",
+            "Track your working time",
+            "Choose where to run Voxbi"
           ]
         },
         {
@@ -225,7 +220,7 @@
     },
     "voxbi": {
       "title": "Voxbi",
-      "menu": "left menu > Voxbi",
+      "menu": "sidebar > Voxbi",
       "roles": [
         "user"
       ],
@@ -288,7 +283,7 @@
           "status": "published",
           "summary": "Set a status for someone you manage, with a comment.",
           "roles": [
-            "manager who validates"
+            "validator"
           ],
           "topics": [
             "Set a new status for a colleague",
@@ -299,7 +294,7 @@
     },
     "contacts": {
       "title": "Contacts",
-      "menu": "left menu > Contacts",
+      "menu": "sidebar > Contacts",
       "roles": [
         "user"
       ],
@@ -336,7 +331,7 @@
     },
     "history": {
       "title": "History",
-      "menu": "left menu > History",
+      "menu": "sidebar > History",
       "roles": [
         "user"
       ],
@@ -372,7 +367,7 @@
     },
     "calendar": {
       "title": "Calendar",
-      "menu": "left menu > Calendar",
+      "menu": "sidebar > Calendar",
       "roles": [
         "user"
       ],
@@ -412,7 +407,7 @@
           "summary": "Create a Teams meeting and set reminders before meetings.",
           "topics": [
             "Create a Teams meeting",
-            "Open the details of an event",
+            "Answer or join a meeting",
             "Set meeting reminders",
             "Troubleshooting"
           ]
@@ -421,10 +416,10 @@
     },
     "tempus": {
       "title": "Tempus",
-      "menu": "left menu > Tempus, then the tabs Overview, Timepoints, Schedules, Overtime, Absences, Home office, Validations, Team",
+      "menu": "sidebar > Tempus, then the tabs Overview, Timepoints, Schedules, Overtime, Absences, Home office, Validations, Team",
       "roles": [
         "user",
-        "manager who validates"
+        "validator"
       ],
       "chapters": [
         {
@@ -460,7 +455,7 @@
           "id": "schedules",
           "title": "Schedules",
           "status": "published",
-          "summary": "See the hours you are expected to work.",
+          "summary": "Find your shifts in a schedule and move between weeks.",
           "topics": [
             "Find your shifts",
             "Choose another schedule",
@@ -499,7 +494,7 @@
           "status": "published",
           "summary": "Approve or reject the requests your team sends you.",
           "roles": [
-            "manager who validates"
+            "validator"
           ],
           "topics": [
             "Approve or reject a request",
@@ -517,7 +512,7 @@
           "status": "published",
           "summary": "See your team's timepoints, leave and pending corrections.",
           "roles": [
-            "manager who validates"
+            "validator"
           ],
           "topics": [
             "Find a person on your team",
@@ -534,7 +529,7 @@
           "status": "published",
           "summary": "Add, change and assign schedule slots for your team.",
           "roles": [
-            "manager who validates"
+            "validator"
           ],
           "topics": [
             "Assign an employee to a slot",
@@ -550,7 +545,7 @@
     },
     "conference": {
       "title": "Conference",
-      "menu": "left menu > Conference",
+      "menu": "sidebar > Conference",
       "roles": [
         "user"
       ],
@@ -630,7 +625,7 @@
     },
     "queues": {
       "title": "Queues",
-      "menu": "No menu entry. Queue agents work from the status changer in the sidebar and the call card",
+      "menu": "sidebar > Queues, shown only to queue agents and queue managers. With the default role there is no entry",
       "roles": [
         "queue agent",
         "queue manager"
