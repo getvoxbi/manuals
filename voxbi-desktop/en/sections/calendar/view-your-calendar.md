@@ -66,7 +66,7 @@ Related: [Add a calendar from a link](add-calendars.md#add-a-calendar-from-a-lin
 
 ## Troubleshooting
 
-### There is no Calendar in your left menu
+### There is no Calendar in your sidebar
 
 **Calendar** shows when HR adds you to Tempus, when your company connects Microsoft Teams, or when your company's Voxbi version offers calendar links. Ask HR to add you to Tempus, or ask your administrator about Teams and calendar links.
 
