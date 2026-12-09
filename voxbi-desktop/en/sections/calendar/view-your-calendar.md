@@ -22,7 +22,7 @@ In the header, find the views (1), the company switch (2), **Calendars** (3) and
 
 In Year view, choose the layout with **Full year** or **Months** at the right end of the header. **Legend**, next to them, shows what each color and pattern means. Select a month name to open that month, or a day to see its events.
 
-Related: [Jump to a date](#jump-to-a-date), [Open the details of an event](meetings-and-reminders.md#open-the-details-of-an-event).
+Related: [Jump to a date](#jump-to-a-date), [Answer or join a meeting](meetings-and-reminders.md#answer-or-join-a-meeting).
 
 ## Jump to a date
 

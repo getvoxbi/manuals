@@ -4,66 +4,62 @@ manual: voxbi-desktop
 section: main-interface
 roles: [user]
 applies_to: { app: Voxbi Desktop, platforms: [web, macos], min_version: "" }
-index: [sidebar, collapse sidebar, missing page, back and forward, user guide, help, tutorial, replay tutorial, settings gear]
+index: [sidebar, collapse sidebar, missing page, back and forward, user guide, help, tutorial, dashboard]
 legal: []
 locale: en
 ---
 
 ## Open a page from the sidebar
 
-To open a page, select its name in the sidebar. Your sidebar lists only the pages your account has, in this order:
+When you sign in, Voxbi opens on the **Voxbi** page.
+
+1. In the sidebar on the left, select a page name, such as **History**. The page opens, and its name in the sidebar has a colored background.
+
+Your sidebar lists only the pages your account has, in this order:
 
 | Page | In your sidebar when |
 |---|---|
-| **Dashboard** | You turned it on in Settings (the gear icon at the right end of the top bar), under **Experimental** > **Dashboard**. |
-| **Voxbi** | Always: the list of your colleagues. |
-| **Contacts** and **History** | Your account can make calls: the top of your sidebar has the number field, a keypad button and the green call button. |
-| **Calendar** | Your company set it up for you, or you can [add calendars](../calendar/add-calendars.md). |
-| **Tempus** | HR has added you to Tempus (time tracking, absences and schedules). |
+| **Dashboard** | You turn it on in **Settings** > **Experimental**. It is off at first. |
+| **Voxbi** | Always. |
+| **Contacts** and **History** | Calls are on for your account. They are on for a new account. |
+| **Queues** | Calls are on for your account, and your administrator makes you a queue agent or a queue manager. |
+| **Calendar** | A new account has it. |
+| **Tempus** | Your account is linked to a Tempus employee record. |
 | **Conference** | Always. |
 
 Related: [Collapse or expand the sidebar](#collapse-or-expand-the-sidebar), [A page is missing from the sidebar](#a-page-is-missing-from-the-sidebar).
 
 ## Collapse or expand the sidebar
 
-For more room on the page, shrink the sidebar to icons.
+1. Right-click the empty space in the sidebar, below the page list.
+2. Select **Collapse sidebar**. The sidebar shows icons only, and pointing to an icon shows its page name.
+3. Right-click the empty space below the icons and select **Expand sidebar** to show the names again.
 
-1. Right-click the empty space in the sidebar below the pages.
-2. Choose **Collapse sidebar**, or **Expand sidebar** to get the names back.
+Right-click the empty space (2) below the page list (1), shown with no page selected. Collapsed, the keypad button (3) opens the keypad and the status icon (4) opens your status changer.
 
-Right-click in empty space such as (2), below the page names (1), or below the icons when the sidebar is collapsed. Collapsing turns the number field into the keypad button (3) and your status card into the status icon (4). Collapsed, use the keypad button to dial and the status icon to change your status.
-
-![The sidebar expanded and collapsed side by side: page names, empty space to right-click, keypad button and status icon, numbered 1 to 4](images/get-around-sidebar-two-states.svg)
-
-When the sidebar is collapsed, point to an icon to see the page name.
-
-Collapsing also hides the line you call from and **Latest calls**, if you have them. The line you call from is above the number field: see [Choose the line you call from](make-calls.md#choose-the-line-you-call-from). **Latest calls** is your three most recent calls above your status card.
+![The sidebar expanded and collapsed side by side, with no page selected: page list, empty space, keypad button and status icon, numbered 1 to 4](images/get-around-sidebar-two-states.svg)
 
 Related: [Use the keypad](make-calls.md#use-the-keypad), [Set your status](status-and-do-not-disturb.md#set-your-status).
 
 ## Go back and forward
 
-The two chevrons (< and >) work like the buttons of a web browser, for the pages you opened in this window.
+1. In the top bar, left of the search field, select **Go back** (the left chevron). The page you opened before shows again.
+2. Select **Go forward** (the right chevron, next to **Go back**) to return. The page you left shows again.
 
-1. In the top bar, select the Go back chevron, left of the search field.
-2. Select the Go forward chevron to return to the page you left.
+A dimmed chevron in the pair (1) has no page to go to. Here you opened a second page, so only **Go forward** is dimmed.
 
-Check the pair (1): a dimmed chevron has no page to go to. Here Go forward is dimmed, so you can only go back.
+![The top bar with the Go back and Go forward chevrons left of the search field, Go forward dimmed, numbered 1](images/get-around-top-bar-arrows.svg)
 
-![The top bar with the Go back and Go forward chevrons next to the search field, Go forward dimmed, numbered 1](images/get-around-top-bar-arrows.svg)
-
-Related: [Open a page from the sidebar](#open-a-page-from-the-sidebar), [The back and forward chevrons are missing](#the-back-and-forward-chevrons-are-missing).
+Related: [Open a page from the sidebar](#open-a-page-from-the-sidebar), [The back and forward arrows are missing](#the-back-and-forward-arrows-are-missing).
 
 ## Open the user guide
 
-The guide opens beside the page, so you can read a topic and try it at the same time.
+1. In the search field in the middle of the top bar, type `guide`.
+2. In the list that opens, under **Actions**, select **User guide**. The guide opens at the right of the page, with its sections collapsed.
+3. Select a section to show its topics, or type a word in **Search the guide** at the top of the guide.
+4. Select **Close the user guide** (the X at its top right), or press Escape. The guide closes.
 
-1. In the top bar, type `guide` in the search field.
-2. In the list that opens, under **Actions**, select **User guide**.
-3. Select a section to see its topics, or type a word in **Search the guide**.
-4. When you are done, select the X at the top right of the guide, or press Escape.
-
-Use the search field (1) to find a topic and the X (2) to close the guide. Your guide shows only the sections for features your account has, so its list can differ from this one.
+Type in the search field (1) to find a topic, and select the X (2) to close the guide. You can also open it from **Settings** > **About** > **User guide** > **Open the user guide**.
 
 ![The open user guide with its search field and close button, numbered 1 and 2](images/get-around-guide-panel.svg)
 
@@ -71,31 +67,42 @@ Related: [Open a page, a setting or an action from search](search-and-assistant.
 
 ## Replay the tutorial
 
-The tutorial is a tour of the main pages. The phone and tablet apps do not have it.
+1. At the right end of the top bar, select **Settings** (the gear icon).
+2. At the bottom of the list on the left of Settings, select **About**. If the list shows only icons, select the "i" icon.
+3. Under the app name and version, select **User guide**.
+4. In the **Guided tutorial** row, select **Replay tutorial**, which also starts your first tour. Settings closes, and the first card of the tour shows over the dimmed window.
+5. Select **Next**, or press the Right arrow key, to go to the next card. **Back**, or the Left arrow key, goes back one card.
+6. On the last card, select **Done**. The tour closes, and the **Voxbi** page shows without the dimmed layer.
 
-1. At the right end of the top bar, select the gear icon.
-2. In the list on the left of Settings, select **About**. If the list shows only icons, select the "i" icon.
-3. At the top of the page, under the app name and version, select **User guide**.
-4. In the **Guided tutorial** row that appears, select **Replay tutorial**. Settings closes and the tour starts.
-5. Read each card, then select **Next** or press the Right arrow key. To go back one card, select **Back** or press the Left arrow key.
-6. On the last card, select **Done**. To leave earlier, select **Skip tour** or press Escape.
-
-If a real call comes in, the tour ends so you can answer it.
+To leave early, select **Skip tour** or press Escape. If a call comes in, the tour closes so you can answer it.
 
 Related: [Open the user guide](#open-the-user-guide), [Check your version and updates](../settings/about-and-feedback.md#check-your-version-and-updates).
 
 ## Troubleshooting
 
+### Dashboard is missing from the sidebar
+
+**Dashboard** is off for a new account.
+
+1. At the right end of the top bar, select **Settings** (the gear icon).
+2. At the bottom of the list on the left of Settings, select **Experimental**.
+3. Turn on the **Dashboard** switch. **Dashboard** shows at the top of the sidebar, above **Voxbi**.
+
 ### A page is missing from the sidebar
 
-It is not a fault: your account does not have that page, or you have not turned on **Dashboard**.
-
-To turn on **Dashboard**, see [Open a page from the sidebar](#open-a-page-from-the-sidebar). For **Contacts** and **History**, ask your administrator. For **Tempus**, ask HR. For **Calendar**, see [There is no Calendar in your left menu](../calendar/view-your-calendar.md#there-is-no-calendar-in-your-left-menu).
+For **Contacts**, **History** or **Queues**, ask your administrator. For **Tempus**, ask the person who runs Tempus at your company, and for **Calendar**, see [Calendar is missing from the sidebar](../calendar/view-your-calendar.md#there-is-no-calendar-in-your-left-menu).
 
 ### You cannot expand the sidebar
 
-The window is too narrow, so the sidebar stays collapsed and its menu has no **Expand sidebar**. Make the window wider.
+In a window narrower than 900 px, the sidebar stays collapsed and its menu has no **Expand sidebar**.
 
-### The back and forward chevrons are missing
+1. Make the window wider, to 900 px or more. The sidebar shows the page names again.
+2. If it still shows icons only, right-click the empty space below the icons and select **Expand sidebar**.
 
-The window is too narrow to show them. Make the window wider, or use the sidebar.
+### The back and forward arrows are missing
+
+The top bar hides them only in a narrow window. Make the window wider than 1000 px, and they show again left of the search field.
+
+### The guide search finds nothing
+
+The guide shows `No topic matches “...”.` when no section or topic has your words. Clear or change the text in **Search the guide**, and the sections show again.

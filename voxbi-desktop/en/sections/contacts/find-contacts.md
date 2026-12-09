@@ -11,69 +11,67 @@ locale: en
 
 ## Search your contacts
 
-1. In the sidebar, select **Contacts**.
-2. In **Filter contacts...**, type part of a name or company, such as `harbor`.
-3. In the list, select the contact. Its details open on the right.
+1. In the sidebar, select **Contacts**. Above your contacts are the search box (1), the type list (2), the sort buttons (3) and the letter bar (4).
 
-Search covers first names, last names, companies and phone numbers, not email addresses.
+   ![The Contacts toolbar numbered 1 to 4: search box, type list, sort buttons, letter bar. The figure leaves blank the details of the first contact](images/find-contacts-contacts-toolbar.svg)
+
+2. In **Filter contacts...** (1), type part of a name, company or phone number, such as `harbor`, to list only the contacts that match. If no contact matches, the list is empty and the details show **No contacts**.
+3. In the list, select the contact. Its details open to the right of the list.
+
+Search ignores capitals and accents. For a phone number, type digits from its middle or end without spaces, such as `7946`.
 
 Related: [Filter contacts by type](#filter-contacts-by-type), [Call a contact](#call-a-contact), [Search for a colleague, contact or call](../main-interface/search-and-assistant.md#search-for-a-colleague-contact-or-call).
 
 ## Filter contacts by type
 
-1. On the Contacts page, select the type list, the second box above the list. It shows **All** when the page opens.
-2. Select a type.
+1. Select the type list (2), right of the search box. A list of types opens below it.
+2. Select a type. The type list shows its name, and the contact list shows only that type.
 
 | Type | Shows |
 |---|---|
 | **Favorites** | The contacts you marked as a favorite. |
 | **Private** | Contacts only you can see. |
-| **Global** | Contacts the whole company shares and, in the Mac app, your Mac's contacts. |
-| **Local** | Only your Mac's contacts, labeled **Personal**. In the Mac app, not in a browser. |
-| **Odoo**, **Microsoft** | Contacts from your company's Odoo business software or Microsoft 365 account. Shown only if your company connected it. If one is missing, ask your administrator. |
+| **Blocked** | Contacts marked as blocked. |
+| **Global** | Contacts your whole company shares. In the Mac app, also your Mac's contacts. |
+| **Local** | Mac app only: your Mac's contacts, labeled **Personal**. |
+| **Odoo** | Only if your company connected Odoo: contacts from Odoo. |
+| **Microsoft** | Only if your company connected Microsoft 365: contacts from Microsoft 365. |
 
-Contacts your administrator shares with you and selected colleagues are labeled **Group**. There is no Group type: find them under **All**.
+There is no type for contacts labeled **Group**, so find them under **All**. A type with no contacts, such as **Favorites** before your first star, leaves the list empty and shows **No contacts**.
 
 Related: [Search your contacts](#search-your-contacts), [Mark a contact as a favorite](#mark-a-contact-as-a-favorite), [Add a contact](add-and-edit-contacts.md#add-a-contact).
 
 ## Sort contacts and jump to a letter
 
-Find the name order list (3), sort direction (4) and letter bar (5) above the list.
+1. Select the gray A to Z icon (3), right of the type list. A list of name orders opens below it.
+2. Select **First name** or **Last name**. With **Last name**, the list shows and sorts names last name first, such as `Keller Martin`.
+3. Optional: To sort from Z to A, select the gray up arrow at the right end of the sort buttons (3). The arrow then points down.
+4. In the letter bar (4), select a letter. The list scrolls to the first name that starts with it.
 
-![The Contacts toolbar with the search box, type list, name order list, sort direction and letter bar, numbered 1 to 5](images/find-contacts-contacts-toolbar.svg)
-
-1. On the Contacts page, select the name order list (3).
-2. Select **First name** or **Last name**. With Last name, the list shows Keller Martin and sorts by Keller.
-3. Optional: To sort from Z to A, select the sort direction (4).
-4. In the letter bar (5), select the first letter of the name as the list shows it. With Last name selected, that is the last name.
-
-The list scrolls to the first contact with that letter. Gray letters have no contacts.
+Gray letters have no contacts in the list. Voxbi saves your name order and sort direction to your account.
 
 Related: [Search your contacts](#search-your-contacts), [Filter contacts by type](#filter-contacts-by-type).
 
 ## Call a contact
 
-1. On the Contacts page, select the contact in the list.
-2. In the **Phone** section, find the number you want to call.
-3. Select the green call button at the end of that number's row (2), not the trash icon left of it.
+In a contact's details, the green button at the end of each number row calls that number (2).
 
-   ![The detail panel for Martin Keller, with Add Favorite (1) and the call button on a phone number (2) marked](images/find-contacts-contacts-detail.svg)
+![Martin Keller's details, with Add Favorite (1) and the green call button of his first number (2) marked](images/find-contacts-contacts-detail.svg)
 
-A card marked **Calling** appears at once at the top right of the window. A call you were on goes on hold.
+1. In the list, select the contact. Its details open to the right of the list.
+2. Under **Phone**, select the green call button at the right end of the number's row (2). On a contact you can edit with two or more numbers, the gray trash icon left of it removes the number instead.
+3. Allow Voxbi to use your microphone when your browser asks on your first call, or macOS asks as the Mac app starts.
 
-The person you call sees your line, the work number at the top of the sidebar: see [Choose the line you call from](../main-interface/make-calls.md#choose-the-line-you-call-from). With deskphone calls on (the deskphone icon, left in the top bar), your deskphone rings instead.
+A card labeled **Calling** opens at the top right, below the top bar, and a call you were on goes on hold.
 
-Under **Recent calls**, a row's green button calls back.
-
-Related: [Mark a contact as a favorite](#mark-a-contact-as-a-favorite), [Open the details of a call](../history/open-a-call.md#open-the-details-of-a-call).
+Related: [Mark a contact as a favorite](#mark-a-contact-as-a-favorite), [Choose the line you call from](../main-interface/make-calls.md#choose-the-line-you-call-from), [Control a call on your deskphone](../main-interface/answer-and-manage-calls.md#control-a-call-on-your-deskphone).
 
 ## Mark a contact as a favorite
 
-1. On the Contacts page, select the contact in the list.
-2. In the contact's panel, select **Add Favorite** (1 in the figure above).
-3. Check that a star shows right after the contact's name in the list. No message appears.
+1. In the list, select the contact. Its details open to the right of the list.
+2. Select **Add Favorite** (1 in the figure above), below the contact's name. A gold star appears after the name in the list, and the button changes to **Remove favorite**.
 
-To see only your favorites, select **Favorites** in the type list. To remove the star, select the contact, then select **Remove favorite**.
+Your colleagues do not see your stars. To remove a star, select **Remove favorite**.
 
 Related: [Filter contacts by type](#filter-contacts-by-type), [Call a contact](#call-a-contact).
 
@@ -81,19 +79,29 @@ Related: [Filter contacts by type](#filter-contacts-by-type), [Call a contact](#
 
 ### The list shows only some of your contacts
 
-The search box keeps your last search, even after you leave Contacts.
+The search box keeps your last search, even after you leave Contacts or reload Voxbi. The type list shows **All** again each time you open Contacts.
 
-1. Clear the search box.
+1. In the search box, select the gray close icon at the right end of the box. The full list returns.
 2. In the type list, select **All**.
 
 ### A contact is missing
 
-The list loads when Voxbi Desktop starts. Restarting it picks up a colleague's new contact. Another person's **Private** contacts never show.
+Voxbi loads your contacts when it starts, and another person's private contacts never show.
 
-1. Clear the search box and select **All** in the type list.
-2. Quit the Mac app from its menu bar icon and open it again. In a browser, reload the page.
-3. If the contact is still missing, add it yourself. See [Add a contact](add-and-edit-contacts.md#add-a-contact).
+1. Clear the search and the type as in [The list shows only some of your contacts](#the-list-shows-only-some-of-your-contacts).
+2. In the Mac app, if your Mac's contacts are missing, open the privacy settings of your Mac and allow Voxbi to use your contacts. See [Contacts, calendars and accessibility (Mac)](../getting-started/permissions.md#contacts-calendars-and-accessibility-mac).
+3. In a browser, reload the page. In the Mac app, select **Quit** in its menu bar icon's menu, then open the app again.
+4. If the contact is still missing, add it yourself as in [Add a contact](add-and-edit-contacts.md#add-a-contact).
+
+### A star disappears
+
+Voxbi keeps stars only on contacts saved in Voxbi, not on contacts labeled **Personal**, **Odoo** or **Microsoft**.
+
+To keep a star, add the person as your own contact, as in [Add a contact](add-and-edit-contacts.md#add-a-contact), and mark that contact.
 
 ### Nothing happens when you select the call button
 
-Voxbi lost its phone connection. Look for a notice at the top of the window. If it is **Reconnecting…**, call again once it goes away. For other notices, see [The number disappears, but no call starts](../main-interface/make-calls.md#the-number-disappears-but-no-call-starts).
+Voxbi has lost its phone connection, and after 6 seconds shows a notice, unless you closed that notice earlier.
+
+1. Under the top bar, look for **Reconnecting…** or **Phone connection unauthorized**. At the top right, look for **Phone not set up**.
+2. Follow the notice as [Read connection and call quality notices](../main-interface/notifications-and-desktop-app.md#read-connection-and-call-quality-notices) describes.

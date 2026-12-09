@@ -2,7 +2,7 @@
 title: Validations
 manual: voxbi-desktop
 section: tempus
-roles: [manager who validates]
+roles: [validator]
 applies_to: { app: Voxbi Desktop, platforms: [web, macos], min_version: "" }
 index: [approve leave, reject request, approve absence, approve home office, approve correction, validator, pending requests, approval]
 legal: []

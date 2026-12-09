@@ -2,7 +2,7 @@
 title: Edit schedules
 manual: voxbi-desktop
 section: tempus
-roles: [manager who validates]
+roles: [validator]
 applies_to: { app: Voxbi Desktop, platforms: [web, macos], min_version: "" }
 index: [edit schedule, rota, roster, plan shifts, assign employee, slot, double-booked, send schedule]
 legal: []

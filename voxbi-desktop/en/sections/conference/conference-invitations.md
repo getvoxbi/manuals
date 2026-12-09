@@ -4,78 +4,84 @@ manual: voxbi-desktop
 section: conference
 roles: [user]
 applies_to: { app: Voxbi Desktop, platforms: [web, macos], min_version: "" }
-index: [conference invitation, invitation card, join a video call, decline an invitation, ignore an invitation, meeting invite pop-up, guest link, join without an account]
+index: [conference invitation, invitation card, join a video call, decline an invitation, ignore an invitation, meeting invite pop-up, guest link, join without an account, invitation chime]
 legal: []
 locale: en
 ---
 
 ## Join from an invitation
 
-When a colleague invites you to a video meeting, a **Conference invitation** card opens at the top right of the page you are on. Each meeting takes place in a room, which Voxbi also calls a conference.
-
-A chime repeats while the card is open. If the Mac app is minimized or closed, the card also opens at the bottom right of your screen.
+When a colleague invites you to a room you are not in, a **Conference invitation** card opens and a chime repeats while it is open. The card has **Join** (1), **Ignore** (2), **Decline** (3) and an 80-second bar (4).
 
 ![The invitation card: Join (1), Ignore (2), Decline (3), and the bar that counts down 80 seconds (4)](images/conference-invitations-invite-card.svg)
 
-1. On the card, check who is inviting you, the room name, and any message they added.
-2. Select **Join** (1).
-3. On the join screen, check your picture in the preview, then speak and watch the level bar below it move.
-4. Select **Join**.
+1. On the card at the top right, read who invites you and, if shown, the room name and message. With the Mac app minimized or closed, the card opens at the bottom right of your screen.
+2. Select **Join** (1). The join screen opens.
+3. If your browser or macOS asks for your camera and microphone, allow them.
+4. Select **Join** at the bottom of the join screen. A tile shows for each person in the room, yours included.
 
-Video tiles of the people in the room, yours included, then replace the join screen.
-
-A microphone or camera icon crossed out on the preview is off: select it to turn it on. To change devices, see [Check your camera and microphone before joining](in-a-meeting.md#check-your-camera-and-microphone-before-joining).
-
-On the **Conference** page (**Conference** in the sidebar), the join screen fills the page. On any other page, it opens in a small window at the bottom right of the app. To open it full size, select the icon with two diagonal arrows on the preview, next to the microphone and camera buttons.
-
-Related: [Keep a meeting open in a small window](in-a-meeting.md#keep-a-meeting-open-in-a-small-window), [Join a room](find-and-join-rooms.md#join-a-room).
+Related: [Check your camera and microphone before joining](in-a-meeting.md#check-your-camera-and-microphone-before-joining), [Keep a meeting open in a small window](in-a-meeting.md#keep-a-meeting-open-in-a-small-window), [Join a room](find-and-join-rooms.md#join-a-room).
 
 ## Decline an invitation
 
-1. On the card, select **Decline** (3). The card asks for an optional comment.
-2. Optional: Before the bar under the comment box runs out (10 seconds), select the box and type a comment, up to 200 characters. Otherwise the card sends your answer without a comment.
-3. Select **Decline**, next to **Back**.
+1. On the card, select **Decline** (3). The card asks for an optional comment and shows a 10-second bar.
+2. Optional: Select the comment box, which stops the bar, and type up to 200 characters. Left alone for 10 seconds, the card sends your decline with no comment.
+3. Select **Decline**, next to **Back**. The card closes, and your inviter sees "Invitation declined" with your comment, if you wrote one.
 
-The card closes. The person who invited you sees "Invitation declined" and your comment, if you added one. To go back to the invitation instead, select **Back**.
+**Back** returns to the invitation and restarts the 80-second bar. If your inviter manages the room, a decline also removes a private room you did not create from your **Conference** page.
 
 Related: [Ignore an invitation](#ignore-an-invitation), [Join from an invitation](#join-from-an-invitation).
 
 ## Ignore an invitation
 
-Pick this answer to say "not now", and Decline to say "no". The person who invited you sees "Invitation ignored". If the room is in your list on the **Conference** page, it stays there.
+**Ignore** keeps you on the room's invited list, so a room on your **Conference** page stays there.
 
-If it is not in that list, the card is your only way in, so join before it closes. To check, select **Conference** in the sidebar before you answer. The card stays on top and keeps counting down.
+1. On the card, select **Ignore** (2). The card asks for an optional comment and shows a 10-second bar.
+2. Optional: Select the comment box and type up to 200 characters, as for a decline.
+3. Select **Ignore**, next to **Back**. The card closes, and your inviter sees "Invitation ignored" with your comment, if you wrote one.
 
-1. On the card, select **Ignore** (2).
-2. Optional: Type a comment, as described in [Decline an invitation](#decline-an-invitation).
-3. Select **Ignore**, next to **Back**.
-
-The card closes. To close the card without telling anyone, select the X at the top right of the card. If you do nothing, the card closes by itself after 80 seconds.
+To close the card without telling anyone, select the X at its top right, or wait 80 seconds.
 
 Related: [Find a room](find-and-join-rooms.md#find-a-room), [Troubleshooting](#troubleshooting).
 
 ## Help a guest from outside the company join
 
-A guest needs a web browser and the room link. They do not need a Voxbi account or an app. To send the link, see [Copy an invitation link](find-and-join-rooms.md#copy-an-invitation-link).
+Send the room link and these steps to your guest, who needs a web browser but no Voxbi account or app. On a first visit, **Your name** (1) is empty and **Join** (2) cannot be selected yet.
 
-Tell your guest to:
+![The guest join screen: the Your name field (1) and the Join button (2), which works once a name is typed](images/conference-invitations-guest-join.svg)
 
-1. Open the link.
-2. When the browser asks, allow the camera and microphone. A guest who refuses can still join.
-3. In **Your name**, type a name. **Join** stays grayed out until they do.
-4. Select **Join**.
+1. Open the link in a web browser. Before the start time, "Conference not started yet" shows, then the join screen opens.
+2. When the browser asks for the camera and microphone, allow them. After a refusal, you can still join without them.
+3. In **Your name** (1), type your name, up to 40 characters. After a first join in the same browser, the name is filled in.
+4. Select **Join** (2), or press Return. The meeting opens.
 
-The guest then sees "Joining the meeting…" until they are in.
-
-Related: [Invite people outside the company](create-a-conference.md#invite-people-outside-the-company), [A guest says the invitation expired](create-a-conference.md#a-guest-says-the-invitation-expired).
+Related: [Copy an invitation link](find-and-join-rooms.md#copy-an-invitation-link), [Invite people outside the company](create-a-conference.md#invite-people-outside-the-company).
 
 ## Troubleshooting
 
 ### You missed or closed the invitation and cannot find the room
 
-Either the room is private and only people added to it can see it, or it has expired. An expired room shows only to the person who created it.
+The room is private and you are not on its invited list or among its admins, or it expired or was deleted. Someone else's expired room never shows, and your own shows only with **Show expired** turned on.
 
 1. In the sidebar, select **Conference** and look for the room.
-2. If it is not there, ask the person who invited you to invite you again or to add you to the room. A new invitation opens a new card.
+2. If it is not there, ask your inviter to invite you again or to add you to the room. A new **Conference invitation** card opens.
 
 Related: [A room is missing from your list](find-and-join-rooms.md#a-room-is-missing-from-your-list).
+
+### You or your guest cannot get into the room
+
+The screen names the reason, such as "This room is locked" or "Invitation expired".
+
+1. If **Try again** shows, select it.
+2. If it does not, ask your inviter for a new link.
+
+Related: [A guest says the invitation expired](create-a-conference.md#a-guest-says-the-invitation-expired).
+
+### The invitation makes no sound
+
+The chime plays at your **Ringing volume**, and 0% silences it. If **Audio** is missing from Settings, see [Audio is missing from Settings](../settings/audio.md#audio-is-missing-from-settings).
+
+1. Select the gear icon at the right end of the top bar, then **Audio**.
+2. In the **Ringing** card, drag the **Ringing volume** slider above 0%.
+
+Related: [Choose where calls ring](../settings/audio.md#choose-where-calls-ring).

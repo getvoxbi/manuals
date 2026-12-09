@@ -11,111 +11,110 @@ locale: en
 
 ## Dial a number
 
-The sidebar top holds the work number you call from (1), the number field (2), the keypad button (3) and the green call button (4).
+A typed number sits in the number field (1), above the **Dialpad** button (2) and the green call button with its phone icon (3).
 
-![Top of the sidebar: the work number you call from, the number field, the keypad button and the green call button, numbered 1 to 4](images/make-calls-sidebar-dialer.svg)
+![Top of the sidebar with a number typed: the number field, the Dialpad button and the green call button, numbered 1 to 3](images/make-calls-sidebar-dialer.svg)
 
-1. In the sidebar, select the number field.
-2. Type or paste a number, or type part of a name.
-3. Press Enter or select the call button. If you typed a name, select the person in the list under the field instead.
+1. In the sidebar, select the number field under the Voxbi logo.
+2. Type a number, or 2 or more letters of a name.
+3. Press Enter, or select the green call button under the field at the right. A call card marked **Calling**, with a **Cancel** button, appears at the top right under the top bar.
+4. If your browser or macOS asks whether Voxbi may use your microphone, allow it.
 
-A call card with the tag **Calling** appears at the top right of the window, under the top bar. You can drag it. If you were already on a call, that call goes on hold.
+When the other person answers, the tag changes to **Connected** and **Cancel** changes to **Hang up**.
 
-With a name, Enter calls the first person in the list. To call your last number again, press Enter twice in the empty field.
+| In the number field | Enter or the call button does this |
+|---|---|
+| A name that matches someone | Calls the first person in the list of **Recent calls**, **Extensions** and **Contacts** under the field. Select another person in the list to call them instead. |
+| Nothing | Fills in the last number you called. Press Enter again to call it. |
 
-The field also takes `###`, to take over your call from another device, and `*` plus an extension, to pick up a colleague's ringing call.
-
-Related: [Handle several calls at once](answer-and-manage-calls.md#handle-several-calls-at-once).
+Related: [Handle several calls at once](answer-and-manage-calls.md#handle-several-calls-at-once), [Control a call on your deskphone](answer-and-manage-calls.md#control-a-call-on-your-deskphone).
 
 ## Use the keypad
 
-1. In the sidebar, select the keypad button, left of the call button. If the sidebar is a narrow strip of icons, select the keypad icon at its top.
-2. Select the keys of the number. For `+`, hold `0` for half a second.
-3. Optional: To fix a mistake, select the backspace key right of **Call**. To start again, select the x at the right end of the number, at the top of the keypad.
-4. Select **Call**. A call card marked **Calling** appears at the top right of the window.
+1. In the sidebar, select **Dialpad** (the keypad icon), left of the green call button. If the sidebar is a narrow strip of icons, select **Make a call** (the keypad icon) at its top.
+2. On the keypad that opens, select the keys of the number. For `+`, hold `0` for half a second.
+3. Optional: To delete the last digit, select the backspace button right of **Call**.
+4. Select **Call**, at the bottom left of the keypad. A call card marked **Calling** appears at the top right under the top bar.
+5. If your browser or macOS asks whether Voxbi may use your microphone, allow it.
 
-The keypad stays open. To close it, select anywhere outside it. Drag its background to move it.
+The keypad stays open after the call starts. To close it, select anywhere outside it.
 
-During a connected call, the keys send tones to the other side instead, for menus such as "press 1 for sales".
-
-Related: [Send keypad tones during a call](answer-and-manage-calls.md#send-keypad-tones-during-a-call).
+Related: [Send keypad tones during a call](answer-and-manage-calls.md#send-keypad-tones-during-a-call), [Collapse or expand the sidebar](get-around.md#collapse-or-expand-the-sidebar).
 
 ## Choose the line you call from
 
-A line is one of your work numbers: your own, your team's or the company's. It decides which number people see when you call them.
+If your administrator gave you other work numbers, your name shows above the number field. In the open list, each company line shows its name and number, or only its number if it has no name (1).
 
-1. At the top of the sidebar, select the name or number above the number field.
-2. Select a line. The top of the sidebar now shows that line.
+![The open list above the number field: your name and extension first, then two company lines, with the main line marked 1](images/make-calls-identity-open.svg)
 
-In the open list, the company's main line is marked 1.
+1. At the top of the sidebar, select your name above the number field. A list opens with your name and extension first, then your other lines.
+2. Select the line whose number you want people outside the company to see. The list closes, and its name or number shows above the number field until you change it.
+3. Optional: To call from your default number again, select the line above the number field, then select your name, the first entry in the list.
 
-![The list of lines open at the top of the sidebar, with the company's main line marked 1](images/make-calls-identity-open.svg)
-
-The first entry, your name and extension, calls from the number your administrator set as your default.
-
-Your choice applies to every call you start, from any screen, until you change it, even after a restart. Choose before you call: a call keeps the line it started with.
-
-People outside the company see the number of that line with your name. Colleagues see your extension.
-
-To silence one line with do not disturb, select the icon at its right end in the open list. It is a moon on a Mac, a circle with a minus sign elsewhere; no icon means your account has no do not disturb.
-
-If there is no name or number above the number field, you always call from your one line. To get another number, ask your administrator.
-
-Related: [Dial a number](#dial-a-number).
+Related: [Dial a number](#dial-a-number), [Turn do not disturb on or off](status-and-do-not-disturb.md#turn-do-not-disturb-on-or-off).
 
 ## Call a number you selected
 
-Use this for a number in an email or a web page, in the Mac app. If **Settings** > **Phone** has no **Keyboard shortcuts** block, you are in a browser, where this task does not work.
+This works in the Mac app only, not in a web browser.
 
-1. Before your first call this way, open **Settings** (the gear icon in the top bar) > **Phone**. Later calls start at step 3.
-2. If it shows **Accessibility permission needed**, select **Open Accessibility settings** and turn on Voxbi in the list. Accessibility is the Mac permission that lets Voxbi copy text from other apps.
-3. Select the number. If you cannot select it, copy it.
-4. Press `Cmd+Shift+F8`.
-5. In **Call number?**, check that the text is the number you want, then select **Call**, or **Cancel** to stop. A call card marked **Calling** appears at the top right of the window.
+1. In the top bar, select **Settings** (the gear icon at the right), then select **Phone**.
+2. Under **Keyboard shortcuts**, if a box titled **Accessibility permission needed** shows, select **Open Accessibility settings** in it. System Settings opens.
+3. In System Settings, enable Voxbi under Privacy & Security, then Accessibility. If Voxbi is missing there, add it with the `+` button.
+4. In another app, select the number, or copy it.
+5. Press `Cmd+Shift+F8`. Voxbi comes to the front and opens **Call number?** with the number.
+6. Check the number, then select **Call**. A call card marked **Calling** appears at the top right under the top bar.
 
 Related: [Set keyboard shortcuts](notifications-and-desktop-app.md#set-keyboard-shortcuts), [Open phone links in Voxbi](../settings/phone.md#open-phone-links-in-voxbi).
 
 ## Call back from your latest calls
 
-1. If **Latest calls** is not at the bottom of the sidebar, turn on its switch in **Settings** (the gear icon in the top bar) > **Phone**.
-2. In **Latest calls**, select the person.
-3. In the menu that opens, select **Call**. A call card marked **Calling** appears at the top right of the window.
+1. In the top bar, select **Settings** (the gear icon at the right), then select **Phone**.
+2. Turn on the **Latest calls** switch. Once your history has a call, **Latest calls** shows near the bottom of the sidebar, above the status changer.
+3. In **Latest calls**, select the person. A menu opens.
+4. Select **Call**. A call card marked **Calling** appears at the top right under the top bar.
 
-To see the call in your history instead, select **Open call detail** in that menu.
+With **Latest calls** turned on, the first call (1) has its menu open with **Call** (2).
 
-The list shows your 3 most recent calls: made, received and missed.
+![Latest calls at the bottom of the sidebar, with the menu of the first call open and Call marked 2](images/make-calls-latest-calls.svg)
 
-The list hides when the sidebar is collapsed or the window is too short. Expand the sidebar or make the window taller.
-
-Related: [Call back from the history](../history/browse-call-history.md#call-back-from-the-history).
+Related: [Show your latest calls in the sidebar](../settings/phone.md#show-your-latest-calls-in-the-sidebar), [Call back from the history](../history/browse-call-history.md#call-back-from-the-history).
 
 ## Troubleshooting
 
 ### The number disappears, but no call starts
 
-Look for one of these notices. **Reconnecting…** and **Phone connection unauthorized** show as a bar across the window under the top bar. **Phone not set up** shows as a notice at the top right.
+Voxbi has no connection to the phone system, and after 6 seconds a notice shows under the top bar.
 
-| Notice | Do this |
+1. If **Reconnecting…** shows at the top left, wait until it goes away, then call again.
+2. If **Phone connection unauthorized** or **Phone not set up** shows, follow [Read connection and call quality notices](notifications-and-desktop-app.md#read-connection-and-call-quality-notices).
+3. If **Microphone access is blocked** shows across the page, follow [Microphone](../getting-started/permissions.md#microphone).
+
+### There is no number field
+
+The sidebar is collapsed to a strip of icons, or calls are off for your account.
+
+1. Right-click an empty part of the sidebar and select **Expand sidebar**. The number field comes back.
+2. If **Expand sidebar** is missing, make the window wider.
+3. If the sidebar has no **Make a call** keypad icon at its top, ask your administrator to turn on calls for your account.
+
+### "No callable number found" appears
+
+1. Check the spelling of the name, then select the person in the list.
+2. If the person is missing, type their number.
+
+### Dialing `###` or another code fails
+
+| Message | What to do |
 |---|---|
-| **Reconnecting…** | Wait until the notice goes away, then call again. |
-| **Phone connection unauthorized** | See [Read connection and call quality notices](notifications-and-desktop-app.md#read-connection-and-call-quality-notices). |
-| **Phone not set up** | Open **Settings** > **Diagnostics**, run the tests and send the report to your administrator. |
+| `No call to pick up from another device` | Answer the call on your other device, then dial `###`. |
+| `You cannot pick up calls for extension {number}` | Ask your administrator to let you pick up this colleague's calls. |
+| `Voxbi does not know the code {code}` | Dial `###` alone, with nothing after it. |
 
-For the report, see [Copy a report for your administrator](../settings/diagnostics.md#copy-a-report-for-support).
+### `Cmd+Shift+F8` does not call the selected number
 
-If **Microphone access is blocked** shows under the top bar, allow the microphone: see [Microphone](../getting-started/permissions.md#microphone). If there is no notice at all, call again.
+Without Accessibility permission, Voxbi offers the text you last copied, not your selection.
 
-### There is no number field or keypad
+1. If **Accessibility permission needed** shows in **Settings** > **Phone**, select **Open Accessibility settings**. In System Settings, enable Voxbi under Privacy & Security, then Accessibility.
+2. Select or copy the number again, then press `Cmd+Shift+F8`.
 
-Your sidebar is collapsed, or calling is off for your account. A collapsed sidebar is a narrow strip of icons. It collapses by itself when the window is narrow.
-
-1. If the sidebar has a keypad icon, select it to dial.
-2. Right-click an empty part of the sidebar and choose **Expand sidebar** to get the number field back. If that choice is missing, make the window wider.
-3. If the sidebar has no keypad icon, ask your administrator to turn on calling for your account.
-
-### The message "No callable number found" appears
-
-No one in the list matches the name you typed.
-
-1. Check the spelling, or type more of the name, and select the person in the list.
-2. If the person is not listed, type their number instead.
+Related: [Copy a report for your administrator](../settings/diagnostics.md#copy-a-report-for-support), [A shortcut does nothing](notifications-and-desktop-app.md#a-shortcut-does-nothing).

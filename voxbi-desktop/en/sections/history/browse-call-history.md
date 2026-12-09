@@ -11,99 +11,110 @@ locale: en
 
 ## Filter calls by type and period
 
-1. In the sidebar, select **History**.
-2. Select the type filter, which reads **All calls**, and choose **Missed**, **Incoming** or **Outgoing**.
-3. Select the period filter, which reads **Any time**, and choose **Last 2 days**, **Last week** or **Last month**.
-4. Select **Clear filters** to reset both filters and the search box. The filters also reset each time you open History.
+1. In the sidebar, select **History**. The toolbar at the top of the content area shows the search box, **All calls** and **Any time**.
+2. To filter by type, select **All calls**, right of the search box, then **Missed**, **Incoming** or **Outgoing**. The button shows your choice, and a bar with the count and **Clear filters** (1) appears above the list.
+3. To filter by period, select **Any time**, right of the type filter, then **Last 2 days**, **Last week** or **Last month**. The button shows your choice, and the list shows only the calls that match both filters.
+4. Optional: To see all calls again, select **Clear filters** at the right end of the bar. The buttons read **All calls** and **Any time** again.
 
-Check the result after step 3: the number of matching calls and **Clear filters** (1) are above the list.
+With **Missed** and **Last week** selected, the bar shows the count and **Clear filters** (1). The filters reset when you leave **History**.
 
-![History filtered to Missed and Last week: two missed calls, the count 2 entries and the Clear filters button, numbered 1](images/browse-call-history-history-filtered.svg)
+![History filtered to Missed and Last week: two missed calls, the count 2 entries and Clear filters, numbered 1](images/browse-call-history-history-filtered.svg)
 
 | Filter | Shows |
 |---|---|
-| Missed | Calls to you that you did not answer. |
-| Incoming | Every call to you, the missed ones included. |
-| Outgoing | Every call you made. A call nobody picked up has a red name, reads Outgoing · Not answered and is not under Missed. |
-| Last 2 days | Today and yesterday. |
-| Last week | Today and the 6 days before. |
-| Last month | Today and the 30 days before. |
+| **Missed** | Calls to you that nobody answered. |
+| **Incoming** | Calls to you, the missed ones included. |
+| **Outgoing** | Calls you made. A call nobody answered has a red name and reads **Outgoing** · **Not answered**. It is not under **Missed**. |
+| **Last 2 days** | Today and yesterday. |
+| **Last week** | Today and the 6 days before. |
+| **Last month** | Today and the 30 days before. |
 
 Related: [Search the call history](#search-the-call-history), [Open the details of a call](open-a-call.md#open-the-details-of-a-call).
 
 ## Search the call history
 
 1. In the sidebar, select **History**.
-2. Select the search box, **Filter call history...**.
-3. Type part of a name or number.
-4. Select the x in the search box to empty it.
+2. Select the search box, **Filter call history...**, at the left of the toolbar.
+3. Type part of a name or a number. The list shows only the calls that match, and the bar above it shows their count.
+4. Optional: To empty the search box, select the x icon at its right end. The type and period filters keep their choice.
 
-After step 3, the count of matches shows above the list.
+Search also reads your contacts' names, and the name or number after **Via** that some calls show on their second line. In a number, spaces, dashes and a leading `+` or `00` do not change the result.
 
-Search also reads the name and number after **Via** at the end of some calls' second line.
-
-Type numbers without spaces or dashes, for example `0155` to find calls with Oliver Grant (`+44 20 7946 0155`).
-
-Opened from a missed-call banner in the Mac app, History shows only that caller's calls until you select **Clear filters**.
-
-Related: [Filter calls by type and period](#filter-calls-by-type-and-period), [Search does not find a name you see in the list](#search-does-not-find-a-name-you-see-in-the-list), [Respond to a missed-call notification](../main-interface/notifications-and-desktop-app.md#respond-to-a-missed-call-notification).
+Related: [Filter calls by type and period](#filter-calls-by-type-and-period), [Search for a colleague, contact or call](../main-interface/search-and-assistant.md#search-for-a-colleague-contact-or-call), [Respond to a missed-call notification](../main-interface/notifications-and-desktop-app.md#respond-to-a-missed-call-notification).
 
 ## Call back from the history
 
 1. In the sidebar, select **History**.
-2. Find the call: a missed call has a red name and reads Missed call below it. To see only missed calls, set the type filter above the list to **Missed**.
-3. Move the pointer over the call.
-4. Select the green call button (the phone icon) at the right of the call, where the time was.
+2. Find the call. A missed call has a red name and reads **Missed call** on its second line.
+3. Point at the call. The green call button (the phone icon) replaces the time at the right end of the row.
+4. Select the green call button. A call card marked **Calling** appears at the top right, under the top bar.
+5. On your first call, your browser asks whether Voxbi may use your microphone. Allow it.
 
-A call card appears on the right of the window. There is no confirmation step.
+macOS asks whether Voxbi may use the microphone as the Mac app starts. The green call button (4) shows on the row under the pointer, below the search box (1) and the filters (2, 3).
 
-To choose the number people see, see [Choose the line you call from](../main-interface/make-calls.md#choose-the-line-you-call-from).
+![The History list: search box (1), type filter (2), period filter (3) and the green call button on the row under the pointer (4)](images/browse-call-history-history-list.svg)
 
-Look for the green call button (4), below the search box (1) and the filters (2, 3).
+| On a row | What it does |
+|---|---|
+| Green call button, at the right end | Calls the number at once. On a call with no number, it does nothing. |
+| Number on the second line | Calls the number at once. |
+| Name or an empty part of the row | Opens the call's details. |
+| Person icon with a plus, left of the call button | Saves the number in a new or existing contact. It shows only for a number that is not a colleague's or a saved contact's. |
+| Right-click anywhere on the row | For a call with a number, opens a menu with **Call**, **Video call** and **Copy number**. During a call, the menu also has **Transfer call**. A call with no number has only **Copy name**. |
 
-![The History list: search box (1), type filter (2), period filter (3) and the green call button on the call under the pointer (4)](images/browse-call-history-history-list.svg)
-
-Selecting the name opens the call's details instead of calling.
-
-To [save a new number as a contact](../contacts/add-and-edit-contacts.md#save-a-number-as-a-contact), select the add-person icon left of the call button.
-
-Related: [Open the details of a call](open-a-call.md#open-the-details-of-a-call), [Show your latest calls in the sidebar](../settings/phone.md#show-your-latest-calls-in-the-sidebar).
+Related: [Open the details of a call](open-a-call.md#open-the-details-of-a-call), [Save a number as a contact](../contacts/add-and-edit-contacts.md#save-a-number-as-a-contact), [Show your latest calls in the sidebar](../settings/phone.md#show-your-latest-calls-in-the-sidebar).
 
 ## Scroll back through older calls
 
-1. In the sidebar, select **History**.
-2. Scroll down the list. Older calls load as you go.
-3. Select the up-arrow button in the bottom-right corner to go back up.
+1. In the sidebar, select **History**. With no filter or search on, calls show newest first, under the date headings in the table below.
+2. Scroll down the list. Older calls show 50 at a time as you near the end.
+3. Optional: Select the purple up-arrow button at the bottom right of the content area, which shows once you scroll down. The newest calls are back at the top.
 
-With no filter or search, the list groups calls under **Today**, **This week** (1 to 6 days ago), **Last month** (7 to 30 days ago) and **Earlier**.
+A heading with no calls is left out. While **Loading older calls…** shows above the list, Voxbi is still downloading older calls.
 
-Related: [Filter calls by type and period](#filter-calls-by-type-and-period), [You cannot find an older call](#you-cannot-find-an-older-call).
+| Heading | Calls from |
+|---|---|
+| **Today** | Since midnight |
+| **This week** | 1 to 6 days ago |
+| **Last month** | 7 to 30 days ago |
+| **Earlier** | 31 or more days ago, or with no date |
+
+Related: [Filter calls by type and period](#filter-calls-by-type-and-period), [Change your date format](../settings/user.md#change-your-date-format), [You cannot find an older call](#you-cannot-find-an-older-call).
 
 ## Troubleshooting
 
-### History says No calls match these filters, but no filter is on
+### History shows "Could not load call history"
 
-Your calls have not loaded yet, or could not load.
+The connection failed, or your account has no extension.
 
-1. Wait 1 minute.
-2. Check your internet connection, then sign out and sign in again.
-3. If the list is still empty, ask your administrator to check that your account has an extension number.
+1. Check your internet connection, then select **Try again** at the right of the notice. The notice goes away and your calls show.
+2. If the notice comes back, ask your administrator to check that your account has an extension.
+
+### History shows "Session expired"
+
+Your sign-in is no longer valid, so Voxbi stops loading calls and shows no **Try again**.
+
+1. [Sign out](../getting-started/sign-in.md#sign-out), then sign in again.
+2. In the sidebar, select **History**. Your calls show in the list.
+
+### History shows "No calls match these filters" with no filter on
+
+With no filter or search on, this message means your account has no calls yet.
 
 ### You cannot find an older call
 
-After you sign in, older calls keep loading in the background. Search and filters do not find them until they have loaded.
+Search and filters read only the calls Voxbi has downloaded, and older calls download in the background after you sign in.
 
-1. Select **Clear filters**.
-2. Wait 1 minute and look again.
-
-### Search does not find a name you see in the list
-
-Search does not read names that come from your contacts, and the list does not mark them. Search the number on the call's second line instead, without spaces.
+1. Wait until **Loading older calls…** or **Older calls are still loading. More matches may appear.** is gone from above the list.
+2. If a filter is on, select **Clear filters** at the right of the bar above the list. The list shows your calls under date headings again.
 
 ### The call button does nothing
 
-The call has no number, for example a call shown as Unknown, or Voxbi Desktop has lost its connection for calls. For the notices that tell you so, see [Read connection and call quality notices](../main-interface/notifications-and-desktop-app.md#read-connection-and-call-quality-notices).
+A call with no number, such as a call shown as `Unknown`, cannot be called back. If the call has a number, Voxbi has no phone connection.
+
+1. If **Reconnecting…**, **Phone connection unauthorized** or **Phone not set up** shows, follow [Read connection and call quality notices](../main-interface/notifications-and-desktop-app.md#read-connection-and-call-quality-notices).
+2. When the notice is gone, select the green call button again. A call card marked **Calling** appears.
 
 ### Your sidebar has no History
 
-Calling is off for your account. Ask your administrator to turn it on.
+**History** shows only when calls are on for your account. Ask your administrator to turn on calls for your account.

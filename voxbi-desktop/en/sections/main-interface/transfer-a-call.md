@@ -11,54 +11,42 @@ locale: en
 
 ## Transfer a call now
 
-Use this when your colleague can take the caller without a word from you.
+In this call with a colleague, find the list of matches (1), the X icon (2), **Talk first** (3) and **Transfer now** (4).
 
-1. On the card of your connected call, select **Transfer**, to the right of **Hang up**.
-2. In **Number to transfer to**, type at least two letters of your colleague's name or their extension; a list of matches opens below the field.
+![Call with colleague Jan de Vries, 106, in transfer mode: Tom typed, Tom Reuter, 104, in the list, and the X, Talk first and Transfer now, numbered 1 to 4](images/transfer-a-call-transfer-mode.svg)
 
-   While you type, find the list (1) and the X icon (2); **Talk first** (3) and **Transfer now** (4) are colored before you select anyone.
+1. On your call card at the top right, select **Transfer**, right of **Hang up**. The **Number to transfer to** field opens below the buttons.
+2. In **Number to transfer to**, type 2 letters of a name, or a full extension or phone number. A list opens below the field if a colleague, a contact or a recent call matches.
+3. If a list opens, select the person in it. The field shows their number.
+4. Select **Transfer now**, at the right. Your call card closes, and your colleague's phone rings with your caller's name and number.
 
-   ![Call card in transfer mode while you type Tom: Tom Reuter, 104, listed below the field, and the X, Talk first and Transfer now above it, numbered 1 to 4](images/transfer-a-call-transfer-mode.svg)
-
-3. In the list, select your colleague, for example Tom Reuter. The field now shows their extension number and the list closes.
-4. Select **Transfer now**.
-
-The card closes and the call rings at your colleague's phone. You do not see whether your colleague answers: to be sure, use [Talk first](#talk-first-then-transfer).
-
-Shortcut: while your call is connected, right-click a colleague on a sidebar page (**Voxbi**, **Contacts**, **History**) or in search results, then select **Transfer call**. With two or more calls, select your caller in the list **Transfer call** opens. The call goes to your colleague at once and leaves your screen, with no confirmation.
+Shortcut: during a call, right-click a colleague on **Voxbi**, a row on **History** or a person in search results, then select **Transfer call**.
 
 Related: [Talk first, then transfer](#talk-first-then-transfer), [Search for a colleague, contact or call](search-and-assistant.md#search-for-a-colleague-contact-or-call).
 
 ## Talk first, then transfer
 
-Use this to tell your colleague who is calling before you hand the call over.
+1. On your call card at the top right, select **Transfer**.
+2. In **Number to transfer to**, type 2 letters of your colleague's name, then select them in the list.
+3. Select **Talk first**, in the middle. Your caller hears hold music, and your colleague's card opens below with **Cancel** while it rings.
+4. When your colleague answers, tell them who is calling. Their card shows a timer and **Transfer now**.
+5. On your colleague's card, select **Transfer now**. Both cards close, and your caller is connected to your colleague.
 
-1. On the card of your connected call, select **Transfer**, to the right of **Hang up**.
-2. In **Number to transfer to**, type at least two letters of your colleague's name, or their extension, and select your colleague in the list.
-3. Select **Talk first**. Your caller goes on hold, and your colleague's card opens below, with **Cancel**, while their phone rings.
-4. When your colleague answers, their card shows a running timer and **Transfer now**: tell them who is calling.
+After step 4, your caller's card reads **Calling the transfer target** (1) above your colleague's card (2) with **Transfer now** (3).
 
-   Check the cards: your caller's (1) still reads **Calling the transfer target**, the target being your colleague, and your colleague's (2) has **Transfer now** (3).
+![Your caller's card on hold with Resume, and your colleague's card below it with Hold, Transfer now and Hang up, numbered 1 to 3](images/transfer-a-call-talk-first.svg)
 
-   ![Two cards: your caller on hold, and your colleague connected, with Transfer now on their card, numbered 1 to 3](images/transfer-a-call-talk-first.svg)
-
-5. On your colleague's card, select **Transfer now**.
-
-Your caller and your colleague are connected, and both cards close.
-
-To speak to your caller again before you hand over, select **Resume** on your caller's card; your colleague goes on hold. To go back to your colleague, select **Resume** on their card; **Transfer now** shows again.
+To speak to your caller before step 5, select **Resume** on their card, then **Resume** on your colleague's card to go back.
 
 Related: [Cancel a transfer](#cancel-a-transfer), [Hold, mute and end a call](answer-and-manage-calls.md#hold-mute-and-end-a-call), [Handle several calls at once](answer-and-manage-calls.md#handle-several-calls-at-once).
 
 ## Cancel a transfer
 
-What you can do depends on how far the transfer has gone:
-
-| When | What to do |
+| You selected | What to do |
 |---|---|
-| You selected **Transfer** but nothing else yet | Select the X icon to the left of **Talk first**. The call goes on as before. |
-| You selected **Talk first** | On your colleague's card, below your caller's, select **Cancel** while it rings, or **Hang up** once they answered. Then select **Resume** on your caller's card to talk to your caller again. |
-| You selected **Transfer now** | You cannot undo the transfer. |
+| **Transfer** | Select the X icon, left of **Talk first**. Your call goes on. |
+| **Talk first** | On your colleague's card, select **Cancel** while it rings, or **Hang up** after they answer. Then select **Resume** on your caller's card. |
+| **Transfer now** or **Transfer call** | You cannot undo the transfer. |
 
 Related: [Talk first, then transfer](#talk-first-then-transfer), [Hold, mute and end a call](answer-and-manage-calls.md#hold-mute-and-end-a-call).
 
@@ -66,23 +54,34 @@ Related: [Talk first, then transfer](#talk-first-then-transfer), [Hold, mute and
 
 ### There is no Transfer button
 
-**Transfer** shows only while you are talking to the caller.
+The Transfer button shows only on a connected call in the main window.
 
-1. If the card shows **Resume**, the call is on hold: select **Resume**.
-2. If the card shows **Get call**, the call is on your deskphone: select **Get call** to bring it to Voxbi Desktop. See [Control a call on your deskphone](answer-and-manage-calls.md#control-a-call-on-your-deskphone).
-3. Select **Transfer**.
+1. If your call card shows **Resume**, select **Resume**.
+2. If your call card shows **Get call**, select **Get call**. See [Control a call on your deskphone](answer-and-manage-calls.md#control-a-call-on-your-deskphone).
+3. If you see the small call popup of the Mac app, select **Open app** at its top right.
+4. On your call card, select **Transfer**. The **Number to transfer to** field opens.
 
 ### Talk first and Transfer now are faded {#talk-first-and-transfer-now-are-gray}
 
-The field is empty. Type at least two letters of your colleague's name or their extension, and select your colleague in the list.
+The **Number to transfer to** field is empty.
+
+1. In **Number to transfer to**, type a full number or 2 letters of a name. Both buttons turn active.
+2. If you typed a name, select the person in the list. The field then shows their number.
 
 ### Your colleague's card closed and your caller is on hold
 
-When your colleague declines or hangs up during **Talk first**, their card closes without a message. Your caller's card reads **On hold**.
+Your colleague declined, did not answer or hung up, or the field held a name instead of a number.
 
-1. On your caller's card, select **Resume**.
-2. Select **Transfer** to try another colleague, or tell your caller that your colleague is not available.
+1. On your caller's card, select **Resume**. You talk to your caller again.
+2. Select **Transfer** again, then select the person in the list.
 
 ### Transfer now is missing on your colleague's card
 
-If their card has **Resume**, your colleague is on hold: select **Resume**.
+Your colleague is on hold. On your colleague's card, select **Resume** to show **Transfer now** again.
+
+### A transferred call rings back to you
+
+Your colleague did not answer, rejected the call or has do not disturb on.
+
+1. On the call card, select **Answer**.
+2. Transfer the call to someone else, or use [Talk first, then transfer](#talk-first-then-transfer) to check first.

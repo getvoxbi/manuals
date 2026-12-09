@@ -2,7 +2,7 @@
 title: Team
 manual: voxbi-desktop
 section: tempus
-roles: [manager who validates]
+roles: [validator]
 applies_to: { app: Voxbi Desktop, platforms: [web, macos], min_version: "" }
 index: [team, employee record, team attendance, employee timepoints, approve correction, approve home office, team leave, validator]
 legal: []
