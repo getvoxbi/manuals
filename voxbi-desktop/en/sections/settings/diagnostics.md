@@ -85,9 +85,9 @@ Use this when contacts, call history, colleague statuses or your forwards do not
    |---|---|
    | **Signalling** | Conference invites and instant status updates |
    | **Authentication** | Your session with the Voxbi servers |
-   | **HPP** | Your account, contacts, extensions, preferences and colleague statuses |
+   | **HPP** | High Performance Poller for your account, contacts, extensions, preferences and colleague statuses |
    | **Cockpit** | Phone system management: your status, do not disturb and call forwarding |
-   | **CDRS** | Your call history and recordings |
+   | **CDRS** | Call Detail Records Service for your call history and recordings |
    | **Tempus** | Time tracking, absences and schedules |
    | **Integrations** | Sign-in with Microsoft, a code or a URL; opening Cockpit |
 

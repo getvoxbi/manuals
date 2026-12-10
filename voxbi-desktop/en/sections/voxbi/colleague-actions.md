@@ -110,7 +110,7 @@ Voxbi cannot place calls right now. After 6 seconds without a connection, a noti
 
 ### The pick-up button does not appear
 
-Pick-up works only for colleagues in your first group in Cockpit, if that group allows call pickups. Ask your administrator to check both.
+Pick-up works only for colleagues in your Cockpit group, if that group allows call pickups. Ask your administrator to check both.
 
 ### Notify me when available is missing
 

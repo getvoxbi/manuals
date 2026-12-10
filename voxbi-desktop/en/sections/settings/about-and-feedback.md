@@ -56,7 +56,7 @@ Related: [Check your version and updates](#check-your-version-and-updates).
 ## Send feedback
 
 1. In the Settings sidebar, select **Feedback**. The **Send feedback** card shows the form, and **Send** at its bottom right is off.
-2. Optional: To keep the app in view, select **Open beside the page** at the top right of the card. Settings closes, and the form opens in a side panel at the right of the app.
+2. Optional: To keep the app in view, select **Open beside the page** at the top right of the card. The form opens in a side panel, and **Show on this page** brings it back.
 3. Type a short title for the bug or idea in **Summary**, the first field of the form. **Send** turns on.
 4. Optional: In **Details**, below **Summary**, write what happened and what you expected.
 5. Optional: To add up to 3 screenshots, select **Add image** under **Screenshots**, drag images onto the form, or paste one. Each shows as a small picture under **Screenshots**.

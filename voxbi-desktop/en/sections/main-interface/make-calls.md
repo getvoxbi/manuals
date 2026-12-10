@@ -26,6 +26,8 @@ When the other person answers, the tag changes to **Connected** and **Cancel** c
 |---|---|
 | A name that matches someone | Calls the first person in the list of **Recent calls**, **Extensions** and **Contacts** under the field. Select another person in the list to call them instead. |
 | Nothing | Fills in the last number you called. Press Enter again to call it. |
+| `###` | Pulls an active call from another device of yours to this one. |
+| `*` and a colleague's extension number | Picks up that colleague's ringing call, if the colleague is in your group. |
 
 Related: [Handle several calls at once](answer-and-manage-calls.md#handle-several-calls-at-once), [Control a call on your deskphone](answer-and-manage-calls.md#control-a-call-on-your-deskphone).
 
@@ -87,7 +89,7 @@ Voxbi has no connection to the phone system, and after 6 seconds a notice shows 
 
 1. If **Reconnecting…** shows at the top left, wait until it goes away, then call again.
 2. If **Phone connection unauthorized** or **Phone not set up** shows, follow [Read connection and call quality notices](notifications-and-desktop-app.md#read-connection-and-call-quality-notices).
-3. If **Microphone access is blocked** shows across the page, follow [Microphone](../getting-started/permissions.md#microphone).
+3. If **Microphone access is blocked** shows under the top bar, follow [Microphone](../getting-started/permissions.md#microphone).
 
 ### There is no number field
 

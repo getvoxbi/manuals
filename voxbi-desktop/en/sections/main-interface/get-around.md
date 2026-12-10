@@ -68,7 +68,7 @@ Related: [Open a page, a setting or an action from search](search-and-assistant.
 ## Replay the tutorial
 
 1. At the right end of the top bar, select **Settings** (the gear icon).
-2. At the bottom of the list on the left of Settings, select **About**. If the list shows only icons, select the "i" icon.
+2. Near the bottom of the list on the left of Settings, select **About**. If the list shows only icons, select the "i" icon.
 3. Under the app name and version, select **User guide**.
 4. In the **Guided tutorial** row, select **Replay tutorial**, which also starts your first tour. Settings closes, and the first card of the tour shows over the dimmed window.
 5. Select **Next**, or press the Right arrow key, to go to the next card. **Back**, or the Left arrow key, goes back one card.
@@ -85,7 +85,7 @@ Related: [Open the user guide](#open-the-user-guide), [Check your version and up
 **Dashboard** is off for a new account.
 
 1. At the right end of the top bar, select **Settings** (the gear icon).
-2. At the bottom of the list on the left of Settings, select **Experimental**.
+2. Near the bottom of the list on the left of Settings, select **Experimental**.
 3. Turn on the **Dashboard** switch. **Dashboard** shows at the top of the sidebar, above **Voxbi**.
 
 ### A page is missing from the sidebar

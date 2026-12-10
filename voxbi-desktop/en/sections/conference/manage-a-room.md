@@ -80,6 +80,7 @@ Related: [Add people to a room](#add-people-to-a-room).
    | **Creator** | Who created the room, when it is not you. |
    | **Connected** | Who is in the room now. |
    | **Invited users** | Who is invited. |
+   | **Admins** | Colleagues who can manage the room, other than its creator and you. |
 
 3. Optional: To send the room's link to someone, select **Copy share link**. The **Copy link** button on the card copies the same link.
 4. Select **Join** to enter the room, or **Cancel** to close the details.

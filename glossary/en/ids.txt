@@ -116,7 +116,7 @@ personal-group
 phone-button
 phone-language
 phone-number
-phone-number-assignation
+phone-number-assignment
 phone-number-request
 pickup-line
 pool
@@ -193,3 +193,4 @@ autoprovisioning -> provisioning
 ivr -> ivr-interactive-voice-response
 rtp -> rtp-real-time-transport-protocol
 stun -> stun-session-traversal-utilities-for-nat
+phone-number-assignation -> phone-number-assignment

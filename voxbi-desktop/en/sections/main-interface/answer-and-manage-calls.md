@@ -117,7 +117,7 @@ If the label **Poor connection** or **No audio from the other side** stays below
 
 1. On the card, look at the microphone button (1). If its microphone icon is crossed out, select it.
 2. Select the gear button (4) and, in **Microphone**, choose the microphone you speak into.
-3. If the other person still cannot hear you, look for the **Microphone access is blocked** banner in the top right corner of the window. See [Microphone](../getting-started/permissions.md#microphone).
+3. If the other person still cannot hear you, look for the **Microphone access is blocked** banner under the top bar. See [Microphone](../getting-started/permissions.md#microphone).
 
 ### You cannot hear the other person
 

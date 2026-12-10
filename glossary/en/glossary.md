@@ -15,9 +15,9 @@ Support is available by email only.
 
 ### Voxbi Managed
 
-Voxbi Managed is the version where a [distributor](#distributor) sets up and manages Voxbi on your behalf.
-The distributor handles configuration, support, and the underlying infrastructure.
-Today, [Mixvoip](#mixvoip) is the only distributor offering Voxbi Managed.
+Voxbi Managed is the version where a [reseller](#reseller) sets up and manages Voxbi on the client's behalf.
+The reseller handles configuration, support, and the underlying infrastructure.
+Today, [Mixvoip](#mixvoip) is the only reseller offering Voxbi Managed.
 Mixvoip bundles it with its own services and hardware.
 
 ### Voxbi Cockpit
@@ -65,20 +65,23 @@ Mixvoip SA is a separate company within the [Emios group](#emios-group).
 ### Distributor
 
 A Voxbi distributor is a company that manages a roster of [resellers](#reseller) and decides which products and markets each reseller handles.
-The distributor entity does not resell Voxbi directly, but may create its own reseller entity to do so.
+A distributor never sells Voxbi itself.
+A company can be both a distributor and a [reseller](#reseller), and it resells Voxbi as a reseller.
 There are currently only two registered Voxbi distributors: Voxbi SA and Mixvoip SA.
-Distributors might act as tier-1 or tier-2 support for their resellers depending on the arrangement.
+The distributor gives second-line (tier 2) support, and [Voxbi SA](#voxbi-sa) gives the support above that.
+The exact split depends on the support contract the reseller agreed with the client.
 
 ### Reseller
 
 A reseller is a company that sells and supports Voxbi for clients, always under a [distributor](#distributor).
-A distributor that wants to resell must create and use a reseller entity in the [Partners Portal](#partner-portal).
+A company that is both a distributor and a reseller must create and use a reseller entity in the [Partner portal](#partner-portal).
 A reseller's role covers one or more of the following: selling, billing, onboarding, maintaining, and supporting clients.
-When providing technical assistance, the reseller acts as tier-1 support, the distributor may be tier-2, and Voxbi SA is the top tier.
+The reseller gives first-line (tier 1) support, the distributor gives second-line (tier 2) support, and Voxbi SA gives the support above that.
+The exact split depends on the support contract the reseller agreed with the client.
 
 ### Partner portal
 
-The Partners Portal is the web platform where [distributors](#distributor) and [resellers](#reseller) manage their Voxbi business.
+The Partner portal is the web platform where [distributors](#distributor) and [resellers](#reseller) manage their Voxbi business.
 
 ## Phone system
 
@@ -108,7 +111,7 @@ Dialing an extension initiates an [internal call](#internal-call).
 
 A DID is a phone number that rings one extension directly, with no operator or menu in between.
 
-By default our PBX appends the extension to the root: if the root is +352 20 33 33, dialing +352 20 33 33 1000 rings extension 1000. More complex rules and number replacements are also possible.
+By default a Voxbi PBX appends the extension to the root: if the root is +44 20 7946 0100, dialing +44 20 7946 0100 1000 rings extension 1000. More complex rules and number replacements are also possible.
 
 ### Phone number
 
@@ -170,7 +173,7 @@ A softphone is an app, such as Voxbi Desktop, that makes and receives calls over
 Voxbi Desktop registers with a per-user WebRTC account over a WebSocket, not as a SIP device.
 When a user's extension rings, the user's softphone rings with the user's SIP devices.
 
-> Not to be confused with: [Desk phone](#deskphone)
+> Not to be confused with: [Deskphone](#deskphone)
 
 ### Deskphone
 
@@ -184,7 +187,7 @@ The phone system provisions Yealink, Fanvil and Gigaset phones.
 
 > Also known as: **autoprovisioning**, **auto deployment**
 
-Provisioning is the process in which a desk phone fetches its SIP account and server address from the phone system and registers without manual entry.
+Provisioning is the process in which a deskphone fetches its SIP account and server address from the phone system and registers without manual entry.
 Cockpit needs the phone's MAC address and shows the provisioning URL for Yealink and Gigaset phones.
 Yealink phones fetch their configuration again daily between 02:00 and 03:59.
 
@@ -200,7 +203,7 @@ The phone needs its own **Allow login** switch on, and a phone assigned to an ex
 
 ### Call flow
 
-A call flow is an ordered list of steps, such as an announcement or a queue, that runs on an incoming call.
+A call flow is an ordered list of steps, such as an announcement or a queue, that runs on internal and external calls.
 Extensions, phone numbers, IVR keys, keys that let a caller leave a queue and [incoming prefix routes](#incoming-prefix-route) can start a call flow.
 When a call flow runs out of steps, the call ends.
 
@@ -299,7 +302,7 @@ A language is a label that admins attach to users for a language they speak, and
 Call flow steps that ring users, [pools](#pool) and multicasts can target users by language.
 Admins pick each name from a fixed list, and the name cannot change once created.
 
-> Not to be confused with: [Phone language](#phone-language). Phone language is a separate setting for the language of the prompts a user hears.
+> Not to be confused with: [Phone language](#phone-language). Phone language sets the prompt language on calls reaching a user or PBX and the deskphone's screen language.
 
 ### Attribute
 
@@ -346,7 +349,7 @@ Blocked incoming calls end before any call flow runs.
 
 ### Phone language
 
-Phone language is a Cockpit setting on a user or the PBX that sets the language of the calls that reach that user.
+Phone language is a Cockpit setting on a PBX, user or SIP device that sets the language of calls reaching a PBX or user and the screen language of a deskphone.
 The phone system plays the version of each sound file in that language when one exists.
 Choices are English, German and French, and the same field on a phone / SIP device adds Dutch.
 
@@ -437,7 +440,7 @@ With all four off, the phone system refuses outgoing calls except to emergency n
 
 > Also known as: **inbound call**
 
-An incoming call is an external call that reaches a PBX phone number through a SIP carrier.
+An incoming call is a call arriving at a PBX phone number from a SIP carrier or at an extension from a colleague.
 Each number's **Incoming call routing** sends it to a call flow, an extension, a user, a phone or SIP device, or rewrites the number.
 Voxbi Desktop also labels a call from a colleague **Incoming internal**.
 
@@ -492,7 +495,7 @@ If the call ends unanswered in the default call flow, the phone system rings the
 ### Call pickup
 
 A call pickup is a feature that lets a user answer a call ringing on another extension by dialing * and the extension's number.
-Voxbi Desktop offers **Pick up this call** for colleagues in the user's group if the group has **Allow group call pickups** on.
+Voxbi Desktop shows a pickup icon (tooltip **Pick up this call**) and a right-click menu item (**Pick up the call ringing for \<name\>**) for colleagues in the user's group if the group has **Allow group call pickups** on.
 [BLF](#blf-busy-lamp-field) keys pick up a user's call with * and the user's ID.
 
 > Not to be confused with: [Pickup line](#pickup-line)
@@ -542,7 +545,7 @@ Files play in random order, and admins can add messages as well as music.
 > Also known as: **text-to-speech announcement**
 
 An announcement is a [sound file](#sound-file) that the phone system plays to callers, uploaded as audio or generated from text.
-A caller hears the version in the caller's language, or the main announcement if none matches.
+A caller hears the variant matching the call's active language, or the main announcement if none matches.
 The **Play Announcement** call flow step, an IVR menu and a multicast play announcements.
 
 > Not to be confused with: [Music on hold](#music-on-hold)
@@ -571,7 +574,7 @@ It shows the buttons of the [layout](#layout) that admins define in Cockpit unde
 
 A conference is a meeting room in [Voxbi Desktop](#voxbi-desktop) with a name and an invitation link, and it expires.
 New conferences expire at 23:59 the day after they start, unless the creator picks 1 week, 1 month, 1 year or a custom date.
-External people join through an invitation by email or SMS.
+External people join through a shared invitation link or an SMS invitation.
 
 > Not to be confused with: [Private conference](#private-conference)
 
@@ -611,7 +614,7 @@ Each row opens a menu with **Open call detail**, and with **Call** when the row 
 
 > Also known as: **Favorites**, **favorite contact**, **Favorite user**
 
-A favorite is a contact that a user marked with the heart button in [Voxbi Desktop](#voxbi-desktop).
+A favorite is a contact that a user marked with **Add Favorite** (the star button) in [Voxbi Desktop](#voxbi-desktop).
 A favorite belongs to one user, and others do not see it.
 Favorites are under the **Favorites** filter of the Contacts page.
 
@@ -628,7 +631,7 @@ A code dialed on a call that is not internal, or that matches no contact, ends t
 ### Directory
 
 The directory is the phone system's list of colleagues and shared contacts that users search by name or extension.
-Voxbi Desktop lists colleagues on the **Team** page.
+Voxbi Desktop lists colleagues on the **Voxbi** page.
 Admins choose who appears with the **Show in address book** switch.
 
 > Not to be confused with: [Microsoft Entra ID](#microsoft-entra-id). Microsoft Entra ID is an outside company directory.
@@ -637,7 +640,7 @@ Admins choose who appears with the **Show in address book** switch.
 
 > Also known as: **Personal groups**, **User group**
 
-A personal group is a named list of colleagues that a user makes in [Voxbi Desktop](#voxbi-desktop) to filter the Extensions page.
+A personal group is a named list of colleagues that a user makes in [Voxbi Desktop](#voxbi-desktop) to filter the **Voxbi** page.
 Only its owner sees a personal group.
 A user can start a [conference](#conference) that invites everyone in the group.
 
@@ -732,7 +735,7 @@ It is off until the user turns it on in the meeting.
 > Also known as: **Preferred device pairs**, **Active device pair**
 
 A device pair is a saved combination of one microphone and one speaker that [Voxbi Desktop](#voxbi-desktop) uses for calls while active.
-Users create, name and enable pairs in Settings, Audio, under **Preferred device pairs**.
+Users create, name and enable pairs in Settings, Audio, under **Device pairs**.
 When several are enabled, the first available one in the list is used.
 
 > Not to be confused with: [Audio devices](#audio-devices)
@@ -819,7 +822,7 @@ Tag names are unique within a PBX and 3 to 64 characters long.
 
 ### Phone button
 
-A phone button is a programmable key on a desk phone, set to a type such as Extension, Speed dial or Multicast.
+A phone button is a programmable key on a deskphone, set to a type such as Extension, Speed dial or Multicast.
 Admins set buttons in Cockpit on the PBX, a group, a user or a SIP device, and [provisioning](#provisioning) delivers them.
 A higher level can lock a button, and users with permission set their own in Voxbi Desktop.
 
@@ -827,7 +830,7 @@ A higher level can lock a button, and users with permission set their own in Vox
 
 > Also known as: **busy lamp key**
 
-A BLF is a [desk phone](#deskphone) key whose light shows the live state of another extension.
+A BLF is a [deskphone](#deskphone) key whose light shows the live state of another extension.
 In Cockpit it is a [phone button](#phone-button) of type **Extension**, or **Pickup** to watch a user or a [pickup line](#pickup-line).
 An Extension key for an extension without a user becomes a plain speed dial key.
 
@@ -835,14 +838,14 @@ An Extension key for an extension without a user becomes a plain speed dial key.
 
 ### Queue status
 
-Queue status is the live state of a [queue](#queue), and Voxbi Desktop shows it on the **Call queues** page with waiting calls and available agents.
+Queue status is the live state of a [queue](#queue), and Voxbi Desktop shows it on the **Queues** page with waiting calls and available agents.
 
 ### Analytics
 
 > Also known as: **Voxbi Analytics**
 
 Analytics is a call dashboard built on call detail records that a reseller switches on for a customer PBX.
-Users open it in a new tab from **Analytics** in the Voxbi Desktop sidebar, as viewers, not as administrators.
+Users open it in a new tab from **Analytics** in Voxbi Desktop's top-left app menu, as viewers, not as administrators.
 
 ### Change log
 
@@ -878,14 +881,14 @@ The carrier can reject the documents of a verified address.
 
 > Not to be confused with: [Phone number request](#phone-number-request). A phone number request is the order of a number.
 
-### Phone number assignation
+### Phone number assignment
 
-A phone number assignation is a link from a [phone number](#phone-number) to a user, a group or a device on its **Outgoing phone number** tab.
+A phone number assignment is a link from a [phone number](#phone-number) to a user, a group or a device on its **Outgoing phone number** tab.
 
 ### Server
 
 A server is a machine that runs the PBX software and hosts one or more [PBXes](#pbx).
-Super administrators manage servers on the **Servers** support page, which customers do not see.
+Mixvoip super admins manage servers on the **Servers** support page, which customers do not see.
 In a [failover](#failover) group a server is Master, Slave or Maintenance, and the master serves traffic while a slave stands by.
 
 ### Failover
@@ -894,7 +897,7 @@ In a [failover](#failover) group a server is Master, Slave or Maintenance, and t
 
 Failover is the move of the master role to a standby server of the same failover group.
 A standby is allowed to take over once the master has been silent toward Cockpit for the promotion guard time.
-Only staff see failover groups, and in Floating IP mode a change of master briefly interrupts calls on the shared IP address.
+Only Mixvoip super admins see failover groups, and in Floating IP mode a change of master briefly interrupts calls on the shared IP address.
 
 > Not to be confused with: [Server](#server). A server is one machine, and a failover group is the set of servers that can take over from one another.
 
@@ -928,7 +931,7 @@ Admins target users, groups or all users, and applying it to more than 20 users 
 
 ### Contact
 
-> Also known as: **private contact**, **personal contact**, **group contact**, **contact group**, **global contact**
+> Also known as: **private contact**, **group contact**, **contact group**, **global contact**
 
 A contact is an outside person or company stored in Cockpit with a name and phone numbers, which Voxbi Desktop offers when users dial.
 A contact is private to one user, shared with groups, or global for the whole PBX.
@@ -970,7 +973,7 @@ A request with no validator in any [approval chain](#approval-chain) stays pendi
 
 ### Validator
 
-A validator is a Tempus [employee](#employee) who approves or rejects absence, home office, time point correction or schedule assignment requests.
+A validator is a Tempus [employee](#employee) who approves or rejects absence, home office, or timepoint correction requests, and may also manage team schedules.
 Admins set validators per step of an [approval chain](#approval-chain) in Cockpit, for each request type.
 
 > Not to be confused with: [Validation](#validation), [Approval chain](#approval-chain). A validation is the pending request that a validator decides, and an approval chain routes it.
@@ -988,7 +991,7 @@ Admins set chains in Cockpit per employee or per department.
 > Also known as: **Time point correction**
 
 A correction is an employee's request to change, add or remove a [timepoint](#timepoint).
-It stays Requested until a [validator](#validator) of the time point correction approval chain accepts or rejects it, or the employee withdraws it.
+It stays Requested until a [validator](#validator) of the timepoint correction approval chain accepts or rejects it, or the employee withdraws it.
 Each correction keeps the old and new values and can carry a reason.
 
 ### Work shift
@@ -1014,14 +1017,14 @@ It sets no expected hours, which come from the [work shift](#work-shift).
 > Also known as: **timesheet**, **compliance report**
 
 A time point overview is a Tempus report in Cockpit of an employee's worked time against expected time, per week and day.
-Worked time comes from the clocked [time points](#timepoint), and expected time from the assigned [work shift](#work-shift).
+Worked time comes from the clocked [timepoints](#timepoint), and expected time from the assigned [work shift](#work-shift).
 The report exports to Excel and PDF.
 
 ### Absence
 
 An absence is a Tempus record of a period when an employee does not work the expected hours, of type Legal, Special or Illness.
-Employees request one in Voxbi Desktop, admins add one in Cockpit, and approval turns a request into the absence.
-Each type has its own balance, and public holidays in the range do not count.
+Employees request legal absences in Voxbi Desktop, admins add any absence type in Cockpit, and approval turns a request into the absence.
+Legal and special leave share the holiday Rights and Taken totals, illness is tracked apart, and public holidays in the range do not count.
 
 ### Rights
 
@@ -1237,7 +1240,7 @@ Requests use JSON over HTTPS, at most 120 requests a minute per PBX by default.
 
 An API key is a secret token owned by one PBX that lets an outside system call the Cockpit API.
 Admins create keys in the PBX settings under **API keys and secrets** and give each key scopes that limit what it can read or change.
-The audit log records when someone shows or copies a key.
+The [change log](#change-log) records an **Accessed** entry when someone shows or copies a key.
 
 > Not to be confused with: [User provisioning](#user-provisioning). User provisioning uses its own key, which is not an API key.
 
@@ -1327,7 +1330,7 @@ The Outlook calendar feature needs [Tempus](#tempus).
 
 The Microsoft Teams integration is a Cockpit integration that links Teams to the PBX by Direct Routing, so users make and receive calls in Teams.
 Admins enter the **Teams SBC Host** and **Teams SBC Port**, and give each Teams user a **Microsoft Teams** twinning.
-Teams rings with the user's other devices, and calls from Teams follow the call flows.
+Teams rings with the user's other devices, calls from Teams follow the call flows, and Voxbi Desktop also requires this integration for Teams calendar meetings and **Event Notifications**.
 
 ### Microsoft Entra ID
 
@@ -1368,7 +1371,7 @@ After a sync, Cockpit shows the calls Famulor handled, with transcripts and reco
 > Also known as: **DSK (Time & Attendance)**, **DSK**
 
 The DSK integration is a Cockpit integration that brings time and attendance from DSK badge readers into [Tempus](#tempus).
-Cockpit reads who is present in DSK every minute and writes a [time point](#timepoint) when a person's status changes.
+Cockpit reads who is present in DSK every minute and writes a [timepoint](#timepoint) when a person's status changes.
 DSK does not change a status set to **Ignore automatic switching**.
 
 ### Salary.lu
@@ -1446,7 +1449,7 @@ Without a current registration, the phone system cannot send calls to the device
 > Also known as: **audio codec**
 
 A codec is the method two devices use to encode speech into data and decode it back during a call.
-The Voxbi phone system offers G.722 and G.711 A-law to [Voxbi Desktop](#voxbi-desktop) and carriers, plus Opus to [desk phones](#deskphone) and other SIP devices.
+The Voxbi phone system offers G.722 and G.711 A-law to [Voxbi Desktop](#voxbi-desktop) and carriers, plus Opus to [deskphones](#deskphone) and other SIP devices.
 The two ends agree on shared codecs at call start.
 
 ### QoS (quality of service)
@@ -1454,9 +1457,9 @@ The two ends agree on shared codecs at call start.
 > Also known as: **QoS**
 
 QoS (quality of service) is network handling that forwards voice data ahead of bulk data, because calls need low delay.
-Voxbi provisions Yealink desk phones with fixed QoS values for audio and for call setup messages (signaling).
+Voxbi provisions Yealink deskphones with fixed QoS values for audio and for call setup messages (signaling).
 
-> Not to be confused with: [Voice VLAN](#voice-vlan). A voice VLAN is the separate virtual network that a desk phone's network port uses.
+> Not to be confused with: [Voice VLAN](#voice-vlan). A voice VLAN is the separate virtual network that a deskphone's network port uses.
 
 ### Jitter
 
@@ -1504,7 +1507,7 @@ A slow or missing answer can cause one-way or no audio; users can then switch to
 
 > Also known as: **VLAN phone**
 
-A voice VLAN is the VLAN, a separate virtual network inside a local network, that a desk phone's network port uses.
+A voice VLAN is the VLAN, a separate virtual network inside a local network, that a deskphone's network port uses.
 Admins set its number, 0 to 4095, in the **VLAN phone** field of a SIP device; a PBX default covers devices without one.
 **VLAN PC** is a separate value for the phone's computer port.
 

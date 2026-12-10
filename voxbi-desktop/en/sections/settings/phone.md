@@ -58,7 +58,7 @@ Related: [Ring your mobile with your extension](#ring-your-mobile-with-your-exte
 
 ## Program your phone buttons
 
-A phone button is a programmable key on your desk phone. If you have no desk phone, skip this topic.
+A phone button is a programmable key on your deskphone. If you have no deskphone, skip this topic.
 
 1. Select the gear icon at the right end of the top bar, then **Phone**.
 2. In **Phone buttons**, select **Add**.
@@ -68,7 +68,7 @@ A phone button is a programmable key on your desk phone. If you have no desk pho
 6. Pick the colleague in **Extension**, or type the number in **Phone number**.
 7. Select **Add**.
 
-The button then shows in the list. Your desk phone gets the change about 2 minutes after your last edit.
+The button then shows in the list. Your deskphone gets the change about 2 minutes after your last edit.
 
 In the list of buttons, each row starts with its position number (2).
 
@@ -97,7 +97,7 @@ This setting opens the call details panel beside the call card, the card of a ri
 
 1. Select the gear icon at the right end of the top bar, then **Phone**.
 2. Turn **Auto show call details** on or off.
-3. Optional: **Call information** shows only if your company uses Smart IVR, an AI agent that answers calls, or Odoo, a customer records app. Turn off a source to remove its tab from the panel: the AI agent's summary or the Odoo customer record.
+3. Optional: **Call information** shows only if your company uses Smart IVR, a voice-routed phone menu, or Odoo, a customer records app. Turn off a source to remove its tab from the panel: the Smart IVR summary or the Odoo customer record.
 
 To check, call a colleague: the panel opens by itself. With the setting off, open the panel with **Show details** on the call card.
 
@@ -124,7 +124,7 @@ Related: [Phone links do nothing in your browser](#phone-links-do-nothing-in-you
 ### A twinning is not saved
 
 1. If the form reads "Enter a valid phone number with country code." although the number is right, another of your twinnings uses it. Change or delete that twinning first.
-2. If the form stays open with no message, check the services that save twinnings: the **HPP** and **Cockpit** tiles on the **Diagnostics** page. See [Check the status of Voxbi services](diagnostics.md#check-the-status-of-voxbi-services).
+2. If the form stays open with no message, check the services that save twinnings, **HPP** (High Performance Poller) and **Cockpit**, on the **Diagnostics** page. See [Check the status of Voxbi services](diagnostics.md#check-the-status-of-voxbi-services).
 3. When both read **Reachable**, select **Create twinning** again. If they do not, ask your administrator.
 
 ### A phone button does nothing

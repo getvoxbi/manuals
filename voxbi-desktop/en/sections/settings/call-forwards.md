@@ -24,7 +24,7 @@ locale: en
    | **Always** | As soon as a call comes in, before your phones ring. |
    | **When busy** | While you are on a call. |
    | **On DND** | While do not disturb is on. If the top bar has no do not disturb button, your administrator has not allowed it for you. |
-   | **On logout** | While none of your desk phones or apps is connected to the phone system. |
+   | **On logout** | While none of your deskphones or apps is connected to the phone system. |
    | **After 10 seconds** | When you have not answered after 10 seconds of ringing. A call that rings for 10 seconds or less is not forwarded. |
 
 8. In **Action**, the field after **When**, select where calls go, and fill in the field that appears:
@@ -89,7 +89,7 @@ Related: [Create a forward](#create-a-forward), [Turn a forward off or on](#turn
 
 Voxbi Desktop shows no message when it cannot save a change. The form or dialog stays open, or the switch stays where it was.
 
-1. In the sidebar of the settings dialog, select **Diagnostics** at the bottom.
+1. In the sidebar of the settings dialog, select **Diagnostics** near the bottom.
 2. In the **Services** card, find the **Cockpit** tile.
 3. If the tile reads **Reachable**, make your change again. If it fails again, ask your administrator.
 4. If the tile reads anything else, follow [Check the status of Voxbi services](diagnostics.md#check-the-status-of-voxbi-services).

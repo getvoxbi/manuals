@@ -92,7 +92,7 @@ If Jabra Direct, Teams or Zoom also controls the headset, both apps react to eve
 
 To stop, select **Forget headset**, or turn off the switch.
 
-If a message replaces the switch, your browser cannot reach the headset. Open Voxbi in a browser the message names, or use the Mac app.
+If a message replaces the switch, your browser cannot reach the headset. Open Voxbi in the latest Chrome or Edge, or use the Mac app.
 
 Related: [The headset buttons do nothing](#the-headset-buttons-do-nothing), [Hold, mute and end a call](../main-interface/answer-and-manage-calls.md#hold-mute-and-end-a-call).
 

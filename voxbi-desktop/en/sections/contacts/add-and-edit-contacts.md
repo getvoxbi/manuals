@@ -60,7 +60,7 @@ Voxbi offers the save button only for a number that is not a colleague's and not
 | Where | What to select |
 |---|---|
 | Your call card, once the call is connected or on hold | The person-plus icon in the card's top strip, left of the call quality bars while the call is connected |
-| A call's row in **History**, in the sidebar | The person-plus icon at the right end of the row, shown when you point at the row |
+| A call's row in **History**, in the sidebar | The person-plus icon left of the call button, shown when you point at the row |
 | A call's details: in **History**, select the row but not its number | **Save number** at the top right of the dialog |
 
 1. Select the person-plus icon or **Save number**. A box titled **Save number** shows the number and two choices.
@@ -110,7 +110,7 @@ You see **Operation failed** after **Create contact**, or the dialog stays open 
 
 ### Edit and Delete are missing
 
-You can change your own **Private** contacts, the contacts of groups you belong to or manage, and **Global** contacts if your administrator allows it. Contacts labeled **Personal**, **Odoo** or **Microsoft** come from other address books, and you cannot change them.
+You can change your own **Private** contacts, the contacts of your group or groups you manage, and **Global** contacts if your administrator allows it. Contacts labeled **Personal**, **Odoo** or **Microsoft** come from other address books, and you cannot change them.
 
 1. In a window 640 pixels wide or less, select the three-dot icon at the right end of the name row, then **Edit** or **Delete**.
 2. Ask your administrator to change a shared contact you cannot edit.

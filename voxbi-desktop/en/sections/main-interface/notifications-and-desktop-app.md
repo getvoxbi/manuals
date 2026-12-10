@@ -105,7 +105,7 @@ Related: [Call a number you selected](make-calls.md#call-a-number-you-selected),
 
 ## Update the desktop app
 
-Voxbi checks for a new version each time it starts, and opens **Update available** when it finds one. After **Later**, it opens again only after a restart or when you check yourself:
+Voxbi checks for a new version at launch and every 30 minutes until it finds one, then opens **Update available**. After **Later**, it opens again only after a restart or when you check yourself:
 
 1. Finish any call you are on.
 2. In the top bar, select **Settings** (the gear icon) > **About**, then select **Check for updates**.
