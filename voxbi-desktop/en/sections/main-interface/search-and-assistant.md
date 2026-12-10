@@ -22,7 +22,7 @@ Check the results: your text (1), the buttons that filter the groups (2), and a 
 
 ![Search for reuter: the search box, the Extensions and History filter buttons, and Tom Reuter's row, numbered 1 to 3](images/search-and-assistant-search-results.svg)
 
-To clear the search, press Esc.
+To clear the search, press Escape.
 
 Related: [Dial a number](make-calls.md#dial-a-number), [Call a colleague](../voxbi/colleague-actions.md#call-a-colleague), [Search your contacts](../contacts/find-contacts.md#search-your-contacts), [Open the details of a call](../history/open-a-call.md#open-the-details-of-a-call).
 
@@ -44,7 +44,7 @@ The assistant is an experimental AI chat. Its answers can be wrong, and your mes
 2. If that button is missing, select the gear icon, then **Experimental** (a flask icon) in the Settings window's list, and turn on **Voxbi assistant chat**. No such switch means the assistant is not available for your account.
 3. Select the sparkle button. The assistant window opens over the app, at the bottom right.
 
-Drag the header or an edge to move or resize the window. To close it, select the X at its top right, press Esc while the cursor is in it, or select the sparkle button again.
+Drag the header or an edge to move or resize the window. To close it, select the X at its top right, press Escape while the cursor is in it, or select the sparkle button again.
 
 Related: [Ask the assistant a question](#ask-the-assistant-a-question), [Manage your assistant chats](#manage-your-assistant-chats).
 

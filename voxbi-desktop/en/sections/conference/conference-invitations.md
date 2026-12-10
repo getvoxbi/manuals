@@ -53,7 +53,7 @@ Send the room link and these steps to your guest, who needs a web browser but no
 1. Open the link in a web browser. Before the start time, "Conference not started yet" shows, then the join screen opens.
 2. When the browser asks for the camera and microphone, allow them. After a refusal, you can still join without them.
 3. In **Your name** (1), type your name, up to 40 characters. After a first join in the same browser, the name is filled in.
-4. Select **Join** (2), or press Return. The meeting opens.
+4. Select **Join** (2), or press Enter. The meeting opens.
 
 Related: [Copy an invitation link](find-and-join-rooms.md#copy-an-invitation-link), [Invite people outside the company](create-a-conference.md#invite-people-outside-the-company).
 

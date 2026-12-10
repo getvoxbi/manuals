@@ -4,14 +4,14 @@ manual: voxbi-desktop
 section: calendar
 roles: [user]
 applies_to: { app: Voxbi Desktop, platforms: [web, macos], min_version: "" }
-index: [subscribe to a calendar, calendar link, ics, webcal, holiday calendar, team rota, Mac calendars, calendar color]
+index: [subscribe to a calendar, calendar link, ics, webcal, holiday calendar, team schedule, Mac calendars, calendar color]
 legal: []
 locale: en
 ---
 
 ## Add a calendar from a link
 
-Use this for a calendar shared as a link, such as a team rota or public holidays. The link must open without a sign-in: step 4 checks that for you.
+Use this for a calendar shared as a link, such as a team schedule or public holidays. The link must open without a sign-in: step 4 checks that for you.
 
 1. In the sidebar, select **Calendar**. If the **Calendars** list is not at the left of the calendar, select the calendar icon at its left or above it.
 2. Select the plus button next to **Calendars**, or the **Add calendar** link under the list (until you add one from a link or your Mac).

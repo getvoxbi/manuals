@@ -25,7 +25,7 @@ You can assign only team members with a contract and a work shift that day (HR r
 
 4. In **Employee** (1), choose the person. Until you do, Save does nothing.
 5. Optional: In **Comment**, type a note.
-6. Optional: To also assign every later day of this slot, tick **Apply to all future occurrences** (2). Unticked, only this day changes.
+6. Optional: To also assign every later day of this slot, select **Apply to all future occurrences** (2). When it is cleared, only this day changes.
 7. Select **Save**. The person's tile appears in the slot.
 
 Instead of steps 4 to 7, select **Auto-assign** (3) to save at once whoever on this schedule has no clash and the fewest assignments. If it says "No eligible employee found", choose the person yourself (steps 4 to 7).
@@ -44,7 +44,7 @@ Related: [Handle an assignment conflict](#handle-an-assignment-conflict), [Send 
 
 If the person already works at that time on any schedule, or has approved time off that day, saving opens **Assignment conflict**. It does not say which of the two it found.
 
-1. Select **Cancel** to save nothing, then [check the person's leave](team.md#check-an-employees-leave-and-home-office) and try again. Or select **Assign anyway** to save; with Apply to all future occurrences ticked, it covers every day.
+1. Select **Cancel** to save nothing, then [check the person's leave](team.md#check-an-employees-leave-and-home-office) and try again. Or select **Assign anyway** to save; with Apply to all future occurrences selected, it covers every day.
 2. After Assign anyway, a **Schedule warning** says whether the person is now double-booked or scheduled during time off, and from which date. It closes after 5 seconds and is not kept; to undo a day, [remove the assignment](#assign-an-employee-to-a-slot).
 
 Related: [Assign an employee to a slot](#assign-an-employee-to-a-slot).
@@ -76,8 +76,8 @@ Related: [Assign an employee to a slot](#assign-an-employee-to-a-slot), [You do 
 
 Choose how the slot repeats when you add it: Edit slot cannot change it later.
 
-1. In the Add slot dialog, in **Recurrence**, choose **One-time** for the start date only, or **Daily** for every day the calendar shows. **Weekly** and **Custom days** work the same: every week on the days you tick.
-2. In **Days** (not shown for **One-time**), tick the days; for **Daily**, tick exactly one, and any one will do. Otherwise Save does nothing.
+1. In the Add slot dialog, in **Recurrence**, choose **One-time** for the start date only, or **Daily** for every day the calendar shows. **Weekly** and **Custom days** work the same: every week on the days you select.
+2. In **Days** (not shown for **One-time**), select the days; for **Daily**, select exactly one, and any one will do. Otherwise Save does nothing.
 3. In **Start date**, choose the first day. A date before today is moved to today.
 4. Optional: In **End date**, choose the last day.
 5. Select **Save**.

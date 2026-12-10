@@ -14,7 +14,7 @@ locale: en
 1. Select the gear icon at the right end of the top bar, or press `Cmd+,` in the Mac app. The settings dialog opens, with a sidebar on its left.
 2. In that sidebar, select **Appearance** (palette icon) under **App**. If the sidebar shows only icons, select the palette icon.
 3. At the top of the content area, under **Theme**, select **Light**, **Dark** or **System**, which follows the light or dark setting of your computer. The colors change at once, and the card you selected has an outline in the accent color.
-4. Optional: To close the dialog, select the X icon in its top-right corner or press `Escape`.
+4. Optional: To close the dialog, select the X icon in its top-right corner or press Escape.
 
 The content area holds four cards: **Theme** (1), **Text size** (2), **Accent color** (3) and **Language** (4). Voxbi keeps the theme only in the browser or Mac app where you set it.
 

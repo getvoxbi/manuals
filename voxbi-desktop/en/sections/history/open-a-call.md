@@ -19,7 +19,7 @@ Recordings, summaries and transcripts show only after your administrator gives y
 4. Optional: For the steps of the call, read **Timeline** under the header or in the right column. It shows only when the call has steps.
 5. Optional: To call back, select the number in parentheses next to the name, or the number in place of a name. The call starts at once.
 6. Optional: If **Save number** shows at the right of the header, select it to [save the number as a contact](../contacts/add-and-edit-contacts.md#save-a-number-as-a-contact).
-7. Select the X icon in the dialog's top right corner, press Esc, or click outside the dialog to close it. The list of calls shows again.
+7. Select the X icon in the dialog's top right corner, press Escape, or click outside the dialog to close it. The list of calls shows again.
 
 Related: [Listen to a recording](#listen-to-a-recording), [Add, edit or delete a call note](#add-edit-or-delete-a-call-note), [Call back from the history](browse-call-history.md#call-back-from-the-history), [Ask the assistant about a call](../main-interface/search-and-assistant.md#ask-the-assistant-about-a-call).
 

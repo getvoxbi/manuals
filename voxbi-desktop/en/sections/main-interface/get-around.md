@@ -90,7 +90,7 @@ Related: [Open the user guide](#open-the-user-guide), [Check your version and up
 
 ### A page is missing from the sidebar
 
-For **Contacts**, **History** or **Queues**, ask your administrator. For **Tempus**, ask the person who runs Tempus at your company, and for **Calendar**, see [Calendar is missing from the sidebar](../calendar/view-your-calendar.md#there-is-no-calendar-in-your-left-menu).
+For **Contacts**, **History** or **Queues**, ask your administrator. For **Tempus**, ask the person who runs Tempus at your company, and for **Calendar**, see [Calendar is missing from the sidebar](../calendar/view-your-calendar.md#there-is-no-calendar-in-your-sidebar).
 
 ### You cannot expand the sidebar
 
