@@ -4,63 +4,102 @@ manual: voxbi-desktop
 section: calendar
 roles: [user]
 applies_to: { app: Voxbi Desktop, platforms: [web, macos], min_version: "" }
-index: [calendar view, week view, month view, year view, go to date, hide calendar, company calendar, who is off, colleagues on leave]
+index: [calendar view, week view, month view, year view, go to date, hide calendar, company calendar, who is off, colleagues on leave, colleague's calendar]
 legal: []
 locale: en
 ---
 
 ## Switch between week, month and year
 
-1. In the sidebar on the left, select **Calendar**.
-2. Select **Week**, **Month** or **Year**.
-3. Use the arrows on each side of the title to move back or forward one week, month or year.
-4. Select **Today** to return to the current date. It appears only when you are away from today.
+1. In the main sidebar, select **Calendar**. The first time, the calendar opens in **Month** view.
+2. In the header, right of the date title, select **Week**, **Month** or **Year**. Voxbi opens this view again next time.
+3. Select the left or right arrow beside the date title to go back or forward one week, month or year. The title shows the new period.
+4. Optional: Select **Today** at the right end of the header to return to the current period. It shows only when you are away from today.
+5. Optional: In **Year** view, select **Months** or **Full year** at the right of the header to change the layout.
+6. Optional: In **Year** view, select **Legend** next to **Months** to see what each color and pattern means.
+7. Optional: In **Year** view, select a month name. That month opens in **Month** view.
 
-In the header, find the views (1), the company switch (2), **Calendars** (3) and **Today** (4).
+In a narrow window, away from the current month, the header holds the views (1), **Calendars** (3) and **Today** (4). **My calendar** and **Company** (2) show if HR has added you to Tempus.
 
-![Calendar header with the Week, Month and Year buttons, the My calendar and Company switch, Calendars and Today](images/view-your-calendar-vyc-header.svg)
-
-In Year view, choose the layout with **Full year** or **Months** at the right end of the header. **Legend**, next to them, shows what each color and pattern means. Select a month name to open that month, or a day to see its events.
+![Calendar header in a narrow window with the Week, Month and Year buttons, My calendar and Company, Calendars and Today, numbered 1 to 4](images/view-your-calendar-vyc-header.svg)
 
 Related: [Jump to a date](#jump-to-a-date), [Answer or join a meeting](meetings-and-reminders.md#answer-or-join-a-meeting).
 
 ## Jump to a date
 
-1. Select **Week**.
-2. Find the month at the top of the panel left of the calendar; if a day's date shows there instead, select it. In an icon strip, select the calendar icon near its top, below the plus icon; with no panel, select the week dates in the title.
-3. Optional: Use the arrows next to the month name to go to another month.
-4. Select a day to open its week.
+1. In the header, select **Week**.
+2. Open the month picker:
 
-Select the month name (1) to fold the month again, or a day (2) to open its week.
+   | Your screen | Select |
+   |---|---|
+   | Calendar sidebar open, left of the grid | Nothing if a month shows at its top. If a date and week number show there, select them. |
+   | Calendar sidebar folded to a strip of icons | The calendar icon near the top of the strip |
+   | No calendar sidebar and no strip of icons at the left | The week dates in the header title, with the down arrow |
 
-![Month picker open at the top of the Week view panel, with the current week and another day marked](images/view-your-calendar-vyc-jump.svg)
+3. Optional: Select the left or right arrow right of the month name to change the month.
+4. Select a day. The grid shows that day's week, Monday to Sunday.
+
+In the calendar sidebar, the month title (1) folds the month again, and a day (2) opens its week.
+
+![Month picker open at the top of the calendar sidebar in Week view, with the month title and a day in another week numbered 1 and 2](images/view-your-calendar-vyc-jump.svg)
 
 Related: [Switch between week, month and year](#switch-between-week-month-and-year).
 
 ## See who is off or working from home
 
-The company calendar works once HR adds you to Tempus, the time and attendance part of Voxbi. **Tempus** then shows in your sidebar.
+1. In the header, select **Month**.
+2. If **Tempus** is in your main sidebar, select **Company**, right of **Year** or above the date title. The grid marks each day a colleague is off or works from home, with the name at the start of each week's band.
+3. Read the colored bars:
 
-1. Select **Month**, then select **Company**.
-2. Optional: To choose departments, select the button next to **Company**, which reads **Whole company** until you choose. In the **Departments** drop-down, select the department your team works in, more departments, or **All**.
-3. Optional: In the same panel, turn on **Show all entries** to show every name in the grid. Without it, select a link such as `+3 more` to list everyone on a day.
-4. Select **My calendar** to return to your own days.
+   | Bar | Means |
+   |---|---|
+   | Green | Absence |
+   | Beige | Home office |
+   | Diagonal stripes | Request not yet approved |
+   | Crosshatch and a minus-in-circle icon | Cancellation not yet approved |
+   | Pale right half | Half a day off or at home |
 
-Check **Company** (1), **Departments** (2) and **Show all entries** (3). With two departments, the button reads like `Sales +1`.
+4. Optional: Point to a bar to see the colleague's name, type, status and dates.
+5. Optional: Select **Whole company**, right of **Company**. The **Company view** panel opens.
+6. Optional: In **Departments**, select one or more departments. The grid shows their colleagues and your own days.
+7. Optional: In the same panel, turn on **Show all entries** to show every name in the grid. When it is off, a day with more than 4 entries shows a button such as `+2 more` that lists them all.
+8. Select **My calendar**, left of **Company**, to return to your own calendar.
 
-![Company view panel with the Departments list and the Show all entries switch](images/view-your-calendar-vyc-company.svg)
+With two departments chosen in **Departments** (2), the button right of **Company** (1) reads `Sales +1`, and **Show all entries** (3) is off. Illness, special leave, Teams meetings and your added calendars do not show on the company calendar.
 
-Colleagues show as name chips on their days: by default, green for leave and beige for home office. Stripes mark a request not yet approved, crosses a cancellation not yet approved. **Legend** in Year view shows your company's colors.
-
-Illness, special absences, Teams meetings and the calendars you added do not appear. Hiding **Absences** or **Home office** in the list of calendars also hides those chips: see [Show or hide a calendar](#show-or-hide-a-calendar).
+![Company view panel open under the Sales +1 button, with Company, Departments and Show all entries numbered 1 to 3](images/view-your-calendar-vyc-company.svg)
 
 Related: [Ask for time off](../tempus/request-time-off.md#ask-for-time-off), [Request home office days](../tempus/home-office.md#request-home-office-days).
 
+## View a colleague's calendar
+
+If you approve absence, home office or correction requests, you can open the calendars of the colleagues you approve for.
+
+1. Select the menu with your avatar, below **New Request** in the calendar sidebar. With the calendar sidebar folded or missing at the left, it sits in the row above the date title.
+2. Optional: Type part of a name in **Search a colleague**.
+3. Select one or more colleagues. The calendar shows their absences, home office days and public holidays, and hides **New Request** and **Company**.
+4. Select **My calendar** in the same menu, or the cross icon above the menu in the calendar sidebar. Your own calendar and **New Request** show again.
+
+With two or more colleagues, only **Month** view is available and each bar shows a name.
+
+Related: [Open a request in the calendar](../tempus/validations.md#open-a-request-in-the-calendar), [See who is off or working from home](#see-who-is-off-or-working-from-home).
+
 ## Show or hide a calendar
 
-1. Select **Calendars** or the calendar icon with a check mark, in the header or in a narrow strip of icons on the left. Otherwise, use the **Calendars** section in the panel left of the calendar; select its title if it is folded.
-2. Select a calendar in the list or in the header, for example **Absences** or **Home office**, to show or hide it. A check mark in its color box means it is shown.
-3. Optional: To see one calendar alone, point to its row, select the three dots, then **Show only this**. Select **Show all** above the list to bring the others back.
+1. Open the list of calendars:
+
+   | Your screen | Select |
+   |---|---|
+   | Calendar sidebar open, left of the grid | Nothing. **Calendars** is at the bottom of the calendar sidebar. If its list is folded, select **Calendars**. |
+   | Calendar sidebar folded to a strip of icons | The calendar icon with a check mark, low in the strip. The color boxes below it hide or show one calendar each. |
+   | No calendar sidebar and no strip of icons at the left | **Calendars**, or the calendar icon with a check mark, in the row above the date title |
+
+2. Select a calendar, such as **Absences**, to hide or show it. A check mark in its color box means the calendar is shown.
+3. Optional: To see one calendar alone, point to its row and select the three-dot icon at its right end. A menu opens.
+4. Optional: Select **Show only this**. The other calendars hide, and **Show all** shows at the top of the list.
+5. Optional: Select **Show all**. The calendars you hid before stay hidden.
+
+Under **Voxbi**, the list has **Home office** and **Absences**, plus **Meetings** if your company has connected Microsoft Teams, except on the company calendar. On your own calendar, calendars you added show under **Subscribed** or, in the Mac app, **On this Mac**.
 
 Related: [Add a calendar from a link](add-calendars.md#add-a-calendar-from-a-link), [Add your Mac calendars](add-calendars.md#add-your-mac-calendars).
 
@@ -68,22 +107,31 @@ Related: [Add a calendar from a link](add-calendars.md#add-a-calendar-from-a-lin
 
 ### There is no Calendar in your sidebar
 
-**Calendar** shows when HR adds you to Tempus, when your company connects Microsoft Teams, or when your company's Voxbi version offers calendar links. Ask HR to add you to Tempus, or ask your administrator about Teams and calendar links.
+**Calendar** shows if you are in Tempus, if your company has connected Microsoft Teams, or if your company's Voxbi offers calendar links.
+
+1. Ask HR to add you to Tempus.
+2. If **Calendar** is still missing, ask your administrator about Microsoft Teams and calendar links.
 
 ### There is no Company button
 
-1. Select **Month**.
-2. If it is still missing and **Tempus** is not in your sidebar, ask HR to add you to Tempus.
+**Company** shows only in **Month** view, on your own calendar, after HR has added you to Tempus.
 
-### Meetings is missing from the list, or added calendars are missing
+1. In the header, select **Month**.
+2. If you view a colleague's calendar, select **My calendar** in the menu that lists colleagues.
+3. If **Tempus** is not in your main sidebar, ask HR to add you to Tempus.
 
-The company calendar hides **Meetings** from the list and stops drawing the calendars you added.
+### Meetings or added calendars are missing
 
-1. Select **Month**.
+**Year** view, the company calendar and a colleague's calendar do not show the calendars you added. The last two also hide Teams meetings.
+
+1. In the header, select **Month**.
 2. Select **My calendar**.
+3. In the list of calendars, check that the calendar's color box has a check mark.
+4. If **Meetings** is not under **Voxbi**, ask your administrator to connect Microsoft Teams.
 
-If **Meetings** is still missing, your company has not connected Microsoft Teams. Ask your administrator.
+### The company calendar shows an error
 
-### The page says you do not have permission to view the company calendar
+A banner above the calendar shows the message.
 
-Your account is not linked to Tempus. Ask HR to add you to Tempus.
+1. For "You do not have permission to view the company calendar", ask HR to check your employee record in Tempus.
+2. For "Could not load the company calendar", select **My calendar**, then **Company** again.
