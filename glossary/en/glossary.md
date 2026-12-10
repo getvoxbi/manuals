@@ -32,7 +32,7 @@ Voxbi apps are the non-admin interfaces for Voxbi services, including phone, cal
 
 ### Voxbi Desktop
 
-Voxbi Desktop refers to both the native app and the web app for non-admin users.
+Voxbi Desktop is the app for non-admin users, available as a native app and as a web app.
 
 ### Tempus
 
@@ -64,14 +64,14 @@ Mixvoip SA is a separate company within the [Emios group](#emios-group).
 
 ### Distributor
 
-A Voxbi distributor manages a roster of [resellers](#reseller), designating which products and markets each reseller is responsible for.
+A Voxbi distributor is a company that manages a roster of [resellers](#reseller) and decides which products and markets each reseller handles.
 The distributor entity does not resell Voxbi directly, but may create its own reseller entity to do so.
 There are currently only two registered Voxbi distributors: Voxbi SA and Mixvoip SA.
 Distributors might act as tier-1 or tier-2 support for their resellers depending on the arrangement.
 
 ### Reseller
 
-Resellers are always under a [distributor's](#distributor) umbrella.
+A reseller is a company that sells and supports Voxbi for clients, always under a [distributor](#distributor).
 A distributor that wants to resell must create and use a reseller entity in the [Partners Portal](#partner-portal).
 A reseller's role covers one or more of the following: selling, billing, onboarding, maintaining, and supporting clients.
 When providing technical assistance, the reseller acts as tier-1 support, the distributor may be tier-2, and Voxbi SA is the top tier.
