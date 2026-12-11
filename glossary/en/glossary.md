@@ -4,7 +4,7 @@
 
 ### Voxbi
 
-Voxbi is a SaaS cloud phone system made by [Voxbi SA](#voxbi-sa).
+Voxbi is a cloud phone system, delivered over the internet as a service, made by [Voxbi SA](#voxbi-sa).
 The name refers to the product family as a whole.
 
 ### Voxbi One
@@ -39,7 +39,7 @@ Voxbi Desktop is the app for non-admin users, available as a native app and as a
 > Also known as: **time and attendance**
 
 Tempus is Voxbi's presence, badging, and time-and-attendance module.
-It includes a few HR-adjacent features, such as contracts, to support its calculations, but it is not a full-fledged HR tool.
+It includes a few human resources features, such as contracts, to support its calculations, but it is not a full-fledged human resources tool.
 Physical badge readers are also supported.
 Tempus is managed through [Voxbi Cockpit](#voxbi-cockpit).
 
@@ -163,7 +163,7 @@ When admins turn a SIP trunk gateway off, its devices get no connection.
 
 > Also known as: **Enable Easy Deploy**
 
-"Easy deploy" is a Cockpit action that lets a phone fetch its configuration for a limited time with only its MAC address.
+"Easy deploy" is a Cockpit action that lets a phone fetch its configuration for a limited time with only its MAC (media access control) address.
 Afterward, the MAC address alone gets the phone no configuration.
 Admins with the permission "Easy deploy SIP phones" turn it on for one phone or several selected phones.
 
@@ -188,7 +188,7 @@ The phone system provisions Yealink, Fanvil and Gigaset phones.
 > Also known as: **autoprovisioning**, **auto deployment**
 
 Provisioning is the process in which a deskphone fetches its SIP account and server address from the phone system and registers without manual entry.
-Cockpit needs the phone's MAC address and shows the provisioning URL for Yealink and Gigaset phones.
+Cockpit needs the phone's MAC (media access control) address and shows the provisioning URL for Yealink and Gigaset phones.
 Yealink phones fetch their configuration again daily between 02:00 and 03:59.
 
 > Not to be confused with: [User provisioning](#user-provisioning). User provisioning syncs users from an outside system.
@@ -389,7 +389,7 @@ Users set them in Voxbi Desktop under **Call forwards**, and admins in the **For
 
 A twinning is an extra destination, a mobile number or Microsoft Teams, that rings with a user's phones when the user is called.
 A twinning can ring after a delay, and the first destination to answer takes the call.
-Admins set twinnings in the Cockpit user form, and users set them in Voxbi Desktop under **Mobile twinning**.
+Admins set twinnings in the Cockpit user form, and users set them in Voxbi Desktop under **Mobile twinnings**.
 
 > Not to be confused with: [Call forward](#call-forward)
 
@@ -466,7 +466,7 @@ Admins can set a default internal call flow on the PBX and on a group.
 
 ### External call
 
-An external call is a call with one side outside the PBX, an [incoming call](#incoming-call) or an [outgoing call](#outgoing-call).
+An external call is a call with one side outside the PBX: an [incoming call](#incoming-call) from outside, or an [outgoing call](#outgoing-call).
 A phone number, a group and the PBX can each set a default external call flow.
 Do not disturb and forward rules can apply to external calls alone, filtered by the number the call arrived on.
 
@@ -598,7 +598,7 @@ Each call starts unmuted.
 
 > Also known as: **Keypad**
 
-A dialpad is a number pad in [Voxbi Desktop](#voxbi-desktop) that types a phone number or [extension](#extension) into the call field.
+A dialpad is a number pad in [Voxbi Desktop](#voxbi-desktop) that types a phone number or [extension](#extension) into the number field.
 While a call is connected, the pad sends [DTMF](#dtmf-dual-tone-multi-frequency) tones, for example to choose in a phone menu.
 The pad on the call card is labeled **Keypad**.
 
@@ -683,7 +683,7 @@ Diagnostics shows the measured quality of the last call.
 > Also known as: **caller card**, **caller insight card**, **caller context**
 
 Caller information is a Voxbi Desktop panel that shows what Voxbi knows about the other party, from ringing until the call ends.
-Its tabs are CRM (Odoo), Smart IVR, ERP (Nexus), Details, Contact and Recent calls, each shown only with content.
+Its tabs are CRM (customer relationship management, Odoo), Smart IVR, ERP (enterprise resource planning, Nexus), Details, Contact and Recent calls, each shown only with content.
 **Auto show call details**, on by default, opens the panel by itself.
 
 ### Call notes
@@ -752,8 +752,8 @@ During a connected call, the **Microphone and speaker** button on the call card 
 
 > Also known as: **command palette**
 
-Search is the box in the [Voxbi Desktop](#voxbi-desktop) header that finds extensions, contacts and call history.
-Command+K on macOS or Control+K on Windows and Linux opens it.
+Search is the field in the [Voxbi Desktop](#voxbi-desktop) top bar that finds extensions, contacts and call history.
+Cmd+K on macOS or Ctrl+K on Windows and Linux opens it.
 It also returns actions, settings and pages the user can use.
 
 ### Contact source
@@ -1075,7 +1075,7 @@ It shows on the calendar for all of that company's employees and credits each ac
 > Also known as: **compensatory leave**, **compensatory days**
 
 The compensatory balance is an employee's overtime balance in Tempus, which grows when an overtime decision uses **Add to balance**.
-**Convert balance to absence** turns whole days of it into absence days that count toward [rights](#rights).
+**Convert to absence** turns whole days of it into absence days that count toward [rights](#rights).
 A conversion cannot be undone, and the balance drops by the same hours.
 
 > Not to be confused with: [Overtime](#overtime)
@@ -1095,7 +1095,7 @@ Each night Tempus moves periods through their statuses, and an admin locks a fin
 ### Overtime decision
 
 An overtime decision is the choice of what happens to an employee's overtime at the end of an [overtime period](#overtime-period).
-Employees choose to pay the hours out, add them to their balance or split them, unless a preference, a company rule or HR decides.
+Employees choose to pay the hours out, add them to their balance or split them, unless a preference, a company rule or human resources decides.
 The employee cannot change a decision once it is processed.
 
 ### Lunch time
@@ -1114,9 +1114,9 @@ A new contract changes the hours from its start date, and its compensatory balan
 
 ### Employee
 
-An employee is the Tempus HR record of a person, with name, birthdate and matricule, created for a [user](#user) account.
+An employee is the Tempus record of a person, with name, birthdate and matricule, created for a [user](#user) account.
 An employee gets a [company](#company) and [department](#department) through a [contract](#contract), and can hold several contracts.
-Admins add employees in Cockpit with **Onboard new employee**, and the HR record stays after the user link is removed.
+Admins add employees in Cockpit with **Onboard new employee**, and the record stays after the user link is removed.
 
 > Not to be confused with: [User](#user)
 
@@ -1167,7 +1167,7 @@ Tempus records its clock-ins and clock-outs with the source **Badge reader (DSK)
 
 > Also known as: **terminal**
 
-A tablet is a clock-in device that admins register in Cockpit by its MAC address, so employees can badge in to Tempus on it.
+A tablet is a clock-in device that admins register in Cockpit by its MAC (media access control) address, so employees can badge in to Tempus on it.
 On an Android tablet with NFC, scanning an unknown badge creates a pending badge until an admin assigns it.
 The tablet shows its assigned [layout](#layout), or the PBX default when it has none.
 
@@ -1175,7 +1175,7 @@ The tablet shows its assigned [layout](#layout), or the PBX default when it has 
 
 ### Home office
 
-Home office is a Tempus request for a day, which an [approval chain](#approval-chain) approver accepts or rejects.
+Home office is a Tempus request to work from home for a day, which an [approval chain](#approval-chain) approver accepts or rejects.
 A company turns it on with **Enable home office** and sets days per week and a yearly cap.
 The weekly limit only flags a request, and a request for a day that is already booked, public holiday or absence day is refused.
 
@@ -1191,11 +1191,11 @@ Employees see days taken and remaining in Voxbi Desktop under **Home office**, w
 
 Travel time is extra payable minutes that an employee adds to a day as a [timepoint](#timepoint), counted toward overtime.
 Admins allow it per employee with **Allow travel time**; one status must carry the **Travel time** flag.
-It is refused for a future date or an approved absence day, and a full day sends it to HR for approval.
+It is refused for a future date or an approved absence day, and a full day sends it for approval.
 
 ### Calendar
 
-The calendar is a Tempus view of absences, home office days and public holidays, in Voxbi Desktop and Cockpit.
+The calendar is a view of days and events in Voxbi Desktop and Cockpit: Tempus absences, home office days and public holidays, and in Voxbi Desktop also meetings and added calendars.
 Voxbi Desktop shows the user's calendar, colleagues' calendars and meetings from a connected Microsoft Teams calendar.
 Cockpit has an **Employee calendar**, where admins add absences and home office days, and a **Department calendar**.
 
@@ -1286,7 +1286,7 @@ With **SSO provisioning** on, Cockpit creates an account for a first-time SSO us
 
 OpenID Connect (OIDC) is a standard that lets an application verify a user's identity from a sign-in at the user's provider.
 Admins choose **OpenID Connect** as the SSO type in the PBX settings and map the provider's user details to fields such as email and extension.
-Voxbi offers no SAML option for [SSO](#sso-single-sign-on).
+Voxbi offers no SAML (Security Assertion Markup Language) option for [SSO](#sso-single-sign-on).
 
 ### TAPI
 
@@ -1329,7 +1329,7 @@ The Outlook calendar feature needs [Tempus](#tempus).
 > Also known as: **Microsoft Teams Direct Routing**, **Direct Routing**
 
 The Microsoft Teams integration is a Cockpit integration that links Teams to the PBX by Direct Routing, so users make and receive calls in Teams.
-Admins enter the **Teams SBC Host** and **Teams SBC Port**, and give each Teams user a **Microsoft Teams** twinning.
+Admins enter the **Teams SBC Host** and **Teams SBC Port** (SBC means session border controller), and give each Teams user a **Microsoft Teams** twinning.
 Teams rings with the user's other devices, calls from Teams follow the call flows, and Voxbi Desktop also requires this integration for Teams calendar meetings and **Event Notifications**.
 
 ### Microsoft Entra ID
@@ -1479,7 +1479,7 @@ Voxbi Desktop shows it in percent in **Last call details** and treats more than 
 ### Latency
 
 Latency is the one-way delay of call audio, from mouth to ear.
-ITU-T G.114 finds delay below 150 ms transparent for most applications and advises not to exceed 400 ms.
+Recommendation G.114 of the International Telecommunication Union (ITU-T) finds delay below 150 ms transparent for most applications and advises not to exceed 400 ms.
 Voxbi Desktop shows round-trip time, the delay there and back.
 
 > Not to be confused with: [Jitter](#jitter)
@@ -1519,7 +1519,7 @@ Admins set its number, 0 to 4095, in the **VLAN phone** field of a SIP device; a
 
 > Also known as: **freephone number**
 
-A toll-free number is a freephone number, a class of phone number in the ITU-T numbering plan.
+A toll-free number is a phone number that callers reach without paying call charges, a class of number in the ITU-T (International Telecommunication Union) numbering plan.
 The Voxbi phone system handles it like any other number, and Cockpit has no number type field.
 The user switch **Allow premium calls** covers premium-rate numbers.
 
@@ -1527,7 +1527,7 @@ The user switch **Allow premium calls** covers premium-rate numbers.
 
 ### Geographic number
 
-A geographic number is a phone number assigned to a geographic area.
+A geographic number is a phone number tied to a specific city or region, unlike a mobile or toll-free number.
 The Voxbi phone system handles it like any other number.
 When admins order numbers in Cockpit, some countries also ask for a local area code.
 
@@ -1543,7 +1543,7 @@ Cockpit has a user switch **Allow national calls** for outgoing calls.
 
 ### Mobile number
 
-A mobile number is a phone number from a mobile network range.
+A mobile number is a phone number for a cell phone, served by a mobile network instead of a landline.
 In the Cockpit sign-up, the mobile number receives a six-digit SMS code, and Cockpit refuses a landline.
 A mobile [twinning](#twinning) rings a user's mobile number with the extension.
 

@@ -19,7 +19,7 @@ locale: en
 6. Optional: In **Year** view, select **Legend** next to **Months** to see what each color and pattern means.
 7. Optional: In **Year** view, select a month name. That month opens in **Month** view.
 
-In a narrow window, away from the current month, the header holds the views (1), **Calendars** (3) and **Today** (4). **My calendar** and **Company** (2) show if HR has added you to Tempus.
+In a narrow window, away from the current month, the header holds the views (1), **Calendars** (3) and **Today** (4). **My calendar** and **Company** (2) show if your account is linked to Tempus.
 
 ![Calendar header in a narrow window with the Week, Month and Year buttons, My calendar and Company, Calendars and Today, numbered 1 to 4](images/view-your-calendar-vyc-header.svg)
 
@@ -95,7 +95,7 @@ Related: [Open a request in the calendar](../tempus/validations.md#open-a-reques
    | No calendar sidebar and no strip of icons at the left | **Calendars**, or the calendar icon with a check mark, in the row above the date title |
 
 2. Select a calendar, such as **Absences**, to hide or show it. A check mark in its color box means the calendar is shown.
-3. Optional: To see one calendar alone, point to its row and select the three-dot icon at its right end. A menu opens.
+3. Optional: To see one calendar alone, point to its row and select the three-dot button at its right end. A menu opens.
 4. Optional: Select **Show only this**. The other calendars hide, and **Show all** shows at the top of the list.
 5. Optional: Select **Show all**. The calendars you hid before stay hidden.
 
@@ -107,25 +107,25 @@ Related: [Add a calendar from a link](add-calendars.md#add-a-calendar-from-a-lin
 
 ### There is no Calendar in your sidebar
 
-**Calendar** shows if you are in Tempus, if your company has connected Microsoft Teams, or if your company's Voxbi offers calendar links.
+**Calendar** shows in the Mac app, or if you are in Tempus, your company connected Microsoft Teams, or its Voxbi offers calendar links.
 
-1. Ask HR to add you to Tempus.
+1. Ask your administrator to link your account to Tempus.
 2. If **Calendar** is still missing, ask your administrator about Microsoft Teams and calendar links.
 
 ### There is no Company button
 
-**Company** shows only in **Month** view, on your own calendar, after HR has added you to Tempus.
+**Company** shows only in **Month** view, on your own calendar, after your account is linked to Tempus.
 
 1. In the header, select **Month**.
 2. If you view a colleague's calendar, select **My calendar** in the menu that lists colleagues.
-3. If **Tempus** is not in your main sidebar, ask HR to add you to Tempus.
+3. If **Tempus** is not in your main sidebar, ask your administrator to link your account to Tempus.
 
 ### Meetings or added calendars are missing
 
 **Year** view, the company calendar and a colleague's calendar do not show the calendars you added. The last two also hide Teams meetings.
 
 1. In the header, select **Month**.
-2. Select **My calendar**.
+2. Select **My calendar**, left of **Company**. On a colleague's calendar, select it in the menu that lists colleagues.
 3. In the list of calendars, check that the calendar's color box has a check mark.
 4. If **Meetings** is not under **Voxbi**, ask your administrator to connect Microsoft Teams.
 
@@ -133,5 +133,5 @@ Related: [Add a calendar from a link](add-calendars.md#add-a-calendar-from-a-lin
 
 A banner above the calendar shows the message.
 
-1. For "You do not have permission to view the company calendar", ask HR to check your employee record in Tempus.
+1. For "You do not have permission to view the company calendar", ask your administrator to check your employee record in Tempus.
 2. For "Could not load the company calendar", select **My calendar**, then **Company** again.

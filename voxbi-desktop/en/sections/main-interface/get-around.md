@@ -23,7 +23,7 @@ Your sidebar lists only the pages your account has, in this order:
 | **Voxbi** | Always. |
 | **Contacts** and **History** | Calls are on for your account. They are on for a new account. |
 | **Queues** | Calls are on for your account, and your administrator makes you a queue agent or a queue manager. |
-| **Calendar** | A new account has it. |
+| **Calendar** | You use the Mac app, your account is linked to Tempus, your company connected Microsoft Teams, or your company's Voxbi offers calendar links. |
 | **Tempus** | Your account is linked to a Tempus employee record. |
 | **Conference** | Always. |
 

@@ -106,6 +106,13 @@ A host locked the room, and you cannot enter until a host unlocks it.
 1. Ask a host, such as the person who created the room, to unlock it. To see who created it, see [Check the details of a room](manage-a-room.md#check-the-details-of-a-room).
 2. Select **Try again**. The meeting opens.
 
+### The meeting says "The host did not let you in"
+
+A host of the room did not let you in.
+
+1. Ask a host, such as the person who created the room, to let you in.
+2. Select **Try again**.
+
 ### The meeting says "Could not connect to the meeting"
 
 Voxbi lost the connection to the meeting and could not reconnect.

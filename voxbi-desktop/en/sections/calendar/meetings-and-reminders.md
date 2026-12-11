@@ -15,7 +15,7 @@ locale: en
 ## Create a Teams meeting
 
 1. In the sidebar, select **Calendar**.
-2. Select **New Request** above the calendar or at the top of the left panel, then **Meeting** at the top of the dialog. The meeting form shows.
+2. Select **New Request** above the calendar or at the top of the calendar sidebar, then **Meeting** at the top of the dialog. The meeting form shows.
 3. In **Add a meeting title** (1), type a title. If you leave it empty, Voxbi names the meeting after you and its date.
 4. Under the title, select the date field and pick the day, then pick the start and end times. For whole days, select **All day** and pick the first and last day instead.
 5. Optional: Select **Teams conference** (2) for a Teams link, **Voxbi conference** for a Voxbi conference link, or both.
@@ -48,7 +48,7 @@ Related: [Create a Teams meeting](#create-a-teams-meeting), [Add a calendar from
 
 ## Set meeting reminders
 
-1. At the right end of the top bar, select the gray gear icon. The settings window opens.
+1. At the right end of the top bar, select the gray gear icon. The settings dialog opens.
 2. In the list on the left, select **Advanced** (1). In a window narrower than 1050 px, the list shows only icons, and **Advanced** is the gear icon.
 3. In **Event Notifications**, check that **Calendar Notifications** (2) is on. When it is off, the settings under it are hidden.
 4. In **Reminder Time** (3), choose how many minutes before the start you want the reminder.

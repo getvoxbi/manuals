@@ -78,12 +78,12 @@ Related: [Copy an invitation link](find-and-join-rooms.md#copy-an-invitation-lin
 
 To check a room later, select the three-dot button right of **Copy link** on its card, then **Edit**, and look at **Private conference**.
 
-Related: [Edit a room](manage-a-room.md#edit-a-room), [Invite colleagues](#invite-colleagues), [Manage a room](manage-a-room.md).
+Related: [Edit a room](manage-a-room.md#edit-a-room), [Invite colleagues](#invite-colleagues).
 
 ## Set when a room expires
 
 1. Follow steps 1 to 4 of [Create a room that starts now](#create-a-room-that-starts-now).
-2. Under **Expiration date**, select **24h**, **1 week**, **1 month** or **1 year**. For a scheduled room, the buttons count from the start date.
+2. Under **Expiration date**, select **24h**, **1 week**, **1 month** or **1 year**. Each button sets the expiration to 23:59, counted from today or, for a scheduled room, from its start date.
 3. Optional: For an exact end, select **Custom**, then pick a date and a time in the two fields that replace the buttons.
 4. Optional: To go back to the buttons, select the outlined x at the right end of the fields. The expiration is **24h** again.
 5. Select **Create**.

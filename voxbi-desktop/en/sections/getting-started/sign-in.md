@@ -32,7 +32,7 @@ Voxbi does not send a password for a new account.
 5. Type your password in **Password** (1).
 6. Select **Sign in** (3). Voxbi opens.
 
-Related: [Reset a forgotten password](#reset-a-forgotten-password), [Sign in with a verification code](#sign-in-with-a-verification-code), [Sign in with Microsoft](#sign-in-with-microsoft), [Permissions](permissions.md).
+Related: [Reset a forgotten password](#reset-a-forgotten-password), [Sign in with a verification code](#sign-in-with-a-verification-code), [Sign in with Microsoft](#sign-in-with-microsoft), [Permissions](permissions.md#microphone).
 
 ## Reset a forgotten password
 

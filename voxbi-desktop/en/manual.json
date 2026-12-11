@@ -97,7 +97,7 @@
     },
     "main-interface": {
       "title": "Main interface",
-      "menu": "On every screen: the sidebar on the left (dial field, calls, status) and the top bar (search, do not disturb, assistant, Settings)",
+      "menu": "On every screen: the sidebar on the left (number field, calls, status) and the top bar (search, do not disturb, assistant, Settings)",
       "roles": [
         "user"
       ],
@@ -429,6 +429,9 @@
           "title": "Hours and overtime",
           "status": "published",
           "summary": "Check your hours, leave and overtime, and decide what happens to overtime.",
+          "roles": [
+            "user"
+          ],
           "topics": [
             "Check your worked hours",
             "Check your overtime balance",
@@ -444,6 +447,9 @@
           "title": "Timepoints and corrections",
           "status": "published",
           "summary": "Review your timepoints, add one, and ask for corrections.",
+          "roles": [
+            "user"
+          ],
           "topics": [
             "Review your timepoints",
             "Add a timepoint",
@@ -458,6 +464,9 @@
           "title": "Schedules",
           "status": "published",
           "summary": "Find your shifts in a schedule and move between weeks.",
+          "roles": [
+            "user"
+          ],
           "topics": [
             "Find your shifts",
             "Choose another schedule",
@@ -470,6 +479,9 @@
           "title": "Request time off",
           "status": "published",
           "summary": "Ask for leave, follow the request, and cancel or remove it.",
+          "roles": [
+            "user"
+          ],
           "topics": [
             "Ask for time off",
             "Check your request",
@@ -482,6 +494,9 @@
           "title": "Home office",
           "status": "published",
           "summary": "Request home office days and check your balance.",
+          "roles": [
+            "user"
+          ],
           "topics": [
             "Request home office days",
             "Select several days at once",

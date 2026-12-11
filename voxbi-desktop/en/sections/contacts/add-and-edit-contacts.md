@@ -11,7 +11,7 @@ locale: en
 
 ## Add a contact
 
-From any page, you can also type `new contact` in the search box in the middle of the top bar and select **New contact**. The figure, for an account without **Group** or **Global** rights, shows the names (1), a number and type (2), **Visibility** (3) and **Create contact** (4).
+From any page, you can also type `new contact` in the search field in the middle of the top bar and select **New contact**. The figure, for an account without **Group** or **Global** rights, shows the names (1), a number and type (2), **Visibility** (3) and **Create contact** (4).
 
 ![The Add Contact dialog filled in for Hannah Weiss, with Private selected, numbered 1 to 4](images/add-and-edit-contacts-contacts-add-form.svg)
 
@@ -112,7 +112,7 @@ You see **Operation failed** after **Create contact**, or the dialog stays open 
 
 You can change your own **Private** contacts, the contacts of your group or groups you manage, and **Global** contacts if your administrator allows it. Contacts labeled **Personal**, **Odoo** or **Microsoft** come from other address books, and you cannot change them.
 
-1. In a window 640 pixels wide or less, select the three-dot icon at the right end of the name row, then **Edit** or **Delete**.
+1. In a window 640 pixels wide or less, select the three-dot button at the right end of the name row, then **Edit** or **Delete**.
 2. Ask your administrator to change a shared contact you cannot edit.
 
 ### Save number is missing

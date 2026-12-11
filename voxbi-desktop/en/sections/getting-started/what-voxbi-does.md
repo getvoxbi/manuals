@@ -19,7 +19,7 @@ An incoming call shows as a card at the top right. Select **Answer** on the card
 
 If neither the number field nor a keypad button shows, calls are off for your account. Ask your administrator.
 
-Related: [Make calls](../main-interface/make-calls.md), [Answer and manage calls](../main-interface/answer-and-manage-calls.md), [Browse call history](../history/browse-call-history.md), [Show your latest calls in the sidebar](../settings/phone.md#show-your-latest-calls-in-the-sidebar).
+Related: [Make calls](../main-interface/make-calls.md#dial-a-number), [Answer and manage calls](../main-interface/answer-and-manage-calls.md#answer-or-reject-an-incoming-call), [Browse call history](../history/browse-call-history.md#filter-calls-by-type-and-period), [Show your latest calls in the sidebar](../settings/phone.md#show-your-latest-calls-in-the-sidebar).
 
 ## See where your calls ring
 
@@ -47,7 +47,7 @@ At sign-in, a browser asks for location. You can refuse.
 
 The do not disturb button in the top bar shows only if your account allows it.
 
-Related: [Find colleagues](../voxbi/find-colleagues.md), [Colleague actions](../voxbi/colleague-actions.md), [Status and do not disturb](../main-interface/status-and-do-not-disturb.md).
+Related: [Find colleagues](../voxbi/find-colleagues.md#search-the-list-by-name-or-extension), [Colleague actions](../voxbi/colleague-actions.md#call-a-colleague), [Status and do not disturb](../main-interface/status-and-do-not-disturb.md#set-your-status).
 
 ## Start or join a meeting
 
@@ -55,13 +55,13 @@ Select **Conference** in the menu for meeting rooms. **Create** asks for a room 
 
 Each room card has **Copy link**. A person without a Voxbi account opens the link and joins as a guest in a browser.
 
-Related: [Create a room](../conference/create-a-conference.md), [Find and join rooms](../conference/find-and-join-rooms.md), [Conference invitations](../conference/conference-invitations.md).
+Related: [Create a room](../conference/create-a-conference.md#create-a-room-that-starts-now), [Find and join rooms](../conference/find-and-join-rooms.md#join-a-room), [Conference invitations](../conference/conference-invitations.md#join-from-an-invitation).
 
 ## See your calendar
 
-**Calendar** in the menu opens a month view. Select **Week** or **Year** to switch.
+**Calendar** in the menu opens a month view the first time. Select **Week** or **Year** to switch, and Voxbi remembers your choice.
 
-Related: [View your calendar](../calendar/view-your-calendar.md), [Add calendars](../calendar/add-calendars.md), [Meetings and reminders](../calendar/meetings-and-reminders.md).
+Related: [View your calendar](../calendar/view-your-calendar.md#switch-between-week-month-and-year), [Add calendars](../calendar/add-calendars.md#add-a-calendar-from-a-link), [Meetings and reminders](../calendar/meetings-and-reminders.md#create-a-teams-meeting).
 
 ## Track your working time
 
@@ -69,10 +69,10 @@ Related: [View your calendar](../calendar/view-your-calendar.md), [Add calendars
 
 On the Tempus page, ask for time off with **Request absence** on the **Absences** tab. Until someone decides, the absence shows **Pending**.
 
-Related: [Hours and overtime](../tempus/hours-and-overtime.md), [Timepoints and corrections](../tempus/timepoints-and-corrections.md), [Request time off](../tempus/request-time-off.md).
+Related: [Hours and overtime](../tempus/hours-and-overtime.md#check-your-worked-hours), [Timepoints and corrections](../tempus/timepoints-and-corrections.md#review-your-timepoints), [Request time off](../tempus/request-time-off.md#ask-for-time-off).
 
 ## Choose where to run Voxbi
 
 Voxbi runs in a web browser at `voxbi.team` and as an app for macOS 13 or later. The Mac app opens the same Voxbi, so you sign in with the same account. It adds a menu bar icon, a popup for incoming calls, shortcuts that work in other apps and a switch that starts it at login.
 
-Related: [Sign in](sign-in.md), [Permissions](permissions.md), [Notifications and the desktop app](../main-interface/notifications-and-desktop-app.md).
+Related: [Sign in](sign-in.md#sign-in), [Permissions](permissions.md#microphone), [Notifications and the desktop app](../main-interface/notifications-and-desktop-app.md#use-the-menu-bar-icon-and-quit).

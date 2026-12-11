@@ -41,20 +41,20 @@ Related: [Contacts, calendars and accessibility (Mac)](../getting-started/permis
 
 ## Change a calendar's color
 
-The three-dot icon (1) at the right of a calendar's row opens its menu with **Color** (2):
+The three-dot button (1) at the right of a calendar's row opens its menu with **Color** (2):
 
-![A calendar under Subscribed with its menu open, the three-dot icon marked 1 and Color marked 2](images/add-calendars-calendar-row-menu.svg)
+![A calendar under Subscribed with its menu open, the three-dot button marked 1 and Color marked 2](images/add-calendars-calendar-row-menu.svg)
 
-1. In **Calendars**, point at a calendar under **Subscribed** or **On this Mac**, and select the three-dot icon (1) at the right of its row.
+1. In **Calendars**, point at a calendar under **Subscribed** or **On this Mac**, and select the three-dot button (1) at the right of its row.
 2. In the menu, select **Color** (2). A panel with **Random** and 14 color circles opens at the right of the row.
 3. Select a color circle, or **Random**. Selecting a circle with a dot shows a warning that another calendar uses the color, and the color still applies.
-4. Press Escape to close the panel. The square at the left of the calendar's name shows the new color.
+4. Press Escape to close the panel. The color box at the left of the calendar's name shows the new color.
 
 Related: [Show or hide a calendar](view-your-calendar.md#show-or-hide-a-calendar), [Rename a calendar](#rename-a-calendar).
 
 ## Rename a calendar
 
-1. In **Calendars**, point at a calendar under **Subscribed** or **On this Mac**, and select the three-dot icon at the right of its row.
+1. In **Calendars**, point at a calendar under **Subscribed** or **On this Mac**, and select the three-dot button at the right of its row.
 2. In the menu, select **Rename**, or **Rename in Voxbi** for a calendar under **On this Mac**. The name turns into a text field.
 3. Type the new name and press Enter. The row shows the new name.
 
@@ -64,16 +64,16 @@ Related: [Change a calendar's color](#change-a-calendars-color), [Add your Mac c
 
 ## Refresh your calendars
 
-Calendars from a link refresh on their own, and Mac calendars refresh when macOS Calendar changes. To refresh all calendars from links at once, type `refresh` in the search box in the middle of the top bar and select **Refresh calendars**.
+Calendars from a link refresh on their own, and Mac calendars refresh when macOS Calendar changes. To refresh all calendars from links at once, type `refresh` in the search field in the middle of the top bar and select **Refresh calendars**.
 
-1. In **Calendars**, point at a calendar under **Subscribed**, and select the three-dot icon at the right of its row.
+1. In **Calendars**, point at a calendar under **Subscribed**, and select the three-dot button at the right of its row.
 2. In the menu, select **Refresh now**. The line under the calendar's name reads `Refreshing…`, then `Updated just now`.
 
 Related: [Open a page, a setting or an action from search](../main-interface/search-and-assistant.md#open-a-page-a-setting-or-an-action-from-search), [Remove a calendar](#remove-a-calendar).
 
 ## Remove a calendar
 
-1. In **Calendars**, point at a calendar under **Subscribed** or **On this Mac**, and select the three-dot icon at the right of its row.
+1. In **Calendars**, point at a calendar under **Subscribed** or **On this Mac**, and select the three-dot button at the right of its row.
 2. In the menu, select **Remove calendar**, or **Stop showing in Voxbi** for a calendar under **On this Mac**. A Mac calendar leaves the list at once and stays in macOS Calendar.
 3. Select **Remove calendar** in the dialog that opens for a calendar from a link. The calendar leaves the list.
 
