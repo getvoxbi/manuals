@@ -98,7 +98,7 @@ A cloud PBX is a [PBX](#pbx) that runs on internet-connected servers rather than
 You manage it through a web interface like [Voxbi Cockpit](#voxbi-cockpit).
 Calls travel over the internet using [SIP](#sip).
 There is no upfront hardware to buy.
-The cost is an ongoing subscription (OpEx) rather than a capital investment (CapEx).
+The cost is an ongoing subscription rather than a one-time capital investment.
 
 ### Extension
 
@@ -123,7 +123,7 @@ A phone number marked inactive receives no calls.
 
 ### Number portability
 
-> Also known as: **porting**, **LNP**
+> Also known as: **porting**, **LNP (local number portability)**
 
 Number portability is the ability to move a [phone number](#phone-number) from one carrier to another without changing it.
 When a customer signs up in Cockpit, **Bringing their own number** records the number as a port.
@@ -239,7 +239,7 @@ The **Smart IVR** switch shows in the IVR form only on PBXes with early access a
 
 An AI assistant is an AI agent that answers and places calls, set up in Cockpit under **AI assistants**.
 The page has one card per provider: Famulor, Elora and Voxbi Assistant.
-The AI chat that Voxbi Desktop opens from its header is a separate feature.
+The AI chat that Voxbi Desktop opens from its top bar is a separate feature.
 
 > Not to be confused with: [Smart IVR](#smart-ivr)
 
@@ -371,7 +371,7 @@ Do not disturb is a user setting that stops incoming calls from ringing the user
 Internal callers hear that the user activated do not disturb; external callers hear nothing before the call ends.
 Users switch it in Voxbi Desktop when admins enable **Allow DND (do not disturb)**.
 
-> Not to be confused with: [Status](#status), Right to disconnect
+> Not to be confused with: [Status](#status). Right to disconnect is a separate user switch. While the user's status is an unavailable one, it stops their mobile numbers and Teams from ringing with the extension.
 
 ### Call forward
 
@@ -667,7 +667,7 @@ In Cockpit, **Ringtone** is a separate field of the [call flow step](#call-flow-
 > Also known as: **Deskphone**
 
 Deskphone mode is a [Voxbi Desktop](#voxbi-desktop) mode in which calls a user places in the app connect through the chosen [deskphone](#deskphone).
-The user picks the deskphone in the header, which turns the mode on.
+The user picks the deskphone in the top bar, which turns the mode on.
 The mode turns off when no deskphone of the user is online.
 
 ### Call quality
@@ -744,7 +744,7 @@ When several are enabled, the first available one in the list is used.
 
 Audio devices are microphones and speakers that [Voxbi Desktop](#voxbi-desktop) uses for calls and conferences.
 Users pick and test them in Settings, under **Audio**, in **Audio devices**.
-During a connected call, the **Microphone and speaker** button on the call card switches them.
+During a connected call, the gear button on the call card, with the tooltip **Microphone and speaker**, switches them.
 
 > Not to be confused with: [Device pair](#device-pair)
 
@@ -761,7 +761,7 @@ It also returns actions, settings and pages the user can use.
 > Also known as: **Source**
 
 A contact source is a badge in the Voxbi Desktop contacts list that shows where a [contact](#contact) comes from or who sees it.
-The badges are Odoo, Microsoft, Personal, Blocked, Private, Group and Global, and when several apply, Desktop shows the first in this list.
+The badges are Odoo, Microsoft, Personal, Blocked, Private, Group and Global, and when several apply, Voxbi Desktop shows the first in this list.
 Personal marks contacts from the computer's address book.
 
 > Not to be confused with: [Private contact](#contact), [Global contact](#contact)
@@ -866,14 +866,14 @@ Admins upload MP3, WAV, FLAC or AAC files up to 20 MB, and Cockpit converts the 
 > Also known as: **DID order**, **Request phone number**
 
 A phone number request is an order in Cockpit for new phone numbers that the carrier provisions to the PBX.
-Each request has a status, and some orders need [KYC](#account-verification) documents for the address.
+Each request has a status, and some orders need [verification](#account-verification) documents for the address.
 Once the request completes, the numbers appear in **Phone numbers**, active on the PBX.
 
 > Not to be confused with: [Phone number](#phone-number)
 
 ### Account verification
 
-> Also known as: **KYC**
+> Also known as: **KYC (know your customer)**
 
 Account verification is the Cockpit page that shows, for each address of a customer's account, whether it is verified and what is still needed.
 Customers upload files or type identifiers there, each requested by the provider or required by the carrier.
@@ -895,7 +895,7 @@ In a [failover](#failover) group a server is Master, Slave or Maintenance, and t
 
 > Also known as: **failover group**, **high availability**
 
-Failover is the move of the master role to a standby server of the same failover group.
+Failover is the move of the master role to a standby server in the same set of servers that can take over from one another.
 A standby is allowed to take over once the master has been silent toward Cockpit for the promotion guard time.
 Only Mixvoip super admins see failover groups, and in Floating IP mode a change of master briefly interrupts calls on the shared IP address.
 
@@ -1041,7 +1041,7 @@ Cockpit shows them under **Rights**, and Voxbi Desktop under **Rights breakdown*
 > Also known as: **Holiday request**, **Leave request**
 
 An absence request is an employee's request for a planned absence, sent from Voxbi Desktop with start and end dates.
-A [validator](#validator) approves or rejects it on the Desktop **Validations** page, and approval turns it into the [absence](#absence).
+A [validator](#validator) approves or rejects it on the Voxbi Desktop **Validations** tab, and approval turns it into the [absence](#absence).
 Approval deducts the days from the balance, and Cockpit lists requests under **Holiday requests**.
 
 ### Special leave
@@ -1152,7 +1152,7 @@ A [tablet](#tablet) gets the layout assigned to it, and one layout stays the PBX
 
 > Also known as: **NFC / RFID card**
 
-A badge is an NFC or RFID card that identifies a user when scanned on a Voxbi badge [tablet](#tablet).
+A badge is a near-field communication (NFC) or radio-frequency identification (RFID) card that identifies a user when scanned on a Voxbi badge [tablet](#tablet).
 Admins manage badges in Cockpit on the **Tablets** page, and a user can hold several.
 An unknown badge scanned on a tablet waits as an inactive pending badge until an admin assigns a user, and an inactive badge is refused.
 
@@ -1177,7 +1177,7 @@ The tablet shows its assigned [layout](#layout), or the PBX default when it has 
 
 Home office is a Tempus request to work from home for a day, which an [approval chain](#approval-chain) approver accepts or rejects.
 A company turns it on with **Enable home office** and sets days per week and a yearly cap.
-The weekly limit only flags a request, and a request for a day that is already booked, public holiday or absence day is refused.
+The weekly limit only flags a request, and a request for a day that is already booked, a public holiday or an absence day is refused.
 
 ### Home office balance
 
@@ -1191,7 +1191,7 @@ Employees see days taken and remaining in Voxbi Desktop under **Home office**, w
 
 Travel time is extra payable minutes that an employee adds to a day as a [timepoint](#timepoint), counted toward overtime.
 Admins allow it per employee with **Allow travel time**; one status must carry the **Travel time** flag.
-It is refused for a future date or an approved absence day, and a full day sends it for approval.
+It is refused for a future date or an approved absence day, and a day with no room sends it to a [validator](#validator).
 
 ### Calendar
 
@@ -1231,7 +1231,7 @@ Multicast actions, [phone number requests](#phone-number-request) and partners a
 
 ### API
 
-> Also known as: **REST API**, **Cockpit API**
+> Also known as: **REST API (representational state transfer)**, **Cockpit API**
 
 The API is the Cockpit interface that lets an outside application read a PBX's data, change objects and trigger actions without a person signing in.
 Requests use JSON over HTTPS, at most 120 requests a minute per PBX by default.
@@ -1290,7 +1290,7 @@ Voxbi offers no SAML (Security Assertion Markup Language) option for [SSO](#sso-
 
 ### TAPI
 
-> Also known as: **CTI**
+> Also known as: **CTI (computer telephony integration)**
 
 TAPI is Microsoft's telephony programming interface for Windows applications.
 Admins add TAPI on the Cockpit **Integrations** page for [click-to-dial](#click-to-call) from Windows TAPI applications.
@@ -1523,7 +1523,7 @@ A toll-free number is a phone number that callers reach without paying call char
 The Voxbi phone system handles it like any other number, and Cockpit has no number type field.
 The user switch **Allow premium calls** covers premium-rate numbers.
 
-> Not to be confused with: [Geographic number](#geographic-number), [National number](#national-number). A geographic number is assigned to a geographic area. A national number is the part of a number after the country code.
+> Not to be confused with: [Geographic number](#geographic-number), [National number](#national-number). A geographic number is tied to a specific city or region. A national number is the part of a number after the country code.
 
 ### Geographic number
 

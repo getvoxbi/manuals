@@ -11,9 +11,9 @@ locale: en
 
 ## Search your contacts
 
-1. In the sidebar, select **Contacts**. Above your contacts are the search box (1), the type list (2), the sort buttons (3) and the letter bar (4).
+1. In the sidebar, select **Contacts**. Above your contacts are the search field (1), the type list (2), the sort buttons (3) and the letter bar (4).
 
-   ![The Contacts toolbar numbered 1 to 4: search box, type list, sort buttons, letter bar. The figure leaves blank the details of the first contact](images/find-contacts-contacts-toolbar.svg)
+   ![The Contacts toolbar numbered 1 to 4: search field, type list, sort buttons, letter bar. The figure leaves blank the details of the first contact](images/find-contacts-contacts-toolbar.svg)
 
 2. In **Filter contacts...** (1), type part of a name, company or phone number, such as `harbor`, to list only the contacts that match. If no contact matches, the list is empty and the details show **No contacts**.
 3. In the list, select the contact. Its details open to the right of the list.
@@ -24,7 +24,7 @@ Related: [Filter contacts by type](#filter-contacts-by-type), [Call a contact](#
 
 ## Filter contacts by type
 
-1. Select the type list (2), right of the search box. A list of types opens below it.
+1. Select the type list (2), right of the search field. A list of types opens below it.
 2. Select a type. The type list shows its name, and the contact list shows only that type.
 
 | Type | Shows |
@@ -79,9 +79,9 @@ Related: [Filter contacts by type](#filter-contacts-by-type), [Call a contact](#
 
 ### The list shows only some of your contacts
 
-The search box keeps your last search, even after you leave Contacts or reload Voxbi. The type list shows **All** again each time you open Contacts.
+The search field keeps your last search, even after you leave Contacts or reload Voxbi. The type list shows **All** again each time you open Contacts.
 
-1. In the search box, select the gray close icon at the right end of the box. The full list returns.
+1. In the search field, select the gray close icon at the right end of the box. The full list returns.
 2. In the type list, select **All**.
 
 ### A contact is missing

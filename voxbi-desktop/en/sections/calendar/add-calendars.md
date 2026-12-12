@@ -136,7 +136,7 @@ Calendar access for Voxbi is off in macOS.
 
 While you view a colleague's or the company calendar, **Subscribed** and **On this Mac** are hidden.
 
-1. For a colleague's calendar, select the X icon at the right of **Viewing calendar of** in the Calendar sidebar.
-2. For the company calendar, select **My calendar** in the header above the calendar.
+1. For a colleague's calendar, select the cross icon above the menu in the calendar sidebar.
+2. For the company calendar, select **My calendar**, left of **Company**.
 
-Related: [Add a calendar from a link](#add-a-calendar-from-a-link), [See who is off or working from home](view-your-calendar.md#see-who-is-off-or-working-from-home).
+Related: [Add a calendar from a link](#add-a-calendar-from-a-link), [View a colleague's calendar](view-your-calendar.md#view-a-colleagues-calendar), [See who is off or working from home](view-your-calendar.md#see-who-is-off-or-working-from-home).

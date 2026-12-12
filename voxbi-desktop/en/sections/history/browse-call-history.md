@@ -11,8 +11,8 @@ locale: en
 
 ## Filter calls by type and period
 
-1. In the sidebar, select **History**. The toolbar at the top of the content area shows the search box, **All calls** and **Any time**.
-2. To filter by type, select **All calls**, right of the search box, then **Missed**, **Incoming** or **Outgoing**. The button shows your choice, and a bar with the count and **Clear filters** (1) appears above the list.
+1. In the sidebar, select **History**. The toolbar at the top of the content area shows the search field, **All calls** and **Any time**.
+2. To filter by type, select **All calls**, right of the search field, then **Missed**, **Incoming** or **Outgoing**. The button shows your choice, and a bar with the count and **Clear filters** (1) appears above the list.
 3. To filter by period, select **Any time**, right of the type filter, then **Last 2 days**, **Last week** or **Last month**. The button shows your choice, and the list shows only the calls that match both filters.
 4. Optional: To see all calls again, select **Clear filters** at the right end of the bar. The buttons read **All calls** and **Any time** again.
 
@@ -34,9 +34,9 @@ Related: [Search the call history](#search-the-call-history), [Open the details 
 ## Search the call history
 
 1. In the sidebar, select **History**.
-2. Select the search box, **Filter call history...**, at the left of the toolbar.
+2. Select the search field, **Filter call history...**, at the left of the toolbar.
 3. Type part of a name or a number. The list shows only the calls that match, and the bar above it shows their count.
-4. Optional: To empty the search box, select the x icon at its right end. The type and period filters keep their choice.
+4. Optional: To empty the search field, select the x icon at its right end. The type and period filters keep their choice.
 
 Search also reads your contacts' names, and the name or number after **Via** that some calls show on their second line. In a number, spaces, dashes and a leading `+` or `00` do not change the result.
 
@@ -50,9 +50,9 @@ Related: [Filter calls by type and period](#filter-calls-by-type-and-period), [S
 4. Select the green call button. A call card marked **Calling** appears at the top right, under the top bar.
 5. On your first call, your browser asks whether Voxbi may use your microphone. Allow it.
 
-macOS asks whether Voxbi may use the microphone as the Mac app starts. The green call button (4) shows on the row under the pointer, below the search box (1) and the filters (2, 3).
+macOS asks whether Voxbi may use the microphone as the Mac app starts. The green call button (4) shows on the row under the pointer, below the search field (1) and the filters (2, 3).
 
-![The History list: search box (1), type filter (2), period filter (3) and the green call button on the row under the pointer (4)](images/browse-call-history-history-list.svg)
+![The History list: search field (1), type filter (2), period filter (3) and the green call button on the row under the pointer (4)](images/browse-call-history-history-list.svg)
 
 | On a row | What it does |
 |---|---|
