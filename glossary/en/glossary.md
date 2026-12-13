@@ -412,9 +412,9 @@ Queues and call flow steps match the status, not the status group.
 
 > Not to be confused with: [Status](#status)
 
-### Sub status
+### Sub-status
 
-> Also known as: **sub-status**
+> Also known as: **sub status**
 
 A sub status is a more detailed choice within a [status](#status), which admins link to it and users pick with it.
 A status can require a sub status or allow several.
@@ -780,7 +780,7 @@ The [Partner portal](#partner-portal)'s **Keyword mapping to call** switch turns
 
 ### Call history
 
-> Also known as: **CDR**, **call record**, **History**, **call history export**
+> Also known as: **CDR (call detail record)**, **call record**, **History**, **call history export**
 
 Call history is the log of calls that Cockpit shows for a whole PBX and Voxbi Desktop for the signed-in user.
 In Cockpit, admins with **Read call history** filter calls by date range, call type and extension, and export them.
@@ -1114,7 +1114,7 @@ A new contract changes the hours from its start date, and its compensatory balan
 
 ### Employee
 
-An employee is the Tempus record of a person, with name, birthdate and matricule, created for a [user](#user) account.
+An employee is the Tempus record of a person, with name, birthdate and an employee number (the **Matricule** field), created for a [user](#user) account.
 An employee gets a [company](#company) and [department](#department) through a [contract](#contract), and can hold several contracts.
 Admins add employees in Cockpit with **Onboard new employee**, and the record stays after the user link is removed.
 
@@ -1191,7 +1191,8 @@ Employees see days taken and remaining in Voxbi Desktop under **Home office**, w
 
 Travel time is extra payable minutes that an employee adds to a day as a [timepoint](#timepoint), counted toward overtime.
 Admins allow it per employee with **Allow travel time**; one status must carry the **Travel time** flag.
-It is refused for a future date or an approved absence day, and a day with no room sends it to a [validator](#validator).
+It is refused for a future date or an approved absence day.
+If Voxbi cannot place the minutes without overwriting time that already counts, it files them as a pending correction for a [validator](#validator) to place.
 
 ### Calendar
 
@@ -1348,7 +1349,7 @@ The Odoo integration is a Cockpit integration that connects a PBX to an Odoo [CR
 When admins turn on the SIP sync, Odoo fetches the SIP settings of selected users from Cockpit.
 In Voxbi Desktop, the **Odoo** switch, on by default, shows the caller's Odoo record on the call card.
 
-> Not to be confused with: [Partner portal](#partner-portal). The partner portal has a separate link to the distributor's own Odoo.
+> Not to be confused with: [Partner portal](#partner-portal). The Partner portal has a separate link to the distributor's own Odoo.
 
 ### Google Workspace calendar integration
 
@@ -1459,7 +1460,7 @@ The two ends agree on shared codecs at call start.
 QoS (quality of service) is network handling that forwards voice data ahead of bulk data, because calls need low delay.
 Voxbi provisions Yealink deskphones with fixed QoS values for audio and for call setup messages (signaling).
 
-> Not to be confused with: [Voice VLAN](#voice-vlan). A voice VLAN is the separate virtual network that a deskphone's network port uses.
+> Not to be confused with: [Voice VLAN](#voice-vlan). A voice VLAN is a separate virtual local area network (VLAN) that a deskphone's network port uses.
 
 ### Jitter
 
@@ -1499,7 +1500,7 @@ RTP (real-time transport protocol) is the protocol that carries real-time data, 
 
 ### STUN (session traversal utilities for NAT)
 
-STUN is a protocol that lets a device behind a router (NAT) learn the public address others use to reach it.
+STUN is a protocol that lets a device behind a router that uses network address translation (NAT) learn the public address others use to reach it.
 Voxbi Desktop gives Voxbi's STUN server to every call and checks it under **STUN reachability**.
 A slow or missing answer can cause one-way or no audio; users can then switch to Google's public STUN server.
 
@@ -1507,7 +1508,7 @@ A slow or missing answer can cause one-way or no audio; users can then switch to
 
 > Also known as: **VLAN phone**
 
-A voice VLAN is the VLAN, a separate virtual network inside a local network, that a deskphone's network port uses.
+A voice VLAN is a separate virtual local area network (VLAN) inside a local network that a deskphone's network port uses.
 Admins set its number, 0 to 4095, in the **VLAN phone** field of a SIP device; a PBX default covers devices without one.
 **VLAN PC** is a separate value for the phone's computer port.
 

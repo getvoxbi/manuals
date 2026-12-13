@@ -81,7 +81,7 @@ Related: [Filter contacts by type](#filter-contacts-by-type), [Call a contact](#
 
 The search field keeps your last search, even after you leave Contacts or reload Voxbi. The type list shows **All** again each time you open Contacts.
 
-1. In the search field, select the gray close icon at the right end of the box. The full list returns.
+1. In the search field, select the gray close icon at its right end. The full list returns.
 2. In the type list, select **All**.
 
 ### A contact is missing

@@ -65,9 +65,9 @@ Related: [Change how the list is displayed](#change-how-the-list-is-displayed), 
 
 1. In the sidebar, select **Voxbi**. Each card takes the color of the colleague's status, and is gray when they have no status.
 2. Select the two-bars button (1) next to the sort menu for big cards, or the list button (3) for small cards. Small cards show the status icon and name on one line.
-3. Optional: With big cards on, select the round person icon with a slash (2) to hide photos. Select the person icon there again to show them.
+3. Optional: With big cards on, select the round person icon with a slash (2), named Hide avatars. Select it again to show the photos.
 
-In a narrow window, the buttons show only icons: big cards (1), hide photos (2) and small cards (3).
+In a narrow window, the buttons show only icons: Big cards (1), Hide avatars (2) and Small cards (3).
 
 ![The narrow-window toolbar with icon-only Big cards, Hide avatars and Small cards buttons numbered 1 to 3 above four big colleague cards](images/find-colleagues-display-controls.svg)
 
