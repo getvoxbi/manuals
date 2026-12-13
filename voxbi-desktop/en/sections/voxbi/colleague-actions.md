@@ -4,7 +4,7 @@ manual: voxbi-desktop
 section: voxbi
 roles: [user]
 applies_to: { app: Voxbi Desktop, platforms: [web, macos], min_version: "" }
-index: [call a colleague, video call, pick up a call, answer a colleague's phone, call pickup, notify when available, availability alert, invite to a meeting, start a conference, copy extension number]
+index: [call a colleague, video call, call pickup, pick up a call, notify when available, start a conference, invite to a meeting, copy extension number]
 legal: []
 locale: en
 ---
@@ -13,55 +13,56 @@ locale: en
 
 1. In the sidebar, select **Voxbi** (the two-people icon).
 2. Point to your colleague's card. A phone icon appears at its right edge.
-3. Select the phone icon (1). Or right-click the card and select **Call** (2).
+3. Select the phone icon (1) or right-click the card and select **Call** (2).
 
-   Look for the phone icon at the card's right edge (1) and the menu below the card (2):
+   The menu opens at the pointer (2):
 
-   ![Tom Reuter's card with the phone icon at its right edge marked 1 and the right-click menu open below it marked 2](images/colleague-actions-card-menu.svg)
+   ![Tom Reuter's card with the phone icon at its right edge marked 1 and the open right-click menu marked 2](images/colleague-actions-card-menu.svg)
 
-A call card marked **Calling** appears at the top right of the window. Selecting your colleague's card does not start a call. If you are already on a call, Voxbi puts that call on hold first.
+A call card marked **Calling** appears at the top right, under the top bar. Selecting the card itself does not start a call.
 
-Related: [Start a video call with a colleague](#start-a-video-call-with-a-colleague), [Transfer a call now](../main-interface/transfer-a-call.md#transfer-a-call-now), [Nothing happens when you select Call](#nothing-happens-when-you-select-call).
+Related: [Start a video call with a colleague](#start-a-video-call-with-a-colleague), [Transfer a call now](../main-interface/transfer-a-call.md#transfer-a-call-now), [Nothing happens when you select Call or Video call](#nothing-happens-when-you-select-call-or-video-call).
 
 ## Start a video call with a colleague
 
-To add video, use the menu: the phone icon on the card starts a call without video.
+The phone icon on the card starts a call without video.
 
 1. In the sidebar, select **Voxbi**.
 2. Right-click your colleague's card.
 3. Select **Video call**.
-4. If asked for camera access, allow it. A call card marked **Calling** appears.
+4. Optional: On first use in a browser, your browser asks whether Voxbi may use your camera. Allow it.
+5. Optional: On first use in the Mac app, macOS asks whether Voxbi may use the camera. Allow it.
+
+A call card marked **Calling** opens at the top right with your camera preview.
 
 Related: [Call a colleague](#call-a-colleague), [Camera](../getting-started/permissions.md#camera), [Share your camera or screen](../main-interface/answer-and-manage-calls.md#share-your-camera-or-screen).
 
 ## Pick up a colleague's ringing call
 
-1. In the sidebar, select **Voxbi**.
-2. Find the card with a phone icon with an arrow at its right edge, visible before you point to the card. Colored [big cards](find-colleagues.md#change-how-the-list-is-displayed) also read **Ringing**.
-3. Select that icon. Or right-click the card and select **Pick up the call ringing for Marc Schmidt** (with your colleague's name).
+This works only if your administrator turned on call pickup for your group.
 
-   Look for both signs while the call rings, the label (1) and the icon (2):
+1. In the sidebar, select **Voxbi**.
+2. Find the card with a pulsing phone icon with an arrow at its right edge (2).
+
+   In the [**Big cards**](find-colleagues.md#change-how-the-list-is-displayed) view, a colored card also blinks and reads **Ringing** (1):
 
    ![Marc Schmidt's card reading Ringing, marked 1, with the pick-up icon at its right edge, marked 2](images/colleague-actions-pick-up.svg)
 
-The call opens on your screen like a call you placed. Once the call stops ringing, the icon calls your colleague instead.
+3. Select that icon (2) or right-click the card and select **Pick up the call ringing for Marc Schmidt** (with your colleague's name). The call moves from your colleague's phone to a call card at the top right.
 
-Related: [The pick-up button does not appear](#the-pick-up-button-does-not-appear), [Call a colleague](#call-a-colleague).
+If the call stops ringing as you select the icon, Voxbi calls your colleague instead.
+
+Related: [The pick-up icon does not appear](#the-pick-up-icon-does-not-appear), [Call a colleague](#call-a-colleague), [Change how the list is displayed](find-colleagues.md#change-how-the-list-is-displayed).
 
 ## Get notified when a colleague is available
 
 1. In the sidebar, select **Voxbi**.
-2. Right-click your colleague's card.
-3. Select **Notify me when available**.
-4. If your browser asks to show notifications, allow it.
+2. Right-click the card of a colleague who is not available.
+3. Select **Notify me when available**. A bell icon appears on the card.
+4. Optional: On first use in a browser, your browser asks whether Voxbi may use notifications. Allow it.
+5. Optional: To cancel, right-click the card and select **Stop availability alert**. The bell icon disappears.
 
-A message confirms the alert, and a bell icon appears on the card.
-
-When your colleague becomes available, a message with their name and "Now available" appears, with a desktop notification and a short sound. The message stays until you close it. Available means no call, ringing included, and a status your administrator counts as available (the card does not say which).
-
-The alert goes off once, then turns itself off. To cancel it before then, right-click the card and select **Stop availability alert**.
-
-Keep Voxbi open: the alert cannot go off while Voxbi is closed. Signing out turns it off.
+When your colleague has no call and an available status, Voxbi chimes and shows **Now available** at the bottom right. The alert goes off once and turns off when you sign out.
 
 Related: [Notify me when available is missing](#notify-me-when-available-is-missing), [Turn action sounds on or off](../settings/advanced.md#turn-action-sounds-on-or-off), [Notifications](../getting-started/permissions.md#notifications).
 
@@ -69,49 +70,59 @@ Related: [Notify me when available is missing](#notify-me-when-available-is-miss
 
 1. In the sidebar, select **Voxbi**.
 2. Right-click your colleague's card.
-3. Select **Start conference**.
+3. Select **Start conference**. **Joining conference** opens.
+4. Optional: On first use, your browser or macOS asks whether Voxbi may use your camera and microphone. Allow it.
+5. Below the preview, select **Join**. The meeting opens.
 
-Voxbi creates a private meeting room named after your colleague, such as "Conference (Marc Schmidt)", and invites them. Only people you invite see the room in their list. The **Conference** page opens with you in the meeting.
+Voxbi invites your colleague to a private room, such as `Conference (Marc Schmidt)`, that only you, its admins and invited colleagues see in **Conference**. If your colleague declines or ignores the invite, a notice appears at the top right for 15 seconds.
 
 Related: [Invite a colleague to the meeting you are in](#invite-a-colleague-to-the-meeting-you-are-in), [Join from an invitation](../conference/conference-invitations.md#join-from-an-invitation), [Leave a meeting](../conference/in-a-meeting.md#leave-a-meeting).
 
 ## Invite a colleague to the meeting you are in
 
-You must be in a Voxbi meeting you created, for example with **Start conference**, or be listed under **Admins** in the [room's details](../conference/manage-a-room.md#check-the-details-of-a-room). Otherwise the menu has no **Invite to meeting**.
+**Invite to meeting** shows only in a Voxbi room you created or whose [details](../conference/manage-a-room.md#check-the-details-of-a-room) list you under **Admins**.
 
-1. While you are in the meeting, select **Voxbi** in the sidebar. The meeting stays open in a small window.
+1. While in the meeting, select **Voxbi** in the sidebar. The meeting shrinks to a small window at the bottom right.
 2. Right-click your colleague's card.
-3. Select **Invite to meeting**.
+3. Select **Invite to meeting**. A message at the bottom right reads "Invite sent to Marc Schmidt", "Already in the conference: Marc Schmidt" or "Not online right now: Marc Schmidt".
 
-A message tells you the result, for example "Invite sent to Marc Schmidt". It can also read "Already in the conference: Marc Schmidt" or "Not online right now: Marc Schmidt".
+Your colleague then also sees the room in **Conference**.
 
-Related: [Start a conference with a colleague](#start-a-conference-with-a-colleague), [Add people to a room](../conference/manage-a-room.md#add-people-to-a-room), [Remove someone from a room](../conference/manage-a-room.md#remove-someone-from-a-room).
+Related: [Start a conference with a colleague](#start-a-conference-with-a-colleague), [Keep a meeting open in a small window](../conference/in-a-meeting.md#keep-a-meeting-open-in-a-small-window), [Add people to a room](../conference/manage-a-room.md#add-people-to-a-room).
 
 ## Copy a colleague's number
 
 1. In the sidebar, select **Voxbi**.
 2. Right-click your colleague's card.
-3. Select **Copy number**.
-4. Paste the number where you need it. No message confirms the copy.
-
-Voxbi copies the extension number, such as `102`.
+3. Select **Copy number**. Voxbi copies the extension number, such as `102`, without a message.
+4. Paste the number where you need it.
 
 Related: [Call a colleague](#call-a-colleague), [Search the list by name or extension](find-colleagues.md#search-the-list-by-name-or-extension).
 
 ## Troubleshooting
 
-### Nothing happens when you select Call
+### Nothing happens when you select Call or Video call
 
-Voxbi cannot place calls right now. After 6 seconds without a connection, a notice under the top bar says why.
+Your phone connection is down, calling is off on your account, or **Video call** has no camera access.
 
-1. If **Reconnecting…** shows next to the sidebar, wait until it disappears, then call again.
-2. If **Phone connection unauthorized** shows there, or **Phone not set up** at the top right of the window, see the fix in [Read connection and call quality notices](../main-interface/notifications-and-desktop-app.md#read-connection-and-call-quality-notices).
-3. If there is no notice and you did not close one with its X, wait 10 seconds, then point to a card. If no phone icon appears, ask your administrator whether calling is turned on for your account.
+1. Wait 6 seconds, then check under the top bar. If **Reconnecting…** shows at the top left of the content area, wait until it clears and call again.
+2. If **Phone connection unauthorized** shows at the top left or **Phone not set up** at the top right, see [Read connection and call quality notices](../main-interface/notifications-and-desktop-app.md#read-connection-and-call-quality-notices).
+3. Point to a card. If no phone icon appears at its right edge, ask your administrator whether calling is turned on for your account.
+4. For **Video call** in a browser, open your browser's settings for this site and allow the camera. In most browsers, the icon at the left end of the address bar opens them.
+5. For **Video call** in the Mac app, open the privacy settings of your Mac and allow Voxbi to use the camera.
+6. If you have no camera, select **Call** instead.
 
-### The pick-up button does not appear
+### The pick-up icon does not appear
 
-Pick-up works only for colleagues in your Cockpit group, if that group allows call pickups. Ask your administrator to check both.
+The pick-up icon shows only for colleagues in your group in Cockpit, and only if that group allows call pickups.
+
+1. Check that you are not calling that colleague yourself.
+2. Ask your administrator whether your group in Cockpit allows call pickups and includes your colleague.
 
 ### Notify me when available is missing
 
-Your colleague counts as available already, or Voxbi does not know their status (the card then has no status icon beside its number or name). Call them instead.
+Your colleague already has an available status with no call, or Voxbi has no status for them. Call them instead.
+
+### Could not start the conference
+
+Voxbi could not create the room. Check your connection and select **Start conference** again.

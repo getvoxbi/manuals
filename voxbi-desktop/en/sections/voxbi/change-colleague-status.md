@@ -2,52 +2,51 @@
 title: Change a colleague's status
 manual: voxbi-desktop
 section: voxbi
-roles: [validator]
+roles: [manager who validates]
 applies_to: { app: Voxbi Desktop, platforms: [web, macos], min_version: "" }
 index: [change status for someone else, set a colleague's status, correct a status, team lead, validator, status comment, Changing status]
 legal: []
 locale: en
 ---
 
+> [!NOTE]
+> By default, colleague cards have no **Change status** item. On the Voxbi page, it works only for colleagues whose time corrections you approve in Tempus. Queue managers can change a queue member's status on the **Queues** page, without a comment field.
+
 ## Set a new status for a colleague
 
-**Change status** works only for colleagues whose time corrections you approve in Tempus, the time and attendance part of Voxbi (clock icon in the sidebar).
+1. In the sidebar, select **Voxbi** (the two-people icon). Colleague cards appear, without your own card.
+2. Right-click the colleague's card. Its menu opens.
+3. Select **Change status** (1). The **Changing status** dialog opens, with the colleague's **Current status** at the top if they have one.
 
-1. In the sidebar, select **Voxbi** (the two-people icon).
-2. Right-click the colleague's card.
-3. Select **Change status**.
-4. Select the new status. The buttons are the same as in your status changer at the bottom of the sidebar.
-5. If sub-status buttons, details of the status, appear below the status buttons, select the one that fits; point to an icon to read its name. You must pick one while **Please select a substatus** shows below the buttons.
-6. Optional: In **Add a comment**, type why you changed the status, up to 255 characters. Voxbi puts "Status changed by" and your name in front.
-7. Select **Apply**.
+   ![Tom Reuter's card menu as a person who approves his time corrections sees it, with Change status marked 1](images/change-colleague-status-card-menu.svg)
 
-Wait for **Status changed** under the comment field. The dialog then closes.
+4. Select the new status. A border marks your choice.
+5. If sub-status buttons appear, select one. Point to an icon to read its name.
+6. Optional: In **Add a comment**, type why you changed the status. Voxbi puts `Status changed by` and your name in front, even when you leave it empty.
+7. Select **Apply**. **Status changed** shows under the comment field, and the dialog closes.
 
-The colleague's card on everyone's Voxbi page changes within seconds.
+The new status starts now in Tempus, and call queues and call flows use it. Your colleague reads your comment in **Tempus** > **Timepoints**, and you read it with **View employee** in their card menu.
 
-The new status starts now in Tempus; to fix earlier hours, the colleague [asks for a correction](../tempus/timepoints-and-corrections.md#ask-for-a-correction). The colleague sees your comment on their **Timepoints** tab in Tempus (the second tab on the left), in the row of this status change. To read it yourself, right-click the card and select **View employee**.
-
-Related: [Nothing happens when you select Change status](#nothing-happens-when-you-select-change-status), [Set your status](../main-interface/status-and-do-not-disturb.md#set-your-status), [Search the list by name or extension](find-colleagues.md#search-the-list-by-name-or-extension), [Review an employee's timepoints and hours](../tempus/team.md#review-an-employees-timepoints-and-hours).
+Related: [Nothing happens when you select Change status](#nothing-happens-when-you-select-change-status), [Set your status](../main-interface/status-and-do-not-disturb.md#set-your-status), [Ask for a correction](../tempus/timepoints-and-corrections.md#ask-for-a-correction), [Review an employee's timepoints and hours](../tempus/team.md#review-an-employees-timepoints-and-hours).
 
 ## Troubleshooting
 
 ### You do not see Change status
 
-**Change status** shows in the right-click menu only for colleagues whose requests you approve in Tempus.
-
-Ask your administrator to let you approve time corrections for this colleague.
+On the Voxbi page, **Change status** shows only if you approve Tempus absences, home office or time corrections, and only for colleagues assigned to you. Ask your administrator to let you approve time corrections for this colleague.
 
 ### Failed to change status
 
-The message shows in red under the comment field. Changing a status needs the right to approve this colleague's time corrections. Approving only absences or home office is not enough.
+Changing a status needs approval of this colleague's time corrections and a Tempus record for them. The message also shows while another change for them is running, or after 10 changes to the same status in a row.
 
-1. Check the status you picked and select **Apply** again.
+1. Select **Apply** again.
 2. If the message comes back, ask your administrator to let you approve time corrections for this colleague.
 
 ### Nothing happens when you select Change status
 
-The dialog opens only on the Voxbi page. From the dashboard, or from search results on other pages, nothing opens.
+The dialog opens only on the Voxbi and **Queues** pages. From search results on other pages, nothing opens right away.
 
 1. In the sidebar, select **Voxbi** (the two-people icon).
-2. If the **Changing status** dialog from your earlier try opens on page load, check the name in its title, then finish it or select **Cancel**.
-3. Right-click the colleague's card and select **Change status**.
+2. If the **Changing status** dialog from your earlier try opens, select **Cancel**.
+3. Right-click the colleague's card. Its menu opens.
+4. Select **Change status**. The dialog opens.
