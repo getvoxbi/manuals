@@ -46,13 +46,13 @@ This works only if your administrator turned on call pickup for your group.
 
    In the [**Big cards**](find-colleagues.md#change-how-the-list-is-displayed) view, a colored card also blinks and reads **Ringing** (1):
 
-   ![Marc Schmidt's card reading Ringing, marked 1, with the pick-up icon at its right edge, marked 2](images/colleague-actions-pick-up.svg)
+   ![Marc Schmidt's card reading Ringing, marked 1, with the pickup icon at its right edge, marked 2](images/colleague-actions-pick-up.svg)
 
 3. Select that icon (2) or right-click the card and select **Pick up the call ringing for Marc Schmidt** (with your colleague's name). The call moves from your colleague's phone to a call card at the top right.
 
 If the call stops ringing as you select the icon, Voxbi calls your colleague instead.
 
-Related: [The pick-up icon does not appear](#the-pick-up-icon-does-not-appear), [Call a colleague](#call-a-colleague), [Change how the list is displayed](find-colleagues.md#change-how-the-list-is-displayed).
+Related: [The pickup icon does not appear](#the-pickup-icon-does-not-appear), [Call a colleague](#call-a-colleague), [Change how the list is displayed](find-colleagues.md#change-how-the-list-is-displayed).
 
 ## Get notified when a colleague is available
 
@@ -112,9 +112,9 @@ Your phone connection is down, calling is off on your account, or **Video call**
 5. For **Video call** in the Mac app, open the privacy settings of your Mac and allow Voxbi to use the camera.
 6. If you have no camera, select **Call** instead.
 
-### The pick-up icon does not appear
+### The pickup icon does not appear
 
-The pick-up icon shows only for colleagues in your group in Cockpit, and only if that group allows call pickups.
+The pickup icon shows only for colleagues in your group in Cockpit, and only if that group allows call pickups.
 
 1. Check that you are not calling that colleague yourself.
 2. Ask your administrator whether your group in Cockpit allows call pickups and includes your colleague.

@@ -2,7 +2,7 @@
 title: Change a colleague's status
 manual: voxbi-desktop
 section: voxbi
-roles: [manager who validates]
+roles: [validator]
 applies_to: { app: Voxbi Desktop, platforms: [web, macos], min_version: "" }
 index: [change status for someone else, set a colleague's status, correct a status, team lead, validator, status comment, Changing status]
 legal: []

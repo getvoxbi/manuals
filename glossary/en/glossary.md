@@ -416,9 +416,9 @@ Queues and call flow steps match the status, not the status group.
 
 > Also known as: **sub status**
 
-A sub status is a more detailed choice within a [status](#status), which admins link to it and users pick with it.
-A status can require a sub status or allow several.
-A call flow step or queue can accept only some sub statuses of a status.
+A sub-status is a more detailed choice within a [status](#status), which admins link to it and users pick with it.
+A status can require a sub-status or allow several.
+A call flow step or queue can accept only some sub-statuses of a status.
 
 ### Voicemail
 
@@ -684,6 +684,7 @@ Diagnostics shows the measured quality of the last call.
 
 Caller information is a Voxbi Desktop panel that shows what Voxbi knows about the other party, from ringing until the call ends.
 Its tabs are CRM (customer relationship management, Odoo), Smart IVR, ERP (enterprise resource planning, Nexus), Details, Contact and Recent calls, each shown only with content.
+The panel hangs off the call card. In the fullscreen call view, the same tabs sit at the bottom of the call card.
 **Auto show call details**, on by default, opens the panel by itself.
 
 ### Call notes
@@ -1347,7 +1348,7 @@ Cockpit gives users created through SCIM the sync source **Microsoft Entra**.
 
 The Odoo integration is a Cockpit integration that connects a PBX to an Odoo [CRM](#crm) for click-to-dial from Odoo.
 When admins turn on the SIP sync, Odoo fetches the SIP settings of selected users from Cockpit.
-In Voxbi Desktop, the **Odoo** switch, on by default, shows the caller's Odoo record on the call card.
+In Voxbi Desktop, the **Odoo** switch, on by default, shows the caller's Odoo record in [Caller information](#caller-information).
 
 > Not to be confused with: [Partner portal](#partner-portal). The Partner portal has a separate link to the distributor's own Odoo.
 
@@ -1385,8 +1386,9 @@ It works only on a PBX with Tempus, while the integration is active and its last
 
 ### CRM
 
-A CRM is a company system that Voxbi connects to through a Cockpit integration, either Odoo or the Voxbi CRM popup.
-During a call, Voxbi Desktop shows the caller's name, company and CRM record on the call card.
+A CRM (customer relationship management) system is software where a company stores its customers, their contact details and their history.
+Voxbi connects to it through a Cockpit integration, either Odoo or the Voxbi CRM popup.
+During a call, Voxbi Desktop shows the caller's name, company and CRM record in [Caller information](#caller-information).
 With [phone links](#click-to-call) on in the native apps, clicking a phone number in a CRM dials it in Voxbi.
 
 > Not to be confused with: [Odoo integration](#odoo-integration)
