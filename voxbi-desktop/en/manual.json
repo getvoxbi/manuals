@@ -37,6 +37,7 @@
         "calendar",
         "tempus",
         "conference",
+        "threads",
         "memos",
         "queues",
         "settings"
@@ -636,6 +637,47 @@
             "Decline an invitation",
             "Ignore an invitation",
             "Help a guest from outside the company join",
+            "Troubleshooting"
+          ]
+        }
+      ]
+    },
+    "threads": {
+      "title": "Threads",
+      "menu": "sidebar > Threads, the last entry, marked Beta. Shown when the company has the Threads module",
+      "roles": [
+        "user"
+      ],
+      "chapters": [
+        {
+          "id": "start-a-thread",
+          "title": "Start a thread",
+          "status": "written",
+          "summary": "Start a conversation with colleagues, write messages and manage the thread.",
+          "topics": [
+            "Create a thread",
+            "Write a message",
+            "Add people to a thread",
+            "Catch up on unread messages",
+            "Start a meeting from a thread",
+            "Rename a thread",
+            "Find a thread",
+            "Leave a thread",
+            "Delete or restore a thread",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "share-contacts-and-calls",
+          "title": "Share contacts and calls",
+          "status": "written",
+          "summary": "Send a call or a contact to a new thread and see what colleagues get.",
+          "topics": [
+            "Share a call",
+            "Share a contact",
+            "Choose which details to share",
+            "Read a shared call or contact",
+            "Remove a shared call or contact",
             "Troubleshooting"
           ]
         }
