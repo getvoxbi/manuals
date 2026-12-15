@@ -32,7 +32,7 @@ locale: en
 
 The **Team** row at the bottom adds up the people shown. **Hours** always starts its weeks on Monday.
 
-After one select of the left arrow (1), **Back to current** (2) shows after the dates (3).
+After you select the left arrow (1) once, **Back to current** (2) shows after the dates (3).
 
 ![The Hours table for last week: the left arrow (1), Back to current (2) and the dates (3), above one row per person.](images/team-absence-and-hours-hours-week.svg)
 

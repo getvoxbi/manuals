@@ -56,7 +56,7 @@ Related: [Approve or reject a request](#approve-or-reject-a-request).
 ## Check a correction before you decide
 
 1. In **Requests**, select the day at the top left of a correction card. The person's week replaces the team calendar, under **Verifying a correction**.
-2. Read the day marked "{count} pending" (1). It shows its timepoints after the correction, with **Added**, **Changed** or **Removed** on the rows that change.
+2. Read the day marked with a count of pending corrections, for example **1 pending** (1). It shows its timepoints after the correction, with **Added**, **Changed** or **Removed** on the rows that change.
 3. Optional: On the correction row, select **Verify** (2). A dialog shows the day **Before** and **After**, each with its total time.
 4. Select the dialog's cross icon to close it.
 5. At the left of the week's header, select **Close** (3). The team calendar shows again.
