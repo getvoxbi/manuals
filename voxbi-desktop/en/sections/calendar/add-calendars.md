@@ -18,7 +18,7 @@ The plus icon (1) and **Add calendar** (2) in the **Calendars** list:
 1. In the sidebar on the left, select **Calendar**.
 2. Optional: If no **Calendars** list shows, select the calendar icon with a check mark. It is in the narrow bar left of the calendar, or above the dates if that bar is missing.
 3. Select the plus icon (1) at the right of the **Calendars** heading, or **Add calendar** (2) under the list if it shows. The **Add calendar** dialog opens, in the Mac app on the **From a link** tab.
-4. Paste the calendar's link, for example from its owner, into **Calendar link**. The link must start with `https://` or `webcal://`.
+4. Copy the calendar's address, which ends in `.ics`, from its sharing settings in Google Calendar or Outlook, or ask the calendar's owner for the link. Paste it into **Calendar link**. The link must start with `https://` or `webcal://`.
 5. Press Tab to check the link now, and wait for a green check mark and `Calendar found:` below the field. If an error message shows instead, see [Troubleshooting](#troubleshooting).
 6. Optional: In **Name**, change the name that Voxbi filled in.
 7. Select **Add calendar** at the bottom of the dialog. The calendar shows under **Subscribed**.
