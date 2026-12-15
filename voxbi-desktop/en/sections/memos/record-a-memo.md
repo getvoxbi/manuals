@@ -14,7 +14,7 @@ locale: en
 
 ## Record from the Memos page
 
-1. In the sidebar, select **Memos**, below **History**. With no memos yet, the page shows **No voice memos yet**.
+1. In the sidebar, select **Memos**, below **History**. The **Memos** entry carries a **Beta** label. With no memos yet, the page shows **No voice memos yet**.
 2. Next to the **Search memos…** field, select **Record a memo**. If a dialog opens, select any entry under **Record a voice memo** to start recording.
 3. Wait until the card **Voice memo** at the top right shows **Recording**, then speak your memo. The card shows the time recorded and a wave that moves with your voice.
 4. On the card, select **Stop**, the button with a filled stop icon.
@@ -42,8 +42,10 @@ Related: [Open a finished memo from the message](#open-a-finished-memo-from-the-
 ## Open a finished memo from the message
 
 1. After you select **Stop** on a page other than **Memos**, look where the card was. The message **Your memo is being processed** shows there for 5 seconds.
-2. When the memo's processing is done, **Your voice memo is ready** shows there. Select **Open** in the message within 8 seconds, and **Memos** opens with your memo.
+2. When the memo's processing is done, **Your voice memo is ready** shows there. Select **Open** (1) in the message within 8 seconds, and **Memos** opens with your memo.
 3. If you miss the message, select **Memos** in the sidebar and look for your memo on the page.
+
+![The message Your voice memo is ready with the memo title and the Open button, numbered 1, below the top bar at the right of the window.](images/record-a-memo-ready-notice.svg)
 
 The Mac app also shows **Your voice memo is ready** as a system notification. A browser shows that notification only if notifications are allowed for Voxbi.
 

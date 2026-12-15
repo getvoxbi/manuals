@@ -17,13 +17,17 @@ locale: en
 A slot is a block of time on the schedule.
 
 1. In the sidebar, select **Calendar**.
-2. In the side panel, open the menu below **New request**, then select **Schedule**. The week grid and the **Manage** list open.
-3. Optional: For another schedule, choose its name in the menu above **Manage**.
+2. In the side panel, open the menu below **New request**, then select **Schedule** (1). The week grid and the **Manage** list (3) open.
+3. Optional: For another schedule, choose its name in the menu above **Manage** (2).
 4. Optional: For another week, select the left or right arrow above the grid.
-5. Select an empty slot, a dashed cell with a plus sign that [Add a slot](#add-a-slot) creates. The **Assign employee** dialog opens.
+5. Select an empty slot (4), a dashed cell with a plus sign that [Add a slot](#add-a-slot) creates. The **Assign employee** dialog opens.
 6. In **Employee**, choose the person.
 7. Optional: Select **Apply to all future occurrences**.
 8. Select **Save**. The person's tile appears in the slot.
+
+The view menu (1) reads **Schedule**. Under the calendar, the schedule menu (2) sits above the **Manage** list (3), and an empty slot shows a plus sign (4).
+
+![The Schedule view: the view menu (1), the schedule menu (2), the Manage list (3) and an empty slot with a plus sign (4).](images/edit-schedules-manage-panel.svg)
 
 Related: [Handle an assignment conflict](#handle-an-assignment-conflict), [Send the schedule](#send-the-schedule).
 
@@ -76,19 +80,23 @@ Related: [Assign an employee to a slot](#assign-an-employee-to-a-slot).
 
 1. Open the week, as in [steps 1 to 4 above](#assign-an-employee-to-a-slot).
 2. In the **Manage** list, select **Add slot**, or drag over free rows of one day. The **Add slot** dialog opens.
-3. In **Start time**, pick the hour, then the minutes. It offers only times inside the schedule's hours, in 5-minute steps.
-4. In **End time**, pick the hour, then the minutes.
+3. In **Start time** (1), pick the hour, then the minutes. It offers only times inside the schedule's hours, in 5-minute steps.
+4. In **End time** (1), pick the hour, then the minutes.
 5. Optional: Change how the slot repeats, as in steps 1 to 4 of [Repeat a slot](#repeat-a-slot). By default it repeats **Weekly** on **Mon** to **Fri**.
 6. Select **Save**. The slot appears on each of its days.
+
+**Start time** and **End time** (1), **Recurrence** (2), **Days** (3) and the dates (4) are numbered in the picture.
+
+![The Add slot dialog at its defaults: Start time and End time (1), Recurrence (2), Days (3), Start date and End date (4).](images/edit-schedules-add-slot-dialog.svg)
 
 Related: [Repeat a slot](#repeat-a-slot), [You do not see Add slot](#you-do-not-see-add-slot).
 
 ## Repeat a slot
 
-1. In the **Add slot** dialog, in **Recurrence**, select **One-time**, **Daily**, **Weekly** or **Custom days**. **Weekly** and **Custom days** both repeat every week on the days you select.
-2. Select the slot's days in **Days**, which enables only the schedule's days and is hidden for **One-time**. **Daily** takes exactly one day.
-3. In **Start date**, choose the first day. A date before today becomes today.
-4. Optional: In **End date**, choose the last day.
+1. In the **Add slot** dialog, in **Recurrence** (2), select **One-time**, **Daily**, **Weekly** or **Custom days**. **Weekly** and **Custom days** both repeat every week on the days you select.
+2. Select the slot's days in **Days** (3), which enables only the schedule's days and is hidden for **One-time**. **Daily** takes exactly one day.
+3. In **Start date** (4), choose the first day. A date before today becomes today.
+4. Optional: In **End date** (4), choose the last day.
 5. Select **Save**. The slot appears in the grid on its days.
 
 Related: [Add a slot](#add-a-slot), [Edit or delete a slot](#edit-or-delete-a-slot).

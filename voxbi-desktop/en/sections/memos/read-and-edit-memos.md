@@ -20,6 +20,8 @@ locale: en
 
 The AI writes each memo as one text. While the AI works, the note shows a step such as **Transcribing** or **Writing the memo** in place of the text.
 
+![The Memos board with four yellow notes, newest first: the newest reads Transcribing, and each note has a three-dot icon in its top right corner.](images/read-and-edit-memos-board.svg)
+
 Related: [Record a memo](record-a-memo.md), [Edit a memo](#edit-a-memo).
 
 ## Edit a memo
@@ -56,15 +58,19 @@ Related: [Read a memo](#read-a-memo).
 ## Copy a memo
 
 1. Open the memo, as in [Read a memo](#read-a-memo).
-2. Select **Copy**, under the title at the right. A check mark replaces the copy icon for 2 seconds.
+2. Select **Copy** (1), under the title at the right. A check mark replaces the copy icon for 2 seconds.
 
 **Copy** takes the title, the date, the pile and the chapter if the memo has them, and the text. The AI files some memos into a chapter, whose name shows under the memo's title.
+
+**Copy** (1), **Colour** (2) and the three-dot icon (3) sit under the title at the right.
+
+![An open memo with title, date, Copy (1), Colour (2) and the three-dot icon (3) under the title at the right, and the formatting toolbar above the text.](images/read-and-edit-memos-open-memo.svg)
 
 Related: [Read a memo](#read-a-memo).
 
 ## Color a memo
 
-1. Open the memo and select **Colour** (the palette icon), under the title at the right.
+1. Open the memo and select **Colour** (2) (the palette icon), under the title at the right.
 2. Select a color square. A check mark shows on it, and the memo takes the color.
 3. Select outside the color panel to close it.
 
@@ -104,7 +110,7 @@ Related: [Arrange your memos](#arrange-your-memos).
 
 ## Delete a memo
 
-1. Select the three-dot icon in the note's top right corner, or at the right end of the open memo's buttons.
+1. Select the three-dot icon in the note's top right corner, or at the right end of the open memo's buttons (3).
 2. Select **Delete**. The note leaves the board, and the toolbar at the top of the page shows **Memo deleted** with **Undo**.
 3. Optional: To keep the memo, select **Undo** within 6 seconds.
 

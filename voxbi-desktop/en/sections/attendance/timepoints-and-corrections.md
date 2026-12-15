@@ -17,18 +17,22 @@ locale: en
 **Attendance** shows in the sidebar only when your administrator has set you up for time and attendance.
 
 1. In the sidebar, select **Attendance**. The content area lists your weeks between the two dates in the bar above them, newest first.
-2. Find the week by its header. The header shows the week number, the dates, and your worked hours.
+2. Find the week by its header (1). The header shows the week number, the dates, and your worked hours.
 3. Under the week, find the day. Only days with timepoints or pending corrections show, newest first.
 4. Read the rows of the day. Each row shows the time and the status, and consecutive rows at one location sit under one band that names the location.
-5. Optional: To close or open a day, select the small arrow at the left end of its header.
+5. Optional: To close or open a day, select the small arrow at the left end of its header (2).
 6. Optional: If a row shows several status icons after the time, select them to show each timepoint of that minute.
-7. Optional: For older weeks, select the left arrow in the date bar above the weeks.
+7. Optional: For older weeks, select the left arrow (4) in the date bar above the weeks.
+
+The week header (1) shows the week number, the dates and your worked hours. The day header (2) closes or opens the day, and the row under the pointer (3) shows **Correct**. The left arrow (4) in the date bar opens an older period.
+
+![Attendance page: date bar with arrows, 12-01 to 12-31, Current period, the pencil-note and plus icons, then Week 51 and Week 50 with days, numbered 1 to 4](images/timepoints-and-corrections-week-days.svg)
 
 Related: [Request a correction](#request-a-correction), [Check your hours and decide on overtime](hours-and-overtime.md), [Attendance is missing from the sidebar](#attendance-is-missing-from-the-sidebar).
 
 ## Request a correction
 
-1. Point to the row and select **Correct**, or right-click the row and select **Request correction**.
+1. Point to the row and select **Correct** (3), or right-click the row and select **Request correction**.
 2. In the **Request correction** form, keep **Change time or status**, or select **Remove status** to delete the timepoint.
 3. For a change, set the new **Status**, **Date**, **Time** or **Location (optional)**. The fields start with the values of the row.
 4. Optional: In **New comment**, type a comment for the timepoint.
@@ -36,6 +40,8 @@ Related: [Request a correction](#request-a-correction), [Check your hours and de
 6. Select **Submit correction** at the bottom of the form. The correction shows under its day with **Waiting**, and **Corrections** shows the decision later.
 
 Other right-click entries, such as **Change time** or **Delete status**, open a shorter form with **Reason for correction**. To change only the time, drag the row up or down, and the form opens with the new time when you release it.
+
+**Correct locations** in the header of one of your days opens a form that gives the timepoints you tick one new location, in one request.
 
 Related: [Withdraw a correction](#withdraw-a-correction), [There is no Correct button](#there-is-no-correct-button), [Approve or reject requests](../management/validations.md).
 
@@ -69,8 +75,12 @@ Related: [Withdraw a correction](#withdraw-a-correction), [Request a correction]
 
 You can withdraw only a pending correction.
 
-1. Find the correction under its day, on the line with **Waiting**, or as a card under **Pending corrections** in **Corrections**.
-2. Select the x at the right end of the line or card. Voxbi withdraws it without asking.
+1. Find the correction under its day, on the line (1) with **Waiting**, or as a card under **Pending corrections** in **Corrections**.
+2. Select the x (2) at the right end of the line or card. Voxbi withdraws it without asking.
+
+A pending correction shows on its line (1) with **Changed**, **Verify** and **Waiting**. The x (2) at the right end withdraws it.
+
+![Friday 12-11 with one pending correction: Lunch at 12:30 marked Changed, with Verify, Waiting and an x at the right end, numbered 1 and 2](images/timepoints-and-corrections-pending-line.svg)
 
 Related: [Check your corrections](#check-your-corrections), [Request a correction](#request-a-correction).
 

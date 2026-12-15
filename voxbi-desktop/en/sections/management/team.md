@@ -15,11 +15,15 @@ locale: en
 ## Find a person
 
 1. In the sidebar, select **Management**. The menu at the top of the left panel shows **Requests** while requests wait for you.
-2. If the menu shows another view, open it and select **Employees**.
-3. Find the person. People with requests waiting for you come first in their department, with the number of requests in a round badge.
+2. If the menu shows another view, open it and select **Employees** (1).
+3. Find the person. People with requests waiting for you come first in their department, with the number of requests in a round badge (2).
 4. Optional: With more than 10 people, type a name, email or department in **Search by name, email or department**.
 
 The list shows the active people whose requests you validate, without you.
+
+The view menu (1) reads **Employees**, and a round badge (2) counts the requests waiting for a person.
+
+![The Employees list: the view menu (1) and people by department, with a round badge 3 on Léa Martin (2).](images/team-employees-list.svg)
 
 Related: [Open their page](#open-their-page), [Approve or reject requests](validations.md).
 
@@ -35,14 +39,18 @@ Related: [Check their clock-ins and hours](#check-their-clock-ins-and-hours), [C
 
 ## Check their clock-ins and hours
 
-1. On the person's page, open the page menu and select **Attendance**. The main area shows the person's current overtime period, the weeks Voxbi adds up overtime over, newest first, with every day open.
+1. On the person's page, open the page menu (1) and select **Attendance**. The main area shows the person's current overtime period, the weeks Voxbi adds up overtime over, newest first, with every day open.
 2. Read each week's worked time over its required time to find a short week.
 3. Read a day: its date, its timepoints with their time and status, and a **Home office** label on an approved home office day. A day shows no worked total of its own.
 4. To see another overtime period, select the left or right arrow at the top of the main area. A **Past period** bar shows above the weeks.
 5. Optional: To pick an overtime period from a list, select the dates beside the arrows.
 6. To return to the current overtime period, select **Back to current** in that bar.
-7. In the left panel, read the overtime period's total at the top, then the **Weeks** table. **Worked** shows worked time over required time.
-8. Below the table, read **Time by status** for the overtime period.
+7. In the left panel, read the overtime period's total at the top, then the **Weeks** table (2). **Worked** shows worked time over required time.
+8. Below the table, read **Time by status** (3) for the overtime period.
+
+In the left panel, the page menu (1) reads **Attendance**, the period total and the **Weeks** table share one block (2), and **Time by status** follows (3).
+
+![A person's Attendance page, left panel: the page menu (1), the period total with the Weeks table (2) and Time by status (3).](images/team-person-attendance.svg)
 
 If a person forgets to clock out, Voxbi by default leaves the timepoint open, and your administrator can change that. An open timepoint counts for at most 8 hours, within its start day.
 

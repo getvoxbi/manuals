@@ -17,12 +17,14 @@ locale: en
 
 1. In the main sidebar, select **Calendar**. The Calendar page opens with **New request** at the top of its left panel.
 2. Select **New request**. Selecting a day in the month grid opens the same dialog for that day.
-3. At the top of the dialog, select **Home office**. A one-month calendar shows under **Dates**.
-4. In that calendar, select each day you want. Select a day again to unpick it.
+3. At the top of the dialog, select **Home office** (1). A one-month calendar shows under **Dates**.
+4. In that calendar (2), select each day you want. Select a day again to unpick it.
 5. Leave your approved and pending days after today picked, if you have any. The dialog picks them when it opens, and also the day you clicked in the month grid if you can request it.
 6. Optional: For another month, select the month name above the days, then select the month.
-7. Optional: Select **Add a comment** at the bottom of the dialog and type your comment.
-8. Select **Submit request** at the bottom right. The dialog closes, and **Request sent** shows above the calendar for 3 seconds.
+7. Optional: Select **Add a comment** (3) at the bottom of the dialog and type your comment.
+8. Select **Submit request** (4) at the bottom right. The dialog closes, and **Request sent** shows above the calendar for 3 seconds.
+
+![The New request dialog with Home office selected (1), 21 and 22 December picked under Dates (2), Add a comment (3) and Submit request (4).](images/home-office-request-dialog.svg)
 
 The request then waits for approval, and the **Home office** box in the left panel lists its date as pending. Select that pending line to show the request under **Waiting for approval**.
 
@@ -39,11 +41,13 @@ Related: [Request days](#request-days).
 ## Check your home office days
 
 1. In the main sidebar, select **Calendar**.
-2. In the left panel, select the menu that reads **Calendar**, then select **Home office**. The calendar shows only your home office days, and the left panel lists them.
-3. If you have requests that are not decided yet, read them under **Waiting for approval**.
-4. Point to a day's tile, listed by month. Its tooltip shows the date, the status unless the day is accepted, and your comment if you wrote one.
+2. In the left panel, select the menu that reads **Calendar** (1), then select **Home office**. The calendar shows only your home office days, and the left panel lists them.
+3. If you have requests that are not decided yet, read them under **Waiting for approval** (2).
+4. Point to a day's tile (3), listed by month. Its tooltip shows the date, the status unless the day is accepted, and your comment if you wrote one.
 5. Optional: Select a tile to show its days on the calendar. Tiles of rejected and canceled days, and of accepted days that were removed, do not respond.
 6. Optional: For a table of the year with the status of each request, select **Overview** right of the menu. If the dialog that opens has tabs, select **Home office**.
+
+![The Calendar panel with the menu on Home office (1), one request under Waiting for approval (2) and the day tiles listed by month (3).](images/home-office-day-list.svg)
 
 Related: [Cancel a home office request](#cancel-a-home-office-request), [View your calendar and who is off](view-your-calendar.md).
 

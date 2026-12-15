@@ -18,9 +18,11 @@ A thread is a named conversation with colleagues.
 
 1. In the sidebar, select **Threads**, the last entry of the menu, marked **Beta**. Without threads, the page shows "Talk it over with your team".
 2. Select **Start an empty thread** at the bottom of the page. Once you have threads, it is the plus icon at the top of the thread list.
-3. In **Thread name**, the first field of the dialog, type a name of up to 100 characters, for example `Blue Harbor renewal`.
-4. Optional: Under **Invite**, select colleagues or departments listed under **Suggested**, or find others in **Search colleagues or departments**.
-5. Select **Create** at the bottom right of the dialog. The dialog closes and the thread opens with "No messages yet".
+3. In **Thread name** (1), the first field of the dialog, type a name of up to 100 characters, for example `Blue Harbor renewal`.
+4. Optional: Under **Invite** (2), select colleagues or departments listed under **Suggested**, or find others in **Search colleagues or departments**.
+5. Select **Create** (3) at the bottom right of the dialog. The dialog closes and the thread opens with "No messages yet".
+
+![The New thread dialog: Thread name (1), Invite with the Suggested list (2) and the Create button (3).](images/start-a-thread-new-thread-dialog.svg)
 
 Related: [Write a message](#write-a-message), [Add people to a thread](#add-people-to-a-thread), [Share contacts and calls](share-contacts-and-calls.md).
 
@@ -38,10 +40,12 @@ Related: [Catch up on unread messages](#catch-up-on-unread-messages), [You canno
 
 ## Add people to a thread
 
-1. In the thread's header, select the avatars or the group icon at the right end, or the person-with-a-plus icon while you are alone in it. The **Members** dialog opens.
+1. In the thread's header, select the avatars (1) or the group icon at the right end, or the person-with-a-plus icon while you are alone in it. The **Members** dialog opens.
 2. Type a name or an extension in **Search by name or extension**.
 3. Select each person or department to add. A check mark shows at the right of each row you select.
-4. Select **Invite** at the right of the search field. The dialog closes and the header shows up to 3 avatars and the member count, or a group icon if the thread has a department.
+4. Select **Invite** at the right of the search field. The dialog closes and the header shows up to 3 avatars (1) and the member count, or a group icon if the thread has a department.
+
+![The header of the thread Blue Harbor renewal: video camera, pin and three-dot icons, and the avatars with the count 3, numbered 1.](images/start-a-thread-thread-header.svg)
 
 Related: [Leave a thread](#leave-a-thread), [Start a meeting from a thread](#start-a-meeting-from-a-thread).
 

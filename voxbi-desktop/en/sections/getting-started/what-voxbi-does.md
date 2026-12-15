@@ -13,6 +13,8 @@ locale: en
 
 Voxbi is your work phone on your computer. On the left are the number field, the menu, the status changer and your card.
 
+![The Voxbi sidebar: number field (1), menu (2), status changer (3) and your card (4).](images/what-voxbi-does-overview-sidebar.svg)
+
 To call, type a number and press Enter. **History** lists your past calls.
 
 An incoming call shows as a card at the top right. Select **Answer** on the card. The card then has **Hold** and **Transfer**.
@@ -70,6 +72,14 @@ The menu has **Attendance** only if your company set you up for time and attenda
 For time off, select **Calendar** in the menu, then **New request**. **Waiting for approval** lists it until someone decides. **Attendance** and **Management** need **Tempus version** `v2` in **Settings**, then **Experimental** ([Attendance is missing from the sidebar](../attendance/timepoints-and-corrections.md#attendance-is-missing-from-the-sidebar)).
 
 Related: [Check your hours and decide on overtime](../attendance/hours-and-overtime.md#check-your-worked-hours), [Check and fix your clock-ins](../attendance/timepoints-and-corrections.md), [Request time off](../calendar/request-time-off.md#ask-for-time-off).
+
+## Message colleagues and keep voice memos
+
+**Threads** in the menu, marked **Beta**, holds named conversations with your colleagues, and shows only when your company turned it on.
+
+**Memos** in the menu, marked **Beta**, keeps your voice memos as notes with their text, and shows only when voice memos are on for your account.
+
+Related: [Start a thread](../threads/start-a-thread.md), [Record a memo](../memos/record-a-memo.md).
 
 ## Choose where to run Voxbi
 

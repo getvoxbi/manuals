@@ -15,12 +15,16 @@ locale: en
 ## Share a call
 
 1. In the sidebar, select **History**, then select the call's row. Its details open right of the list, or in a dialog when the list area is narrow.
-2. In the button row under the caller's name, select **Share**, one button that also reads **with Threads**. A dialog titled **Share in a new thread** opens.
-3. Optional: Change the name under **Thread name**. It starts as `Call with` and the caller's name.
-4. Under **Invite**, select colleagues in the **Suggested** list, or find them in the search field above it.
-5. Optional: Under **Include**, where every detail starts selected, clear the ones you want to keep back. See [Choose which details to share](#choose-which-details-to-share).
-6. Select **Share and start thread**. The dialog closes, and Voxbi shows no message.
+2. In the button row under the caller's name, select **Share** (1), one button that also reads **with Threads**. A dialog titled **Share in a new thread** opens.
+3. Optional: Change the name under **Thread name** (1). It starts as `Call with` and the caller's name.
+4. Under **Invite** (2), select colleagues in the **Suggested** list, or find them in the search field above it.
+5. Optional: Under **Include** (3), where every detail starts selected, clear the ones you want to keep back. See [Choose which details to share](#choose-which-details-to-share).
+6. Select **Share and start thread** (4). The dialog closes, and Voxbi shows no message.
 7. To check, select **Threads** in the sidebar, then the new thread. It holds the call.
+
+![The call details of Oliver Grant: the Share with Threads button, numbered 1, next to Save number.](images/share-contacts-and-calls-call-details-share.svg)
+
+![The Share in a new thread dialog: Thread name (1), Invite (2), the five Include details (3) and Share and start thread (4).](images/share-contacts-and-calls-share-dialog-call.svg)
 
 Sharing from History or Contacts always starts a new thread.
 

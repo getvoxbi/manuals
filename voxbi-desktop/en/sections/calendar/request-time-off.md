@@ -16,8 +16,8 @@ locale: en
 
 1. In the app sidebar, select **Calendar**.
 2. At the top of the panel left of the calendar, select **New request**. The dialog opens with **Absence** selected at the top.
-3. In the two months of the dialog, select your first day, then your last day, or a button below them such as **Next week**. For one day, select the same day twice.
-4. Optional: Below the months, select a part of the day instead of **Full day**. **Duration** shows for one day, **First day** and **Last day** for several days:
+3. In the two months of the dialog (1), select your first day, then your last day, or a button below them such as **Next week**. For one day, select the same day twice.
+4. Optional: Below the months, select a part of the day instead of **Full day** (2). **Duration** shows for one day, **First day** and **Last day** for several days:
 
    | Choice | Offered under | You are off |
    |---|---|---|
@@ -25,9 +25,11 @@ locale: en
    | **Return at noon** | **Duration**, **Last day** | The morning |
    | **Custom hours** | **Duration** | From the start time to the end time you type |
 
-5. Optional: At the bottom left of the dialog, select **Add a comment** and type a note in **Comment (optional)**.
-6. At the bottom right, check the number of days on the button, for example **Request 3 days**. The count leaves out public holidays and your days off.
+5. Optional: At the bottom left of the dialog, select **Add a comment** (3) and type a note in **Comment (optional)**.
+6. At the bottom right, check the number of days on the button, for example **Request 3 days** (4). The count leaves out public holidays and your days off.
 7. Select that button. The dialog closes, and **Request sent** shows above the calendar for 3 seconds.
+
+![The New request dialog on Absence with 21 to 23 December picked (1), Full day choices (2), Add a comment (3) and the Request 3 days button (4).](images/request-time-off-dialog-range.svg)
 
 A click on a day in the month grid, or a drag across days, opens the same dialog with those days filled in. The **Absences** card under **My stats** shows the request as pending until your validator for this kind of request decides.
 
@@ -35,8 +37,10 @@ Related: [Check or withdraw a request](#check-or-withdraw-a-request), [Request h
 
 ## Read your absence balance
 
-1. In the panel left of the calendar, under **My stats**, read the **Absences** card. It shows the whole days of leave you have left and the days taken of your total.
-2. Optional: For the whole year, select **Overview** at the right of the **Calendar** menu. The dialog shows the leave days you get for the year, the days taken and the legal leave left.
+1. In the panel left of the calendar, under **My stats**, read the **Absences** (1) card. It shows the whole days of leave you have left and the days taken of your total.
+2. Optional: For the whole year, select **Overview** (2) at the right of the **Calendar** menu. The dialog shows the leave days you get for the year, the days taken and the legal leave left.
+
+![The Calendar panel with the Absences card under My stats, 18 days left and 7 taken of 25 (1), and the Overview button beside the Calendar menu (2).](images/request-time-off-balance-panel.svg)
 
 The overtime line at the bottom of the card is your overtime balance, not your leave.
 

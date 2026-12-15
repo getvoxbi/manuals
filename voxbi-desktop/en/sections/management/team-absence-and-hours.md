@@ -17,7 +17,7 @@ locale: en
 1. In the sidebar, select **Management**.
 2. At the top of the side panel on the left, open the view menu.
 3. Select **Hours**. The table shows this week from Monday to Sunday, and **This week** shows after the dates.
-4. Optional: To see the week before, select the left arrow before the dates. **Back to current** then shows after the dates and returns to this week.
+4. Optional: To see the week before, select the left arrow (1) before the dates (3). **Back to current** (2) then shows after the dates and returns to this week.
 5. Optional: For other dates, select the dates, then a range under **Overtime periods**. These are the ranges your administrator sets for overtime.
 6. Optional: For any days up to today, select the dates, pick the first and last day on the calendar, and select the button that names them. In a narrow window, select **Choose dates** first.
 7. Optional: In a range over 7 days, select **Days**, left of **Search**, to show one column per day instead of one per week.
@@ -32,16 +32,24 @@ locale: en
 
 The **Team** row at the bottom adds up the people shown. **Hours** always starts its weeks on Monday.
 
+After one select of the left arrow (1), **Back to current** (2) shows after the dates (3).
+
+![The Hours table for last week: the left arrow (1), Back to current (2) and the dates (3), above one row per person.](images/team-absence-and-hours-hours-week.svg)
+
 Related: [Check a person's attendance and absences](team.md), [Check your hours and decide on overtime](../attendance/hours-and-overtime.md).
 
 ## Set the week start and weekends of the team calendar
 
 1. Select the gear icon at the right end of the top bar.
 2. In the list on the left of Settings, select **General**.
-3. In the card **Calendar**, under **Week starts on**, select **Monday** or **Sunday**.
-4. Optional: Turn on **Hide weekends**.
+3. In the card **Calendar**, under **Week starts on** (1), select **Monday** or **Sunday**.
+4. Optional: Turn on **Hide weekends** (2).
 
 The change saves at once and applies to the calendar in **Management** and to the **Calendar** page. In **Management**, **Month** starts each week on the day you chose, and **Hide weekends** leaves Monday to Friday in the views **Month** and **Timeline**.
+
+**Week starts on** (1) and **Hide weekends** (2) are in the card **Calendar**.
+
+![The Calendar card in Settings, General: Week starts on with Monday selected (1) and the Hide weekends switch turned off (2).](images/team-absence-and-hours-settings-calendar.svg)
 
 Related: [Approve or reject requests](validations.md), [View your calendar and who is off](../calendar/view-your-calendar.md).
 

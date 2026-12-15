@@ -16,12 +16,16 @@ locale: en
 
 1. In the sidebar, select **Management**. While requests wait for you, the panel left of the team calendar shows **Requests**, grouped by person.
 2. Under the person's name, find the card and read its dates and note. A line "Also off" or "Also home office" names colleagues booked the same way on those days.
-3. To approve, select the check icon in the top-right corner of the card. It approves at once, without a confirmation.
-4. To reject instead, select the cross icon right of the check. A form titled **Reject this request?** opens.
+3. To approve, select the check icon (1) in the top-right corner of the card. It approves at once, without a confirmation.
+4. To reject instead, select the cross icon (1) right of the check. A form titled **Reject this request?** opens.
 5. Optional: In **Reason (optional)**, type a reason of up to 500 characters.
 6. In the form, select **Reject**.
 
 The card leaves the list, and a message reads **Request approved** or **Request rejected**. A chime plays, at most once every 2 minutes, unless **Action sounds** is set to **None**.
+
+The check and cross icons of a card sit at its top-right corner (1).
+
+![The Requests panel with Léa Martin's three cards and Tom Reuter's one, and the check and cross icons of the absence card marked 1.](images/validations-requests-queue.svg)
 
 Related: [Find the requests waiting for you](#find-the-requests-waiting-for-you), [How your turn to decide works](#how-your-turn-to-decide-works).
 
@@ -52,11 +56,15 @@ Related: [Approve or reject a request](#approve-or-reject-a-request).
 ## Check a correction before you decide
 
 1. In **Requests**, select the day at the top left of a correction card. The person's week replaces the team calendar, under **Verifying a correction**.
-2. Read the day marked "{count} pending". It shows its timepoints after the correction, with **Added**, **Changed** or **Removed** on the rows that change.
-3. Optional: On the correction row, select **Verify**. A dialog shows the day **Before** and **After**, each with its total time.
+2. Read the day marked "{count} pending" (1). It shows its timepoints after the correction, with **Added**, **Changed** or **Removed** on the rows that change.
+3. Optional: On the correction row, select **Verify** (2). A dialog shows the day **Before** and **After**, each with its total time.
 4. Select the dialog's cross icon to close it.
-5. At the left of the week's header, select **Close**. The team calendar shows again.
+5. At the left of the week's header, select **Close** (3). The team calendar shows again.
 6. On the correction card, select the check or the cross icon, as in [Approve or reject a request](#approve-or-reject-a-request). The card leaves the list.
+
+The day marked 1 pending (1), **Verify** (2) and **Close** (3) are numbered in the picture.
+
+![Léa Martin's week under Verifying a correction: Tuesday marked 1 pending (1), the Verify button (2) and Close at the top left (3).](images/validations-verify-correction-week.svg)
 
 Related: [Check and fix your clock-ins](../attendance/timepoints-and-corrections.md), [Check a person's attendance and absences](team.md).
 

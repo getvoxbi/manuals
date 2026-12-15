@@ -15,11 +15,13 @@ locale: en
 ## See your shifts this week
 
 1. In the sidebar, select **Calendar**. In the left panel of the Calendar page, the menu below **New request** reads **Calendar**.
-2. Select that menu, then select **Schedule**. This week's shifts replace the calendar.
+2. Select that menu, then select **Schedule** (1). This week's shifts replace the calendar.
 3. If one day's timeline shows instead, select **Grid**, the first of the two buttons at the right end of the bar above it.
-4. In the left panel, under **Employees**, find your name and its color. **Employees** shows when anyone has a shift this week.
-5. In the grid, find the boxes in your color. Each box runs from its start time to its end time on the time column at the left.
+4. In the left panel, under **Employees**, find your name (2) and its color. **Employees** shows when anyone has a shift this week.
+5. In the grid, find the boxes in your color (3). Each box runs from its start time to its end time on the time column at the left.
 6. Optional: Point to a box. A tooltip shows the name and the start and end times.
+
+![Schedule on the Calendar page: the menu reading Schedule (1), Léa Martin under Employees (2) and one of her shift boxes in the week grid (3).](images/schedules-open-orient.svg)
 
 If the left panel is a narrow bar of icons, use its stacked-layers icon for the menu, and find your name above the grid. Each time you open the Calendar page, select **Schedule** again.
 
@@ -68,10 +70,12 @@ Related: [Your name is not under Employees](#your-name-is-not-under-employees).
 ## See who works on a day
 
 1. At the right end of the toolbar above the grid, select **Timeline**. If the two buttons there show only icons, select the second.
-2. Find your row. On a day with a shift of yours, your row is first, and its bar runs from your start time to your end time.
-3. Optional: For another day, select the right or left arrow at the top left of the timeline. To pick a date, select the day title right of the arrows.
-4. Optional: Check the departments to show under **Departments** in the left panel, or in the menu right of the day title.
+2. Find your row (1). On a day with a shift of yours, your row is first, and its bar runs from your start time to your end time.
+3. Optional: For another day, select the right or left arrow (2) at the top left of the timeline. To pick a date, select the day title right of the arrows.
+4. Optional: Check the departments to show under **Departments** in the left panel, or in the menu right of the day title (3).
 5. To return to the week, select **Grid**. The week grid shows again.
+
+![The Timeline for Monday 2026-12-14 with Léa Martin's row first (1), the day arrows and title (2) and the departments menu showing Sales (3).](images/schedules-timeline-verify.svg)
 
 Related: [Plan your team's schedule](../management/edit-schedules.md).
 

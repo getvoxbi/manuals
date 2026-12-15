@@ -15,11 +15,15 @@ locale: en
 ## Check your worked hours
 
 1. In the sidebar, select **Attendance**. The bar above the weeks list shows the dates of your running period and **Current period**.
-2. At the top of the left panel, read **Period**: your worked time for the whole period, the time your schedule asks, and your overtime.
+2. At the top of the left panel, read **Period** (1): your worked time for the whole period, the time your schedule asks, and your overtime.
 3. Below it, in the week table, find your week. Weeks are listed by number, newest first.
-4. In **Worked**, read the time you worked against the time your schedule asks, such as `31h20 / 40h`.
-5. In **Overtime**, read the week's overtime, such as `+1h30` or `−8h40`.
+4. In **Worked** (2), read the time you worked against the time your schedule asks, such as `31h20 / 40h`.
+5. In **Overtime** (3), read the week's overtime, such as `+1h30` or `−8h40`.
 6. Optional: Select a week. The weeks list at the right scrolls to that week's days and timepoints.
+
+The **Period** summary (1) sits above the week table. In a week row, **Worked** (2) shows the time you worked against the time your schedule asks, and **Overtime** (3) shows the week's overtime.
+
+![Left panel of Attendance: the Period summary (1), then the week table with Worked 41h30 of 40h (2) and Overtime +1h30 (3) for Week 50](images/hours-and-overtime-attendance-panel.svg)
 
 The week table counts up to today, today included, even though the bar shows the period's last date. If you worked on days off, **Period** and the selected week show the overtime on **Workdays** and **Days off** apart.
 
@@ -27,7 +31,7 @@ Related: [Check and fix your clock-ins](timepoints-and-corrections.md), [Look at
 
 ## Look at another period
 
-The list holds your running period and the earlier periods you made a decision for. Without an earlier decision, both arrows are dimmed.
+The list holds your running period and the earlier periods you made a decision for. Without an earlier decision, both arrows are dimmed if Voxbi has your running period, and the left arrow steps back through the last 10 months if not.
 
 1. In the bar above the weeks list, select the left arrow, left of the dates. The bar shows the earlier period, without **Current period**.
 2. Optional: Select the right arrow, next to the left one, for the next newer period.
@@ -51,6 +55,10 @@ Related: [Your period is missing from the list](#your-period-is-missing-from-the
 | **Overtime this period** | Your overtime in this period until yesterday |
 | **Paid out** | What your rule would pay. It shows only when your rule pays something. |
 | **Projected balance** | **Balance before**, plus **Overtime this period**, minus **Paid out** |
+
+The lines show in this order: **Preferred decision** (1), **Balance before** (2), **Overtime this period** (3) and **Projected balance** (4). **Paid out** is missing here because no rule pays anything.
+
+![The Overtime block: Preferred decision Not set with a pencil (1), Balance before (2), Overtime this period (3), Projected balance (4), Decide and Convert balance into absence](images/hours-and-overtime-overtime-block.svg)
 
 Related: [Decide what happens to your overtime](#decide-what-happens-to-your-overtime).
 
