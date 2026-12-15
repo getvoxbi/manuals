@@ -73,7 +73,7 @@ A comment works only on a status with no sub-statuses. If a row of sub-status bu
 2. In **Add a comment**, type your comment, for example `Back at 14:00`.
 3. Select **Confirm**, or press Enter. To close without saving, select **Cancel**.
 
-Your status changes, and the comment is saved with it. To see it, select **Tempus** in the sidebar, then the **Timepoints** tab: the comment is in the row of that status.
+Your status changes, and the comment is saved with it. To see it, select **Attendance** in the sidebar: the comment shows under the row of that status. **Attendance** needs **Tempus version** set to `v2` and time and attendance set up for you, see [See your clock-ins](../attendance/timepoints-and-corrections.md#see-your-clock-ins).
 
 Related: [Set your status](#set-your-status), [Set your location](#set-your-location).
 

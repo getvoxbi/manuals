@@ -23,11 +23,12 @@ Your sidebar lists only the pages your account has, in this order:
 | **Voxbi** | Always. |
 | **Contacts** and **History** | Calls are on for your account. They are on for a new account. |
 | **Queues** | Calls are on for your account, and your administrator makes you a queue agent or a queue manager. |
-| **Calendar** | You use the Mac app, your account is linked to Tempus, your company connected Microsoft Teams, or your company's Voxbi offers calendar links. |
-| **Tempus** | Your account is linked to a Tempus employee record. |
+| **Calendar** | You use the Mac app, your account records working time in Voxbi, your company connected Microsoft Teams, or your company's Voxbi offers calendar links. |
+| **Management** | Your account records working time in Voxbi, you are a validator, and **Tempus version** is `v2` in **Settings** > **Experimental**. |
+| **Attendance** | Your account records working time in Voxbi, and **Tempus version** is `v2` in **Settings** > **Experimental**. |
 | **Conference** | Always. |
 
-Related: [Collapse or expand the sidebar](#collapse-or-expand-the-sidebar), [A page is missing from the sidebar](#a-page-is-missing-from-the-sidebar).
+Related: [Collapse or expand the sidebar](#collapse-or-expand-the-sidebar), [A page is missing from the sidebar](#a-page-is-missing-from-the-sidebar), [Attendance is missing from the sidebar](../attendance/timepoints-and-corrections.md#attendance-is-missing-from-the-sidebar), [There is no Management in the sidebar](../management/team.md#there-is-no-management-in-the-sidebar).
 
 ## Collapse or expand the sidebar
 
@@ -90,7 +91,7 @@ Related: [Open the user guide](#open-the-user-guide), [Check your version and up
 
 ### A page is missing from the sidebar
 
-For **Contacts**, **History** or **Queues**, ask your administrator. For **Tempus**, ask the person who runs Tempus at your company, and for **Calendar**, see [Calendar is missing from the sidebar](../calendar/view-your-calendar.md#there-is-no-calendar-in-your-sidebar).
+For **Contacts**, **History** or **Queues**, ask your administrator, and for **Calendar**, see [There is no Calendar in your sidebar](../calendar/view-your-calendar.md#there-is-no-calendar-in-your-sidebar). For **Attendance**, ask your administrator to set you up for time and attendance, and for **Management**, also to make you a validator.
 
 ### You cannot expand the sidebar
 

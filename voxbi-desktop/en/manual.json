@@ -688,7 +688,7 @@
     },
     "memos": {
       "title": "Memos",
-      "menu": "sidebar > Memos, after History, marked Beta. Shown when your account can make calls, the company has a memo line and Settings > Experimental > Voice memos is on",
+      "menu": "sidebar > Memos, after History, marked Beta. Shown when your account can make calls, your administrator turned voice memos on and Settings > Experimental > Voice memos is on",
       "roles": [
         "user"
       ],
@@ -697,11 +697,10 @@
           "id": "record-a-memo",
           "title": "Record a memo",
           "status": "written",
-          "summary": "Record a voice memo from Memos, search, the number field or the menu bar, and open the memo when the AI text is ready.",
+          "summary": "Record a voice memo from Memos, search or the menu bar, and open the memo when the AI text is ready.",
           "topics": [
             "Record from the Memos page",
-            "Record from search, the number field or the menu bar",
-            "Choose the line to record on",
+            "Record from search or the menu bar",
             "Open a finished memo from the message",
             "Troubleshooting"
           ]

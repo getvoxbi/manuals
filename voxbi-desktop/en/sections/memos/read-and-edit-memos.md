@@ -10,7 +10,7 @@ locale: en
 ---
 
 > [!NOTE]
-> **Memos** is in the sidebar when your account can make calls and your company has a memo line. A memo line is a number you call to record a memo. If **Memos** is missing, see [Memos is missing from the sidebar](#memos-is-missing-from-the-sidebar).
+> Your administrator turns voice memos on for your company. If **Memos** is missing, see [Memos is missing from the sidebar](#memos-is-missing-from-the-sidebar).
 
 ## Read a memo
 

@@ -65,9 +65,9 @@ Related: [View your calendar](../calendar/view-your-calendar.md#switch-between-w
 
 ## Track your working time
 
-**Tempus** shows in the menu only when your company has added you to Tempus. You then clock in and out by changing your status in the sidebar. Your company chooses which statuses count as work time.
+The menu has **Attendance** only if your company set you up for time and attendance. If you approve team requests, **Management** shows above it. Changing your sidebar status clocks you in and out, and **Attendance** lists each change. Your company chooses the work-time statuses.
 
-On the Tempus page, ask for time off with **Request absence** on the **Absences** tab. Until someone decides, the absence shows **Pending**.
+For time off, select **Calendar** in the menu, then **New request**. **Waiting for approval** lists it until someone decides. **Attendance** and **Management** need **Tempus version** `v2` in **Settings**, then **Experimental** ([Attendance is missing from the sidebar](../attendance/timepoints-and-corrections.md#attendance-is-missing-from-the-sidebar)).
 
 Related: [Check your hours and decide on overtime](../attendance/hours-and-overtime.md#check-your-worked-hours), [Check and fix your clock-ins](../attendance/timepoints-and-corrections.md), [Request time off](../calendar/request-time-off.md#ask-for-time-off).
 

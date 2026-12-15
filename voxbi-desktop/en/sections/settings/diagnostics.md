@@ -88,7 +88,7 @@ Use this when contacts, call history, colleague statuses or your forwards do not
    | **HPP** | High Performance Poller for your account, contacts, extensions, preferences and colleague statuses |
    | **Cockpit** | Phone system management: your status, do not disturb and call forwarding |
    | **CDRS** | Call Detail Records Service for your call history and recordings |
-   | **Tempus** | Time tracking, absences and schedules |
+   | **Tempus** | Time tracking, absences and schedules on the [Calendar](../calendar/view-your-calendar.md), [Attendance](../attendance/timepoints-and-corrections.md) and [Management](../management/team.md) pages, with **Tempus version** set to `v2`. Shows only if your account uses Tempus. |
    | **Integrations** | Sign-in with Microsoft, a code or a URL; opening Cockpit |
 
 4. If the tile reads **Unreachable**, **Disconnected** or **Failed**, select it to read what stops working. **Connected** and **Reachable** mean it works.

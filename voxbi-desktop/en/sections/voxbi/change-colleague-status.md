@@ -10,7 +10,7 @@ locale: en
 ---
 
 > [!NOTE]
-> By default, colleague cards have no **Change status** item. On the Voxbi page, it works only for colleagues whose time corrections you approve in Tempus. Queue managers can change a queue member's status on the **Queues** page, without a comment field.
+> By default, colleague cards have no **Change status** item. On the Voxbi page, it shows only for colleagues whose absences, home office or time corrections you approve. You approve them in **Management**, which needs **Tempus version** set to `v2`, as in [There is no Management in the sidebar](../management/team.md#there-is-no-management-in-the-sidebar). Queue managers can change a queue member's status on the **Queues** page, without a comment field.
 
 ## Set a new status for a colleague
 
@@ -25,7 +25,7 @@ locale: en
 6. Optional: In **Add a comment**, type why you changed the status. Voxbi puts `Status changed by` and your name in front, even when you leave it empty.
 7. Select **Apply**. **Status changed** shows under the comment field, and the dialog closes.
 
-The new status starts now in Tempus, and call queues and call flows use it. Your colleague reads your comment in **Tempus** > **Timepoints**, and you read it with **View employee** in their card menu.
+The new status starts now, and call queues and call flows use it. Your colleague reads your comment under the timepoint on their **Attendance** page, and you read it with **View employee** in their card menu, then **Attendance** in the page menu.
 
 Related: [Nothing happens when you select Change status](#nothing-happens-when-you-select-change-status), [Set your status](../main-interface/status-and-do-not-disturb.md#set-your-status), [Ask for a correction](../attendance/timepoints-and-corrections.md), [Review an employee's timepoints and hours](../management/team.md).
 
@@ -33,11 +33,11 @@ Related: [Nothing happens when you select Change status](#nothing-happens-when-y
 
 ### You do not see Change status
 
-On the Voxbi page, **Change status** shows only if you approve Tempus absences, home office or time corrections, and only for colleagues assigned to you. Ask your administrator to let you approve time corrections for this colleague.
+On the Voxbi page, **Change status** shows only if you approve absences, home office or time corrections, and only for colleagues assigned to you. Ask your administrator to let you approve time corrections for this colleague.
 
 ### Failed to change status
 
-Changing a status needs approval of this colleague's time corrections and a Tempus record for them. The message also shows while another change for them is running, or after 10 changes to the same status in a row.
+Changing a status needs approval of this colleague's time corrections, and they must be set up for time and attendance. The message also shows while another change for them is running, or after 10 changes to the same status in a row.
 
 1. Select **Apply** again.
 2. If the message comes back, ask your administrator to let you approve time corrections for this colleague.

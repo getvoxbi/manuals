@@ -61,15 +61,15 @@ Related: [Copy your sign-in link](#copy-your-sign-in-link), [Your phone says the
 
 ## Change your date format
 
-Your choice applies to call history, the calendar, conferences and Tempus (time tracking).
+Your choice applies to call history, conferences and the **Calendar**, **Attendance** and **Management** pages. **Attendance** and **Management** show only while **Tempus version** in **Experimental** is `v2`. See [Attendance is missing from the sidebar](../attendance/timepoints-and-corrections.md#attendance-is-missing-from-the-sidebar).
 
 1. Select the gear icon at the right end of the top bar. Settings opens on **User**.
 2. In **Date format**, the second card, select a format. Each option shows today's date written that way.
-3. Optional: To leave out the year for dates in the current year, turn on **Hide the year for dates in the current year**.
+3. Optional: Turn on **Hide the year for dates in the current year**.
 
 Dates in Voxbi change at once.
 
-The last two formats, written like `2 December` and `2 Dec`, always leave out the current year. While one of them is selected, you cannot use the switch.
+The last two formats, like `2 December` and `2 Dec`, always leave out the current year. While one is selected, you cannot use the switch.
 
 Related: [Browse call history](../history/browse-call-history.md), [Change the language](appearance.md#change-the-language).
 
