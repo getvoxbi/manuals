@@ -19,6 +19,7 @@
     "Calendar",
     "Hold",
     "Role",
+    "Schedule",
     "Status",
     "Tag",
     "User"
@@ -314,6 +315,7 @@
             "Filter contacts by type",
             "Sort contacts and jump to a letter",
             "Call a contact",
+            "See a contact's recent calls",
             "Mark a contact as a favorite",
             "Troubleshooting"
           ]
@@ -502,7 +504,7 @@
     },
     "management": {
       "title": "Management",
-      "menu": "sidebar > Management, shown to a validator or a person who manages schedules. Shown after Settings > Experimental > Tempus version is set to v2",
+      "menu": "sidebar > Management, shown to a validator. Shown after Settings > Experimental > Tempus version is set to v2. Schedule planning opens under sidebar > Calendar > Schedule",
       "roles": [
         "validator"
       ],
@@ -591,14 +593,15 @@
           "id": "create-a-conference",
           "title": "Create a room",
           "status": "published",
-          "summary": "Create a room now or for later, and invite people.",
+          "summary": "Start a meeting now or schedule one, and invite people.",
           "topics": [
-            "Create a room that starts now",
-            "Schedule a room for later",
+            "Start a meeting now",
+            "Schedule a meeting",
             "Invite colleagues",
             "Invite people outside the company",
             "Choose who can see a room",
-            "Set when a room expires",
+            "Add co-hosts and let guests wait",
+            "Set how long a room lasts",
             "Troubleshooting"
           ]
         },
@@ -610,6 +613,8 @@
           "topics": [
             "Edit a room",
             "Add people to a room",
+            "Invite someone again",
+            "Invite people during a meeting",
             "Remove someone from a room",
             "Check the details of a room",
             "Troubleshooting"
@@ -729,7 +734,7 @@
     },
     "queues": {
       "title": "Queues",
-      "menu": "sidebar > Queues, shown only to queue agents and queue managers. With the default role there is no entry",
+      "menu": "sidebar > Queues, marked Beta, shown only to queue agents and queue managers. With the default role there is no entry",
       "roles": [
         "queue agent",
         "queue manager"
@@ -753,92 +758,119 @@
     },
     "settings": {
       "title": "Settings",
-      "menu": "top bar > Settings (the gear icon)",
+      "menu": "top bar > Settings (the gear icon). The list on the left follows the order of the chapters; Diagnostics, Experimental and Help and feedback sit at the bottom",
       "roles": [
         "user"
       ],
       "chapters": [
         {
-          "id": "user",
-          "title": "User",
-          "status": "published",
-          "summary": "Manage your account details, password and sign-in options.",
+          "id": "account",
+          "title": "Account",
+          "status": "written",
+          "summary": "See who you are signed in as, change your password and sign in on another device.",
           "topics": [
             "View your account information",
             "Change your password",
             "Sign in a phone with a QR code",
-            "Change your date format",
-            "Turn right to disconnect on or off",
             "Copy your sign-in link",
             "Troubleshooting"
           ]
         },
         {
-          "id": "call-forwards",
-          "title": "Call forwards",
-          "status": "published",
-          "summary": "Send your calls to another number and turn forwards off.",
+          "id": "call-routing",
+          "title": "Call routing",
+          "status": "written",
+          "summary": "Forward your calls, ring your mobile with your extension and set right to disconnect.",
           "topics": [
             "Create a forward",
             "Turn a forward off or on",
             "Change or delete a forward",
+            "Ring your mobile with your extension",
+            "Turn off, change or delete a twinning",
+            "Turn right to disconnect on or off",
             "How forwards work",
             "Troubleshooting"
           ]
         },
         {
-          "id": "phone",
-          "title": "Phone",
-          "status": "published",
-          "summary": "Set your ringtone, mobile twinning, phone buttons and call details.",
+          "id": "alerts-and-sounds",
+          "title": "Alerts and sounds",
+          "status": "written",
+          "summary": "Choose ringtones, where calls ring, the call popup, meeting reminders and action sounds.",
           "topics": [
             "Change how incoming calls sound",
-            "Ring your mobile with your extension",
-            "Turn off, change or delete a twinning",
-            "Program your phone buttons",
+            "Choose where calls ring",
+            "Turn the call popup on or off",
+            "Set meeting reminders",
+            "Choose or turn off action sounds",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "calling",
+          "title": "Calling",
+          "status": "written",
+          "summary": "Program deskphone keys, show latest calls, choose what Caller information shows and open phone links.",
+          "topics": [
+            "Add a key to your deskphone",
+            "Change, move or delete a key",
             "Show your latest calls in the sidebar",
-            "Open call details automatically",
+            "Choose what Caller information shows",
             "Open phone links in Voxbi",
             "Troubleshooting"
           ]
         },
         {
-          "id": "audio",
-          "title": "Audio",
-          "status": "published",
-          "summary": "Choose your microphone, speaker and headset, and test them.",
+          "id": "audio-and-devices",
+          "title": "Audio and devices",
+          "status": "written",
+          "summary": "Choose and test your microphone, speaker and headset, and save pairs of devices.",
           "topics": [
             "Choose your microphone and speaker",
-            "Choose where calls ring",
             "Test your microphone and speakers",
             "Save a pair of devices",
+            "Change or turn off a pair",
             "Control calls from a headset",
-            "Set microphone processing",
+            "Choose how Voxbi reacts when another app uses your microphone",
+            "Reset a saved microphone answer",
+            "Turn off microphone cleanup when your voice cuts out",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "general",
+          "title": "General",
+          "status": "written",
+          "summary": "Set your language, date format, calendar week and start at login.",
+          "topics": [
+            "Change the language",
+            "Change your date format",
+            "Set the week start and weekends of your calendars",
+            "Start Voxbi when you sign in to your computer",
             "Troubleshooting"
           ]
         },
         {
           "id": "appearance",
           "title": "Appearance",
-          "status": "published",
-          "summary": "Change the theme, text size and language.",
+          "status": "written",
+          "summary": "Change the theme, text size, accent color and colleague cards.",
           "topics": [
             "Change the theme",
             "Turn on high contrast",
             "Change the text size",
             "Change the accent color",
-            "Change the language"
+            "Change how colleague cards look"
           ]
         },
         {
-          "id": "advanced",
-          "title": "Advanced",
-          "status": "published",
-          "summary": "Set start-up, microphone detection, sounds and desktop options.",
+          "id": "shortcuts-and-automation",
+          "title": "Shortcuts and automation",
+          "status": "written",
+          "summary": "Set keyboard shortcuts and let other apps and Spotlight control Voxbi. Desktop app only.",
           "topics": [
-            "Start Voxbi when you sign in to your computer",
-            "Choose how Voxbi reacts when another app uses your microphone",
-            "Turn action sounds on or off",
+            "Change a keyboard shortcut",
+            "Turn single-key meeting shortcuts off or on",
             "Control Voxbi from Shortcuts and other apps",
             "Turn Spotlight search on or off",
             "Troubleshooting"
@@ -847,7 +879,7 @@
         {
           "id": "diagnostics",
           "title": "Diagnostics",
-          "status": "published",
+          "status": "written",
           "summary": "Test your connection and audio, and copy a report for your administrator.",
           "topics": [
             "Run the diagnostic tests",
@@ -855,20 +887,36 @@
             "Fix a problem the tests found",
             "Copy a report for your administrator",
             "Check the status of Voxbi services",
-            "Open diagnostics from the header alert",
+            "Turn on raw microphone capture",
             "Troubleshooting"
           ]
         },
         {
-          "id": "about-and-feedback",
-          "title": "About and feedback",
-          "status": "published",
-          "summary": "Check your version, read release notes, and send feedback.",
+          "id": "experimental",
+          "title": "Experimental",
+          "status": "written",
+          "summary": "Turn on features that are still being tried out.",
           "topics": [
-            "Check your version and updates",
-            "Read the release notes",
-            "Review open source licenses",
+            "Open the experimental settings",
+            "Turn on the dashboard",
+            "Turn voice memos on or off",
+            "Turn the assistant chat on or off",
+            "Turn on the MCP server",
+            "Turn on WebMCP browser tools",
+            "Switch to the new attendance pages"
+          ]
+        },
+        {
+          "id": "help-and-feedback",
+          "title": "Help and feedback",
+          "status": "written",
+          "summary": "Get help, send feedback, read the release notes and check your version.",
+          "topics": [
+            "Get help with a problem",
             "Send feedback",
+            "Read the release notes",
+            "Check your version and updates",
+            "Review open source licenses",
             "Troubleshooting"
           ]
         }

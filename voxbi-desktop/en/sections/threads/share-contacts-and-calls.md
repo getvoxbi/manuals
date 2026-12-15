@@ -10,13 +10,13 @@ locale: en
 ---
 
 > [!NOTE]
-> **Share** and **Threads** show only if your company uses Threads. If **Threads** is missing from the sidebar, ask your administrator. Only the members of the [thread](start-a-thread.md) see a shared call or contact, and members can add more people later.
+> **Share** and **Threads** show only if your company uses Threads. If **Threads** is missing from the sidebar, ask your administrator. Only the members of the [thread](start-a-thread.md#create-a-thread) see a shared call or contact, and members can add more people later.
 
 ## Share a call
 
-1. In the sidebar, select **History**, then select the call's row. Its details open right of the list, or in a dialog when the list area is narrow.
-2. In the button row under the caller's name, select **Share** (1), one button that also reads **with Threads**. A dialog titled **Share in a new thread** opens.
-3. Optional: Change the name under **Thread name** (1). It starts as `Call with` and the caller's name.
+1. In the sidebar, select **History**, then select the call's row. Its details open in a panel right of the list, or in a dialog over the list when the window is narrow.
+2. In the button row under the caller's name, select **Share** (1 in the first picture), one button that also reads **with Threads**. A dialog titled **Share in a new thread** opens.
+3. Optional: Change the name under **Thread name** (1 in the second picture). It starts as `Call with` and the caller's name.
 4. Under **Invite** (2), select colleagues in the **Suggested** list, or find them in the search field above it.
 5. Optional: Under **Include** (3), where every detail starts selected, clear the ones you want to keep back. See [Choose which details to share](#choose-which-details-to-share).
 6. Select **Share and start thread** (4). The dialog closes, and Voxbi shows no message.
@@ -28,7 +28,7 @@ locale: en
 
 Sharing from History or Contacts always starts a new thread.
 
-Related: [Choose which details to share](#choose-which-details-to-share), [Open the details of a call](../history/open-a-call.md#open-the-details-of-a-call), [Start a thread](start-a-thread.md).
+Related: [Choose which details to share](#choose-which-details-to-share), [Open the details of a call](../history/open-a-call.md#open-the-details-of-a-call), [Start a thread](start-a-thread.md#create-a-thread).
 
 ## Share a contact
 
@@ -70,7 +70,7 @@ Related: [Share a call](#share-a-call), [Share a contact](#share-a-contact).
 
 When a colleague shares something while you are on another page, a **Threads** card shows over the right end of the top bar. Its **Open thread** button opens the thread, and the card leaves after 8 seconds.
 
-Related: [Open the details of a call](../history/open-a-call.md#open-the-details-of-a-call), [Start a thread](start-a-thread.md).
+Related: [Open the details of a call](../history/open-a-call.md#open-the-details-of-a-call), [Start a thread](start-a-thread.md#create-a-thread).
 
 ## Remove a shared call or contact
 

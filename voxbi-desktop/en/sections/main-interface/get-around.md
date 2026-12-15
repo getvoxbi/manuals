@@ -22,11 +22,14 @@ Your sidebar lists only the pages your account has, in this order:
 | **Dashboard** | You turn it on in **Settings** > **Experimental**. It is off at first. |
 | **Voxbi** | Always. |
 | **Contacts** and **History** | Calls are on for your account. They are on for a new account. |
-| **Queues** | Calls are on for your account, and your administrator makes you a queue agent or a queue manager. |
+| **Memos**, marked **Beta** | Calls and voice memos are on for your account, and **Voice memos** is on in **Settings** > **Experimental**. It is on at first. |
+| **Queues**, marked **Beta** | Calls are on for your account, and your administrator makes you a queue agent or a queue manager. |
 | **Calendar** | You use the Mac app, your account records working time in Voxbi, your company connected Microsoft Teams, or your company's Voxbi offers calendar links. |
+| **Tempus** | Your account records working time in Voxbi, and **Tempus version** is `v1` in **Settings** > **Experimental**. It is `v1` at first, and **Tempus** takes the place of **Management** and **Attendance**. |
 | **Management** | Your account records working time in Voxbi, you are a validator, and **Tempus version** is `v2` in **Settings** > **Experimental**. |
 | **Attendance** | Your account records working time in Voxbi, and **Tempus version** is `v2` in **Settings** > **Experimental**. |
 | **Conference** | Always. |
+| **Threads**, marked **Beta** | Your company turned it on. |
 
 Related: [Collapse or expand the sidebar](#collapse-or-expand-the-sidebar), [A page is missing from the sidebar](#a-page-is-missing-from-the-sidebar), [Attendance is missing from the sidebar](../attendance/timepoints-and-corrections.md#attendance-is-missing-from-the-sidebar), [There is no Management in the sidebar](../management/team.md#there-is-no-management-in-the-sidebar).
 
@@ -60,7 +63,7 @@ Related: [Open a page from the sidebar](#open-a-page-from-the-sidebar), [The bac
 3. Select a section to show its topics, or type a word in **Search the guide** at the top of the guide.
 4. Select **Close the user guide** (the X at its top right), or press Escape. The guide closes.
 
-Type in the search field (1) to find a topic, and select the X (2) to close the guide. You can also open it from **Settings** > **About** > **User guide** > **Open the user guide**.
+Type in the search field (1) to find a topic, and select the X (2) to close the guide. You can also open it from **Settings** > **Help and feedback** > **Open the user guide**.
 
 ![The open user guide with its search field and close button, numbered 1 and 2](images/get-around-guide-panel.svg)
 
@@ -69,15 +72,14 @@ Related: [Open a page, a setting or an action from search](search-and-assistant.
 ## Replay the tutorial
 
 1. At the right end of the top bar, select **Settings** (the gear icon).
-2. Near the bottom of the list on the left of Settings, select **About**. If the list shows only icons, select the "i" icon.
-3. Under the app name and version, select **User guide**.
-4. In the **Guided tutorial** row, select **Replay tutorial**, which also starts your first tour. Settings closes, and the first card of the tour shows over the dimmed window.
-5. Select **Next**, or press the Right arrow key, to go to the next card. **Back**, or the Left arrow key, goes back one card.
-6. On the last card, select **Done**. The tour closes, and the **Voxbi** page shows without the dimmed layer.
+2. Near the bottom of the list on the left of Settings, select **Help and feedback**. If the list shows only icons, select the question mark icon.
+3. In the **Guided tutorial** row, select **Replay tutorial**, which also starts your first tour. Settings closes, and the first card of the tour shows over the dimmed window.
+4. Select **Next**, or press the Right arrow key, to go to the next card. **Back**, or the Left arrow key, goes back one card.
+5. On the last card, select **Done**. The tour closes, and the **Voxbi** page shows without the dimmed layer.
 
 To leave early, select **Skip tour** or press Escape. If a call comes in, the tour closes so you can answer it.
 
-Related: [Open the user guide](#open-the-user-guide), [Check your version and updates](../settings/about-and-feedback.md#check-your-version-and-updates).
+Related: [Open the user guide](#open-the-user-guide), [Check your version and updates](../settings/help-and-feedback.md#check-your-version-and-updates).
 
 ## Troubleshooting
 
@@ -91,7 +93,10 @@ Related: [Open the user guide](#open-the-user-guide), [Check your version and up
 
 ### A page is missing from the sidebar
 
-For **Contacts**, **History** or **Queues**, ask your administrator, and for **Calendar**, see [There is no Calendar in your sidebar](../calendar/view-your-calendar.md#there-is-no-calendar-in-your-sidebar). For **Attendance**, ask your administrator to set you up for time and attendance, and for **Management**, also to make you a validator.
+1. For **Contacts**, **History**, **Queues** or **Threads**, ask your administrator.
+2. For **Memos**, ask your administrator to turn on voice memos for you, and check **Voice memos** in **Settings** > **Experimental**.
+3. For **Calendar**, see [There is no Calendar in your sidebar](../calendar/view-your-calendar.md#there-is-no-calendar-in-your-sidebar).
+4. For **Attendance**, ask your administrator to set you up for time and attendance, and set **Tempus version** to `v2` in **Settings** > **Experimental**. For **Management**, ask also to be made a validator.
 
 ### You cannot expand the sidebar
 

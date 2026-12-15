@@ -70,7 +70,7 @@ Related: [Dial a number](make-calls.md#dial-a-number), [Turn do not disturb on o
 
 1. Open the details of a call, for example by selecting it under **History** in search.
 2. Select **Ask the assistant**. A new chat opens with the call attached.
-3. Select a suggestion, for example **Summarise this call**, or type your own question.
+3. Select a suggestion, for example **Summarize this call**, or type your own question.
 
 Select **Show** on the card at the top of the chat to read the attached call. To leave it out, select the X on the card.
 

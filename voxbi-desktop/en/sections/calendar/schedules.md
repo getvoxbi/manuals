@@ -29,7 +29,7 @@ If the left panel is a narrow bar of icons, use its stacked-layers icon for the 
 |---|---|
 | A box filled with a color | A shift of the person with that color under **Employees** |
 | An empty box with a dashed outline | A time slot with nobody assigned |
-| A line across today's column | The current time, while it is inside the schedule's hours |
+| A line across today's column | The current time, while it is inside the hours of the [schedule](glossary:tempus-schedule) |
 
 Related: [Choose another schedule](#choose-another-schedule), [Your name is not under Employees](#your-name-is-not-under-employees).
 
@@ -46,7 +46,7 @@ Related: [See your shifts this week](#see-your-shifts-this-week).
 
 ## Choose another schedule
 
-Schedule opens on the schedule you viewed last. The first time, it opens a schedule of your department if one exists.
+Schedule opens on the [schedule](glossary:tempus-schedule) you viewed last. The first time, it opens a schedule of your department if one exists.
 
 1. Optional: At the right end of the toolbar above the grid, select **Timeline**. It shows one day, today on a fresh page.
 2. Optional: Select the right or left arrow at its top left, one day per click, until your name shows first. Under your name, the timeline names the schedules of your shifts that day.
@@ -72,12 +72,12 @@ Related: [Your name is not under Employees](#your-name-is-not-under-employees).
 1. At the right end of the toolbar above the grid, select **Timeline**. If the two buttons there show only icons, select the second.
 2. Find your row (1). On a day with a shift of yours, your row is first, and its bar runs from your start time to your end time.
 3. Optional: For another day, select the right or left arrow (2) at the top left of the timeline. To pick a date, select the day title right of the arrows.
-4. Optional: Check the departments to show under **Departments** in the left panel, or in the menu right of the day title (3).
+4. Optional: Check the departments to show under **Departments** in the left panel, or in the menu right of the day title (3). To show every department again, select **All departments** in the left panel, or clear every check in the menu.
 5. To return to the week, select **Grid**. The week grid shows again.
 
 ![The Timeline for Monday 2026-12-14 with Léa Martin's row first (1), the day arrows and title (2) and the departments menu showing Sales (3).](images/schedules-timeline-verify.svg)
 
-Related: [Plan your team's schedule](../management/edit-schedules.md).
+Related: [Plan your team's schedule](../management/edit-schedules.md#assign-an-employee-to-a-slot).
 
 ## Troubleshooting
 
@@ -90,7 +90,7 @@ Related: [Plan your team's schedule](../management/edit-schedules.md).
 
 ### Your name is not under Employees
 
-**Employees** lists only the people with a shift in the week and schedule on screen.
+**Employees** lists only the people with a shift in the week and [schedule](glossary:tempus-schedule) on screen.
 
 1. Select the right or left arrow above the grid to find a week with a shift of yours.
 2. [Choose another schedule](#choose-another-schedule). Your name shows on a schedule that has a shift of yours that week.
@@ -111,7 +111,7 @@ When you open Schedule again within 1 minute of its last load, it keeps the shif
 
 ### The grid says "No schedules available"
 
-Your company has no schedule, or the list did not load.
+Your company has no [schedule](glossary:tempus-schedule), or the list did not load.
 
 1. In the menu that reads **Schedule**, select **Calendar**.
 2. Wait 1 minute, then select **Schedule** again.
@@ -124,4 +124,4 @@ A checked department hides the schedules of the other departments.
 1. If the left panel lists **Departments**, select **All departments**. If a menu right of the day title lists them, clear every check in it.
 2. If the message stays, select **Grid** and check the week there.
 
-Related: [View your calendar and who is off](view-your-calendar.md), [Request time off](request-time-off.md), [Plan your team's schedule](../management/edit-schedules.md).
+Related: [View your calendar and who is off](view-your-calendar.md#see-who-is-off-or-working-from-home), [Request time off](request-time-off.md#ask-for-time-off), [Plan your team's schedule](../management/edit-schedules.md#assign-an-employee-to-a-slot).

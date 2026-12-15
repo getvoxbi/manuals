@@ -41,7 +41,7 @@ Related: [Find the requests waiting for you](#find-the-requests-waiting-for-you)
 
 With nothing waiting, the panel opens on **Employees**, and **Requests** reads **All caught up**.
 
-Related: [Check a person's attendance and absences](team.md), [Request time off](../calendar/request-time-off.md), [Request home office days](../calendar/home-office.md).
+Related: [Check a person's attendance and absences](team.md#check-their-absences-and-balance), [Request time off](../calendar/request-time-off.md#ask-for-time-off), [Request home office days](../calendar/home-office.md#request-days).
 
 ## Approve or reject all requests from one person
 
@@ -66,7 +66,7 @@ The day marked 1 pending (1), **Verify** (2) and **Close** (3) are numbered in t
 
 ![Léa Martin's week under Verifying a correction: Tuesday marked 1 pending (1), the Verify button (2) and Close at the top left (3).](images/validations-verify-correction-week.svg)
 
-Related: [Check and fix your clock-ins](../attendance/timepoints-and-corrections.md), [Check a person's attendance and absences](team.md).
+Related: [Check and fix your clock-ins](../attendance/timepoints-and-corrections.md#request-a-correction), [Check a person's attendance and absences](team.md#check-their-clock-ins-and-hours).
 
 ## See a request on the team calendar
 
@@ -76,7 +76,7 @@ Related: [Check and fix your clock-ins](../attendance/timepoints-and-corrections
 
 On the calendar, selecting another person's pending request highlights its card in **Requests**.
 
-Related: [View your calendar and who is off](../calendar/view-your-calendar.md), [Check your team's hours and calendar settings](team-absence-and-hours.md).
+Related: [View your calendar and who is off](../calendar/view-your-calendar.md#see-who-is-off-or-working-from-home), [Check your team's hours and calendar settings](team-absence-and-hours.md#check-your-teams-hours).
 
 ## How your turn to decide works
 

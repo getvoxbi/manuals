@@ -21,7 +21,7 @@ locale: en
 
 When Voxbi finds the new memo, the memo opens on **Memos** and shows its processing step, such as **Transcribing**. The memo is done when the step is gone and its text shows.
 
-Related: [Read and edit memos](read-and-edit-memos.md).
+Related: [Read and edit memos](read-and-edit-memos.md#read-a-memo).
 
 ## Record from search or the menu bar
 
@@ -49,7 +49,7 @@ Related: [Open a finished memo from the message](#open-a-finished-memo-from-the-
 
 The Mac app also shows **Your voice memo is ready** as a system notification. A browser shows that notification only if notifications are allowed for Voxbi.
 
-Related: [Read and edit memos](read-and-edit-memos.md), [Record from the Memos page](#record-from-the-memos-page).
+Related: [Read and edit memos](read-and-edit-memos.md#read-a-memo), [Record from the Memos page](#record-from-the-memos-page).
 
 ## Troubleshooting
 

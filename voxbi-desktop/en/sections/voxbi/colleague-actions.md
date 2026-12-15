@@ -64,7 +64,7 @@ Related: [The pickup icon does not appear](#the-pickup-icon-does-not-appear), [C
 
 When your colleague has no call and an available status, Voxbi chimes and shows **Now available** at the bottom right. The alert goes off once and turns off when you sign out.
 
-Related: [Notify me when available is missing](#notify-me-when-available-is-missing), [Turn action sounds on or off](../settings/advanced.md#turn-action-sounds-on-or-off), [Notifications](../getting-started/permissions.md#notifications).
+Related: [Notify me when available is missing](#notify-me-when-available-is-missing), [Turn action sounds on or off](../settings/alerts-and-sounds.md#turn-action-sounds-on-or-off), [Notifications](../getting-started/permissions.md#notifications).
 
 ## Start a conference with a colleague
 

@@ -46,14 +46,12 @@ Related: [Find a room](find-and-join-rooms.md#find-a-room), [Troubleshooting](#t
 
 ## Help a guest from outside the company join
 
-Send the room link and these steps to your guest, who needs a web browser but no Voxbi account or app. On a first visit, **Your name** (1) is empty and **Join** (2) cannot be selected yet.
-
-![The guest join screen: the Your name field (1) and the Join button (2), which works once a name is typed](images/conference-invitations-guest-join.svg)
+Send the room link and these steps to your guest, who needs a web browser but no Voxbi account or app. On a first visit, **Your name** is empty and **Join** cannot be selected yet.
 
 1. Open the link in a web browser. Before the start time, "Conference not started yet" shows, then the join screen opens.
 2. When the browser asks for the camera and microphone, allow them. After a refusal, you can still join without them.
-3. In **Your name** (1), type your name, up to 40 characters. After a first join in the same browser, the name is filled in.
-4. Select **Join** (2), or press Enter. The meeting opens.
+3. In **Your name**, type your name, up to 40 characters. After a first join in the same browser, the name is filled in.
+4. Select **Join**, or press Enter. The meeting opens.
 
 Related: [Copy an invitation link](find-and-join-rooms.md#copy-an-invitation-link), [Invite people outside the company](create-a-conference.md#invite-people-outside-the-company).
 
@@ -79,9 +77,9 @@ Related: [A guest says the invitation expired](create-a-conference.md#a-guest-sa
 
 ### The invitation makes no sound
 
-The chime plays at your **Ringing volume**, and 0% silences it. If **Audio** is missing from Settings, see [Audio is missing from Settings](../settings/audio.md#audio-is-missing-from-settings).
+The chime plays at your **Ringing volume**, and 0% silences it. If **Alerts and sounds** is missing from Settings, see [Alerts and sounds is missing from Settings](../settings/alerts-and-sounds.md#alerts-and-sounds-is-missing-from-settings).
 
-1. Select the gear icon at the right end of the top bar, then **Audio**.
-2. In the **Ringing** card, drag the **Ringing volume** slider above 0%.
+1. Select the gear icon at the right end of the top bar, then **Alerts and sounds**.
+2. Under **Calls**, drag the **Ringing volume** slider above 0%.
 
-Related: [Choose where calls ring](../settings/audio.md#choose-where-calls-ring).
+Related: [Change how incoming calls sound](../settings/alerts-and-sounds.md#change-how-incoming-calls-sound).

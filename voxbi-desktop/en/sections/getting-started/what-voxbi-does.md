@@ -21,7 +21,7 @@ An incoming call shows as a card at the top right. Select **Answer** on the card
 
 If neither the number field nor a keypad button shows, calls are off for your account. Ask your administrator.
 
-Related: [Make calls](../main-interface/make-calls.md#dial-a-number), [Answer and manage calls](../main-interface/answer-and-manage-calls.md#answer-or-reject-an-incoming-call), [Browse call history](../history/browse-call-history.md#filter-calls-by-type-and-period), [Show your latest calls in the sidebar](../settings/phone.md#show-your-latest-calls-in-the-sidebar).
+Related: [Make calls](../main-interface/make-calls.md#dial-a-number), [Answer and manage calls](../main-interface/answer-and-manage-calls.md#answer-or-reject-an-incoming-call), [Browse call history](../history/browse-call-history.md#filter-calls-by-type-and-period), [Show your latest calls in the sidebar](../settings/calling.md#show-your-latest-calls-in-the-sidebar).
 
 ## See where your calls ring
 
@@ -31,11 +31,11 @@ The figure adds a twinning, a deskphone and an **Always** forward, which sends t
 
 ![A call to extension 103 rings Voxbi, a mobile twinning and a deskphone, unless an Always call forward sends it on.](images/what-voxbi-does-ring-set.svg)
 
-In **Settings** (the top-bar gear icon), then **Phone**, add twinnings and forwards and turn them on or off.
+In **Settings** (the gear icon), then **Call routing**, add twinnings and forwards and turn them on or off.
 
 Forwards are on the **Call forwards** card, with no end date and no sign in the sidebar.
 
-Related: [Ring your mobile with your extension](../settings/phone.md#ring-your-mobile-with-your-extension), [Create a forward](../settings/call-forwards.md#create-a-forward), [Turn a forward off or on](../settings/call-forwards.md#turn-a-forward-off-or-on).
+Related: [Ring your mobile with your extension](../settings/call-routing.md#ring-your-mobile-with-your-extension), [Create a forward](../settings/call-routing.md#create-a-forward), [Turn a forward off or on](../settings/call-routing.md#turn-a-forward-off-or-on).
 
 ## Check who is free and set your status
 
@@ -53,7 +53,7 @@ Related: [Find colleagues](../voxbi/find-colleagues.md#search-the-list-by-name-o
 
 ## Start or join a meeting
 
-Select **Conference** in the menu for meeting rooms. **Create** asks for a room name and the people to invite. **Join immediately** is on, so you enter the room when you create it.
+Select **Conference** in the menu for meeting rooms. **Meet now** starts a room, and you select **Join** to enter it. **Schedule** asks for a conference name, the participants and a start time.
 
 Each room card has **Copy link**. A person without a Voxbi account opens the link and joins as a guest in a browser.
 
@@ -71,7 +71,7 @@ The menu has **Attendance** only if your company set you up for time and attenda
 
 For time off, select **Calendar** in the menu, then **New request**. **Waiting for approval** lists it until someone decides. **Attendance** and **Management** need **Tempus version** `v2` in **Settings**, then **Experimental** ([Attendance is missing from the sidebar](../attendance/timepoints-and-corrections.md#attendance-is-missing-from-the-sidebar)).
 
-Related: [Check your hours and decide on overtime](../attendance/hours-and-overtime.md#check-your-worked-hours), [Check and fix your clock-ins](../attendance/timepoints-and-corrections.md), [Request time off](../calendar/request-time-off.md#ask-for-time-off).
+Related: [Check your hours and decide on overtime](../attendance/hours-and-overtime.md#check-your-worked-hours), [Check and fix your clock-ins](../attendance/timepoints-and-corrections.md#see-your-clock-ins), [Request time off](../calendar/request-time-off.md#ask-for-time-off).
 
 ## Message colleagues and keep voice memos
 
@@ -79,7 +79,7 @@ Related: [Check your hours and decide on overtime](../attendance/hours-and-overt
 
 **Memos** in the menu, marked **Beta**, keeps your voice memos as notes with their text, and shows only when voice memos are on for your account.
 
-Related: [Start a thread](../threads/start-a-thread.md), [Record a memo](../memos/record-a-memo.md).
+Related: [Start a thread](../threads/start-a-thread.md#create-a-thread), [Record a memo](../memos/record-a-memo.md#record-from-the-memos-page).
 
 ## Choose where to run Voxbi
 

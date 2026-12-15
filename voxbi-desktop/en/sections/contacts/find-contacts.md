@@ -31,7 +31,7 @@ Related: [Filter contacts by type](#filter-contacts-by-type), [Call a contact](#
 |---|---|
 | **Favorites** | The contacts you marked as a favorite. |
 | **Private** | Contacts only you can see. |
-| **Blocked** | Contacts marked as blocked. |
+| **Blocked** | Contacts marked as blocked. Select **Block** in a contact's details to mark one, and **Unblock** to undo it. |
 | **Global** | Contacts your whole company shares. In the Mac app, also your Mac's contacts. |
 | **Local** | Mac app only: your Mac's contacts, labeled **Personal**. |
 | **Odoo** | Only if your company connected Odoo: contacts from Odoo. |
@@ -54,22 +54,28 @@ Related: [Search your contacts](#search-your-contacts), [Filter contacts by type
 
 ## Call a contact
 
-In a contact's details, the green button at the end of each number row calls that number (2).
-
-![Martin Keller's details, with Add Favorite (1) and the green call button of his first number (2) marked](images/find-contacts-contacts-detail.svg)
+In a contact's details, the green button at the end of each number row calls that number.
 
 1. In the list, select the contact. Its details open to the right of the list.
-2. Under **Phone**, select the green call button at the right end of the number's row (2). On a contact you can edit with two or more numbers, the gray trash icon left of it removes the number instead.
+2. Under **Phone numbers**, select the green call button at the right end of the number's row. On a contact you can edit with two or more numbers, the gray trash icon left of it removes the number instead.
 3. Allow Voxbi to use your microphone when your browser asks on your first call, or macOS asks as the Mac app starts.
 
 A card labeled **Calling** opens at the top right, below the top bar, and a call you were on goes on hold.
 
-Related: [Mark a contact as a favorite](#mark-a-contact-as-a-favorite), [Choose the line you call from](../main-interface/make-calls.md#choose-the-line-you-call-from), [Control a call on your deskphone](../main-interface/answer-and-manage-calls.md#control-a-call-on-your-deskphone).
+Related: [See a contact's recent calls](#see-a-contacts-recent-calls), [Mark a contact as a favorite](#mark-a-contact-as-a-favorite), [Choose the line you call from](../main-interface/make-calls.md#choose-the-line-you-call-from), [Control a call on your deskphone](../main-interface/answer-and-manage-calls.md#control-a-call-on-your-deskphone).
+
+## See a contact's recent calls
+
+1. In the list, select the contact. Its details open to the right of the list.
+2. Find **Recent calls** below the contact's details, or in a column right of them in a wide window. It shows only when you have calls with the contact's numbers.
+3. Select a call. Its details open in a dialog.
+
+Related: [Open the details of a call](../history/open-a-call.md#open-the-details-of-a-call), [Call a contact](#call-a-contact).
 
 ## Mark a contact as a favorite
 
 1. In the list, select the contact. Its details open to the right of the list.
-2. Select **Add Favorite** (1 in the figure above), below the contact's name. A gold star appears after the name in the list, and the button changes to **Remove favorite**.
+2. Select **Add Favorite**, below the contact's name. A gold star appears after the name in the list, and the button changes to **Remove favorite**.
 
 Your colleagues do not see your stars. To remove a star, select **Remove favorite**.
 

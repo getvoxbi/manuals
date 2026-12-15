@@ -34,7 +34,7 @@ Related: [Settings on this form](#settings-on-this-form), [Save a number as a co
 3. Select **Edit**. A dialog opens with the contact's details in the form.
 4. Change the fields you need.
 5. Optional: To remove a number, select the X at the right end of its row. The X shows when the form has 2 or more number rows.
-6. Select **Update contact** at the bottom right. The dialog closes and the details show your changes, except **Job title**.
+6. Select **Update contact** at the bottom right. The dialog closes and the details show your changes.
 
 To remove one of 2 or more numbers without the form, select the gray trash icon left of its call button, then **Remove**. **Number removed** appears.
 
@@ -82,7 +82,7 @@ Related: [Save number is missing](#save-number-is-missing), [Open the details of
 | Number type | **Mobile**, **Fax** and **Other** are kept. **Home** is saved as Other. **Work** shows as Business. When you edit the contact, choose **Work** again, or the type becomes Other. Removing a number with the trash icon or adding one with **Add to an existing contact** turns the Business numbers already on the contact into Other. |
 | **Email** | Optional. Up to 50 characters. |
 | **Company** | Optional. 2 to 64 characters. |
-| **Job title** | Optional. 3 to 32 characters. The details on the Contacts page do not show it. |
+| **Job title** | Optional. 3 to 32 characters. The details show it under the name, before **Company**. |
 | **Shortcut** | Not saved. Leave it empty. |
 | **Private** | Only you see the contact. |
 | **Group** | Colleagues with access to the selected groups see the contact. With 1 group, a line names it. With 2 or more, choose them in **Select groups**. |

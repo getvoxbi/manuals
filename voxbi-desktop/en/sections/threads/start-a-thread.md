@@ -24,7 +24,7 @@ A thread is a named conversation with colleagues.
 
 ![The New thread dialog: Thread name (1), Invite with the Suggested list (2) and the Create button (3).](images/start-a-thread-new-thread-dialog.svg)
 
-Related: [Write a message](#write-a-message), [Add people to a thread](#add-people-to-a-thread), [Share contacts and calls](share-contacts-and-calls.md).
+Related: [Write a message](#write-a-message), [Add people to a thread](#add-people-to-a-thread), [Share contacts and calls](share-contacts-and-calls.md#share-a-call).
 
 ## Write a message
 
@@ -56,7 +56,7 @@ Related: [Leave a thread](#leave-a-thread), [Start a meeting from a thread](#sta
 
 A **Threads** card shows at the top right for 8 seconds when a colleague starts a thread with you or shares an item in one. It does not show while **Threads** is open, and **Open thread** on it opens that thread.
 
-Related: [Open a page from the sidebar](../main-interface/get-around.md#open-a-page-from-the-sidebar), [Share contacts and calls](share-contacts-and-calls.md).
+Related: [Open a page from the sidebar](../main-interface/get-around.md#open-a-page-from-the-sidebar), [Share contacts and calls](share-contacts-and-calls.md#read-a-shared-call-or-contact).
 
 ## Start a meeting from a thread
 
@@ -114,8 +114,6 @@ Your company has not turned on Threads. Ask your administrator.
 
 The icon needs 2 or more other people in the thread. Add people first.
 
-Related: [Add people to a thread](#add-people-to-a-thread).
-
 ### You cannot edit a message
 
 You can edit only your own text messages, for 15 minutes after sending them.
@@ -124,4 +122,4 @@ You can edit only your own text messages, for 15 minutes after sending them.
 
 Your menu has no **Delete thread** because a colleague created the thread. Leave it instead.
 
-Related: [Leave a thread](#leave-a-thread).
+Related: [Add people to a thread](#add-people-to-a-thread), [Leave a thread](#leave-a-thread).

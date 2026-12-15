@@ -13,14 +13,14 @@ locale: en
 
 A queue holds callers in line and rings the colleagues who are its members. Your administrator can set a queue to ring you only while you have one of the statuses they chose.
 
-1. Ask your administrator which statuses, and which sub-statuses (the second choice some statuses ask for), take calls from your queue. Voxbi Desktop does not show this list.
+1. In the sidebar, select **Queues**, marked **Beta**. On your queue's card, read **Statuses that ring**. It reads **Any status** when your administrator chose none.
 2. In the status changer at the bottom of the sidebar, select one of those statuses.
 3. If a row of sub-status buttons opens, select one your administrator named. If they named none, any one works.
 4. Check that the bottom of the sidebar shows your new status.
 
-Your first queue call is the only sign that it worked. If none comes, see [You get no queue calls](#you-get-no-queue-calls).
+On the **Queues** page, **Agents** on the card then no longer lists you under **Unavailable**. If no queue call comes, see [You get no queue calls](#you-get-no-queue-calls).
 
-To stop taking queue calls, select a status that is not on your administrator's list. The queue then skips you, with no sign in Voxbi Desktop.
+To stop taking queue calls, select a status that is not under **Statuses that ring**. The queue then skips you, and **Agents** lists you under **Unavailable**.
 
 Related: [Set your status](../main-interface/status-and-do-not-disturb.md#set-your-status), [Choose a sub-status](../main-interface/status-and-do-not-disturb.md#choose-a-sub-status), [You get queue calls in every status](#you-get-queue-calls-in-every-status).
 
@@ -40,14 +40,14 @@ Related: [Answer or reject an incoming call](../main-interface/answer-and-manage
 
 ### You get no queue calls
 
-1. Check that your status is one your administrator chose for the queue.
+1. Check that your status is one under **Statuses that ring** on the queue's card on the **Queues** page.
 2. Turn off do not disturb. For how, see [Turn do not disturb on or off](../main-interface/status-and-do-not-disturb.md#turn-do-not-disturb-on-or-off).
-3. Turn off any Always forward: it sends queue calls to its target instead of you. For how, see [Turn a forward off or on](../settings/call-forwards.md#turn-a-forward-off-or-on).
+3. Turn off any Always forward: it sends queue calls to its target instead of you. For how, see [Turn a forward off or on](../settings/call-routing.md#turn-a-forward-off-or-on).
 4. If you still get no queue calls, ask your administrator to check that you are a member of the queue.
 
 ### You get queue calls in every status
 
-Your administrator has chosen no statuses for this queue. Ask your administrator to choose some, or to take you out of the queue.
+The queue's card reads **Any status** under **Statuses that ring**, because your administrator has chosen no statuses for this queue. Ask your administrator to choose some, or to take you out of the queue.
 
 ### The call card shows no Via line
 

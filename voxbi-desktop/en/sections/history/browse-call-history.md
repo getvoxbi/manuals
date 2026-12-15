@@ -62,7 +62,7 @@ macOS asks whether Voxbi may use the microphone as the Mac app starts. The green
 | Person icon with a plus, left of the call button | Saves the number in a new or existing contact. It shows only for a number that is not a colleague's or a saved contact's. |
 | Right-click anywhere on the row | For a call with a number, opens a menu with **Call**, **Video call** and **Copy number**. During a call, the menu also has **Transfer call**. A call with no number has only **Copy name**. |
 
-Related: [Open the details of a call](open-a-call.md#open-the-details-of-a-call), [Save a number as a contact](../contacts/add-and-edit-contacts.md#save-a-number-as-a-contact), [Show your latest calls in the sidebar](../settings/phone.md#show-your-latest-calls-in-the-sidebar).
+Related: [Open the details of a call](open-a-call.md#open-the-details-of-a-call), [Save a number as a contact](../contacts/add-and-edit-contacts.md#save-a-number-as-a-contact), [Show your latest calls in the sidebar](../settings/calling.md#show-your-latest-calls-in-the-sidebar).
 
 ## Scroll back through older calls
 
@@ -79,7 +79,7 @@ A heading with no calls is left out. While **Loading older calls…** shows abov
 | **Last month** | 7 to 30 days ago |
 | **Earlier** | 31 or more days ago, or with no date |
 
-Related: [Filter calls by type and period](#filter-calls-by-type-and-period), [Change your date format](../settings/user.md#change-your-date-format), [You cannot find an older call](#you-cannot-find-an-older-call).
+Related: [Filter calls by type and period](#filter-calls-by-type-and-period), [Change your date format](../settings/general.md#change-your-date-format), [You cannot find an older call](#you-cannot-find-an-older-call).
 
 ## Troubleshooting
 

@@ -28,7 +28,7 @@ The week header (1) shows the week number, the dates and your worked hours. The 
 
 ![Attendance page: date bar with arrows, 12-01 to 12-31, Current period, the pencil-note and plus icons, then Week 51 and Week 50 with days, numbered 1 to 4](images/timepoints-and-corrections-week-days.svg)
 
-Related: [Request a correction](#request-a-correction), [Check your hours and decide on overtime](hours-and-overtime.md), [Attendance is missing from the sidebar](#attendance-is-missing-from-the-sidebar).
+Related: [Request a correction](#request-a-correction), [Check your hours and decide on overtime](hours-and-overtime.md#check-your-worked-hours), [Attendance is missing from the sidebar](#attendance-is-missing-from-the-sidebar).
 
 ## Request a correction
 
@@ -43,7 +43,7 @@ Other right-click entries, such as **Change time** or **Delete status**, open a 
 
 **Correct locations** in the header of one of your days opens a form that gives the timepoints you tick one new location, in one request.
 
-Related: [Withdraw a correction](#withdraw-a-correction), [There is no Correct button](#there-is-no-correct-button), [Approve or reject requests](../management/validations.md).
+Related: [Withdraw a correction](#withdraw-a-correction), [There is no Correct button](#there-is-no-correct-button), [Approve or reject requests](../management/validations.md#approve-or-reject-a-request).
 
 ## Add a timepoint
 
@@ -93,7 +93,7 @@ Related: [Check your corrections](#check-your-corrections), [Request a correctio
 3. Optional: In the comment field, type a note.
 4. Select **Add travel time**. The message "Travel time added" shows the minutes and the day.
 
-Related: [Travel time is missing or refused](#travel-time-is-missing-or-refused), [Check your hours and decide on overtime](hours-and-overtime.md).
+Related: [Travel time is missing or refused](#travel-time-is-missing-or-refused), [Check your hours and decide on overtime](hours-and-overtime.md#check-your-worked-hours).
 
 ## Troubleshooting
 

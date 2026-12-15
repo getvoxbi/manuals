@@ -22,7 +22,7 @@ The AI writes each memo as one text. While the AI works, the note shows a step s
 
 ![The Memos board with four yellow notes, newest first: the newest reads Transcribing, and each note has a three-dot icon in its top right corner.](images/read-and-edit-memos-board.svg)
 
-Related: [Record a memo](record-a-memo.md), [Edit a memo](#edit-a-memo).
+Related: [Record a memo](record-a-memo.md#record-from-the-memos-page), [Edit a memo](#edit-a-memo).
 
 ## Edit a memo
 
@@ -132,11 +132,11 @@ If **Experimental** has no **Voice memos**, Memos is not available for your acco
 
 While a note shows a step such as **Transcribing**, the Memos page checks for its text every 20 seconds for 3 minutes, then every minute. If the AI fails, the memo leaves the board.
 
-Related: [Record a memo](record-a-memo.md).
-
 ### The board reads Voice memos could not load
 
 1. Check your network connection.
 2. Select **Try again** on the board. Your memos show on the board.
 
 When the board says your session expired, it has no **Try again** button.
+
+Related: [Record a memo](record-a-memo.md#record-from-the-memos-page).

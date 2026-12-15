@@ -19,7 +19,7 @@ locale: en
 6. Optional: In **Year** view, select **Legend** next to **Months** to see what each color and pattern means.
 7. Optional: In **Year** view, select a month name. That month opens in **Month** view.
 
-In a narrow window, away from the current month, the header holds the views (1), **Calendars** (3) and **Today** (4). **My calendar** and **Company** (2) show if your account is linked to Tempus.
+In a narrow window, away from the current month, the header holds the views (1), **Calendars** (3) and **Today** (4). **My calendar** and **Company** (2) show if your company set you up for time and attendance.
 
 ![Calendar header in a narrow window with the Week, Month and Year buttons, My calendar and Company, Calendars and Today, numbered 1 to 4](images/view-your-calendar-vyc-header.svg)
 
@@ -48,7 +48,7 @@ Related: [Switch between week, month and year](#switch-between-week-month-and-ye
 ## See who is off or working from home
 
 1. In the header, select **Month**.
-2. If **Tempus** is in your main sidebar, select **Company**, right of **Year** or above the date title. The grid marks each day a colleague is off or works from home, with the name at the start of each week's band.
+2. If your company set you up for time and attendance, select **Company**, right of **Year** or above the date title. The grid marks each day a colleague is off or works from home, with the name at the start of each week's band.
 3. Read the colored bars:
 
    | Bar | Means |
@@ -69,20 +69,20 @@ With two departments chosen in **Departments** (2), the button right of **Compan
 
 ![Company view panel open under the Sales +1 button, with Company, Departments and Show all entries numbered 1 to 3](images/view-your-calendar-vyc-company.svg)
 
-Related: [Ask for time off](../calendar/request-time-off.md#ask-for-time-off), [Request home office days](../calendar/home-office.md).
+Related: [Ask for time off](request-time-off.md#ask-for-time-off), [Request home office days](home-office.md#request-days).
 
 ## View a colleague's calendar
 
 If you approve absence, home office or correction requests, you can open the calendars of the colleagues you approve for.
 
-1. Select the menu with your avatar, below **New Request** in the calendar sidebar. With the calendar sidebar folded or missing at the left, it sits in the row above the date title.
+1. Select the menu with your avatar, below **New request** in the calendar sidebar. With the calendar sidebar folded or missing at the left, it sits in the row above the date title.
 2. Optional: Type part of a name in **Search a colleague**.
-3. Select one or more colleagues. The calendar shows their absences, home office days and public holidays, and hides **New Request** and **Company**.
-4. Select **My calendar** in the same menu, or the cross icon above the menu in the calendar sidebar. Your own calendar and **New Request** show again.
+3. Select one or more colleagues. The calendar shows their absences, home office days and public holidays, and hides **New request** and **Company**.
+4. Select **My calendar** in the same menu, or the cross icon above the menu in the calendar sidebar. Your own calendar and **New request** show again.
 
 With two or more colleagues, only **Month** view is available and each bar shows a name.
 
-Related: [Open a request in the calendar](../management/validations.md), [See who is off or working from home](#see-who-is-off-or-working-from-home).
+Related: [Open a request in the calendar](../management/validations.md#see-a-request-on-the-team-calendar), [See who is off or working from home](#see-who-is-off-or-working-from-home).
 
 ## Show or hide a calendar
 
@@ -107,18 +107,18 @@ Related: [Add a calendar from a link](add-calendars.md#add-a-calendar-from-a-lin
 
 ### There is no Calendar in your sidebar
 
-**Calendar** shows in the Mac app, or if you are in Tempus, your company connected Microsoft Teams, or its Voxbi offers calendar links.
+**Calendar** shows in the Mac app. It also shows if your company set you up for time and attendance, connected Microsoft Teams, or offers calendar links in Voxbi.
 
-1. Ask your administrator to link your account to Tempus.
+1. Ask your administrator to set you up for time and attendance.
 2. If **Calendar** is still missing, ask your administrator about Microsoft Teams and calendar links.
 
 ### There is no Company button
 
-**Company** shows only in **Month** view, on your own calendar, after your account is linked to Tempus.
+**Company** shows only in **Month** view, on your own calendar, after your company set you up for time and attendance.
 
 1. In the header, select **Month**.
 2. If you view a colleague's calendar, select **My calendar** in the menu that lists colleagues.
-3. If **Tempus** is not in your main sidebar, ask your administrator to link your account to Tempus.
+3. If the main sidebar has no **Tempus**, **Attendance** or **Management**, ask your administrator to set you up for time and attendance.
 
 ### Meetings or added calendars are missing
 
@@ -133,5 +133,5 @@ Related: [Add a calendar from a link](add-calendars.md#add-a-calendar-from-a-lin
 
 A banner above the calendar shows the message.
 
-1. For "You do not have permission to view the company calendar", ask your administrator to check your employee record in Tempus.
+1. For "You do not have permission to view the company calendar", ask your administrator to check your employee record.
 2. For "Could not load the company calendar", select **My calendar**, then **Company** again.

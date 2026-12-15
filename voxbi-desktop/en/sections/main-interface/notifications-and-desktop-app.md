@@ -21,8 +21,6 @@ When Voxbi loses its connection to the phone system for more than 6 seconds, a n
 
 During a call, a notice next to the timer, such as **Reconnecting call…**, means the call has a problem. If Voxbi cannot fix it, the call ends with **Call ended: the connection could not be restored**: call the person back.
 
-If Voxbi finds an audio problem on your network or your last call, an amber or red icon appears in the top bar. It sits right of the do not disturb button. Select it to open **Diagnostics**.
-
 Related: [Run the diagnostic tests](../settings/diagnostics.md#run-the-diagnostic-tests), [Copy a report for your administrator](../settings/diagnostics.md#copy-a-report-for-support).
 
 ## Answer from the call popup
@@ -40,7 +38,7 @@ Look for **Answer** and **Reject** (1) and **Open app** (2).
 2. After you answer, the popup shows **Mute**, **Hold** and **Hang up** in place of **Answer** and **Reject**.
 3. Optional: To go back to the Voxbi window, for example to manage several calls, select **Open app**.
 
-To stop the popup from opening, in the top bar select **Settings** (the gear icon) > **Phone**. Turn off the **Open the call popup automatically** switch, which is on by default. It stays off after a restart, and calls still ring in Voxbi.
+To stop the popup from opening, in the top bar select **Settings** (the gear icon) > **Alerts and sounds**. Turn off the **Open the call popup automatically** switch, which is on by default. It stays off after a restart, and calls still ring in Voxbi.
 
 Related: [Answer or reject an incoming call](answer-and-manage-calls.md#answer-or-reject-an-incoming-call), [Hold, mute and end a call](answer-and-manage-calls.md#hold-mute-and-end-a-call), [Handle several calls at once](answer-and-manage-calls.md#handle-several-calls-at-once), [The call popup does not open](#the-call-popup-does-not-open).
 
@@ -66,6 +64,7 @@ Closing the Voxbi window does not quit Voxbi. The Voxbi icon stays in the macOS 
    | **Open** | Brings back the Voxbi window. Double-clicking the icon does the same. |
    | **Search** | Opens search, to find colleagues, contacts and calls. |
    | **Make call** | Opens a small window where you dial a number. |
+   | **Record a voice memo** | Starts a recording. If a submenu opens, select an entry in it. Shown only when voice memos are on for you. |
    | **Answer call** | Answers the ringing call. Shown while a call rings. |
    | **Hang up** | Ends your call. Shown while you are on one call. |
    | Your status, or **No status set** | Opens your statuses. Select one to set it. |
@@ -89,15 +88,14 @@ The shortcuts work while Voxbi is in the background or its window is closed.
 
 Or select a number in any app, then in the menu bar choose that app's name > Services > Call with Voxbi. Voxbi calls it at once, without asking.
 
-To change a key, use the key button (1) of the shortcut.
+To change a key, use the key button of the shortcut.
 
-![Keyboard shortcuts in Settings, with the key button of Call selected number marked.](images/notifications-and-desktop-app-shortcuts-rows.svg)
-
-1. In the top bar, select **Settings** (the gear icon), then select **Phone**.
+1. In the top bar, select **Settings** (the gear icon), then select **Shortcuts and automation**.
 2. Scroll to **Keyboard shortcuts**.
 3. Select the key button of the shortcut. It reads **Press a key**.
 4. Press the new combination, or Escape to cancel. F1 to F12 work alone; a letter or number needs Command, Control, Option or Shift.
 5. If **Not available** appears next to the key button, read the message under the row, then select a key under **Try one of these**.
+6. Optional: Under **In a meeting**, turn **Single-key shortcuts** off or on. They are Space to talk and `?` to show the list of meeting shortcuts.
 
 The key button now shows your new combination, and it works at once.
 
@@ -108,12 +106,12 @@ Related: [Call a number you selected](make-calls.md#call-a-number-you-selected),
 Voxbi checks for a new version at launch and every 30 minutes until it finds one, then opens **Update available**. After **Later**, it opens again only after a restart or when you check yourself:
 
 1. Finish any call you are on.
-2. In the top bar, select **Settings** (the gear icon) > **About**, then select **Check for updates**.
+2. In the top bar, select **Settings** (the gear icon) > **Help and feedback**, then select **Check for updates**.
 3. When **Update available** opens, select **Update now**. Voxbi installs the update and restarts.
 
-To confirm, find the version **Update available** named in **Settings** > **About**.
+To confirm, find the version **Update available** named in the version line at the top of **Settings** > **Help and feedback**.
 
-Related: [Read the release notes](../settings/about-and-feedback.md#read-the-release-notes), [Check your version and updates](../settings/about-and-feedback.md#check-your-version-and-updates), [The update does not install](#the-update-does-not-install).
+Related: [Read the release notes](../settings/help-and-feedback.md#read-the-release-notes), [Check your version and updates](../settings/help-and-feedback.md#check-your-version-and-updates), [The update does not install](#the-update-does-not-install).
 
 ## Troubleshooting
 
@@ -122,25 +120,25 @@ Related: [Read the release notes](../settings/about-and-feedback.md#read-the-rel
 The Voxbi window is open, or the popup is turned off.
 
 1. Close or minimize the Voxbi window, even if it is behind other windows.
-2. In **Settings** (the gear icon) > **Phone**, turn on **Open the call popup automatically**.
+2. In **Settings** (the gear icon) > **Alerts and sounds**, turn on **Open the call popup automatically**.
 
 ### Incoming or missed calls show no banner
 
 macOS is blocking notifications from Voxbi.
 
-1. In the top bar, select **Settings** (the gear icon), then select **Phone**.
-2. In **Call notifications**, select **Open notification settings**. The Notifications page of macOS System Settings opens.
+1. In the top bar, select **Settings** (the gear icon), then select **Alerts and sounds**.
+2. In **Incoming call banner**, select **Open notification settings**. The Notifications page of macOS System Settings opens.
 3. In its list of apps, select Voxbi.
 4. Allow notifications, and set the alert style to Banners or Alerts, not None.
-5. Go back to Voxbi. **Call notifications** disappears when banners work again.
+5. Go back to Voxbi. **Incoming call banner** disappears when banners work again.
 
-If the text under **Call notifications** says your organization turned notifications off, ask your administrator.
+If the text under **Incoming call banner** says your organization turned notifications off, ask your administrator.
 
 ### A shortcut does nothing
 
 Another app holds the key, or macOS does not let Voxbi read your selection.
 
-1. In **Settings** > **Phone** > **Keyboard shortcuts**, look for **Not available** on the shortcut.
+1. In **Settings** > **Shortcuts and automation** > **Keyboard shortcuts**, look for **Not available** on the shortcut.
 2. If it is there, select the key button and press another combination.
 3. If **Open Accessibility settings** shows above the shortcuts, select it and turn Voxbi on. This lets Voxbi read text you select in other apps.
 
@@ -149,4 +147,4 @@ Another app holds the key, or macOS does not let Voxbi read your selection.
 During a call, **Update now** fails with "The update could not be installed."
 
 1. Finish your call.
-2. Select **Update now** again, or **Check for updates** in **Settings** > **About**.
+2. Select **Update now** again, or **Check for updates** in **Settings** > **Help and feedback**.

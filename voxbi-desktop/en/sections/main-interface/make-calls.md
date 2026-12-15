@@ -59,19 +59,19 @@ Related: [Dial a number](#dial-a-number), [Turn do not disturb on or off](status
 
 This works in the Mac app only, not in a web browser.
 
-1. In the top bar, select **Settings** (the gear icon at the right), then select **Phone**.
+1. In the top bar, select **Settings** (the gear icon at the right), then select **Shortcuts and automation**.
 2. Under **Keyboard shortcuts**, if a box titled **Accessibility permission needed** shows, select **Open Accessibility settings** in it. System Settings opens.
 3. In System Settings, enable Voxbi under Privacy & Security, then Accessibility. If Voxbi is missing there, add it with the `+` button.
 4. In another app, select the number, or copy it.
 5. Press `Cmd+Shift+F8`. Voxbi comes to the front and opens **Call number?** with the number.
 6. Check the number, then select **Call**. A call card marked **Calling** appears at the top right under the top bar.
 
-Related: [Set keyboard shortcuts](notifications-and-desktop-app.md#set-keyboard-shortcuts), [Open phone links in Voxbi](../settings/phone.md#open-phone-links-in-voxbi).
+Related: [Set keyboard shortcuts](notifications-and-desktop-app.md#set-keyboard-shortcuts), [Open phone links in Voxbi](../settings/calling.md#open-phone-links-in-voxbi).
 
 ## Call back from your latest calls
 
-1. In the top bar, select **Settings** (the gear icon at the right), then select **Phone**.
-2. Turn on the **Latest calls** switch. Once your history has a call, **Latest calls** shows near the bottom of the sidebar, above the status changer.
+1. In the top bar, select **Settings** (the gear icon at the right), then select **Calling**.
+2. Turn on the **Latest calls in the sidebar** switch. Once your history has a call, **Latest calls** shows near the bottom of the sidebar, above the status changer.
 3. In **Latest calls**, select the person. A menu opens.
 4. Select **Call**. A call card marked **Calling** appears at the top right under the top bar.
 
@@ -79,7 +79,7 @@ With **Latest calls** turned on, the first call (1) has its menu open with **Cal
 
 ![Latest calls at the bottom of the sidebar, with the menu of the first call open and Call marked 2](images/make-calls-latest-calls.svg)
 
-Related: [Show your latest calls in the sidebar](../settings/phone.md#show-your-latest-calls-in-the-sidebar), [Call back from the history](../history/browse-call-history.md#call-back-from-the-history).
+Related: [Show your latest calls in the sidebar](../settings/calling.md#show-your-latest-calls-in-the-sidebar), [Call back from the history](../history/browse-call-history.md#call-back-from-the-history).
 
 ## Troubleshooting
 
@@ -109,14 +109,14 @@ The sidebar is collapsed to a strip of icons, or calls are off for your account.
 | Message | What to do |
 |---|---|
 | `No call to pick up from another device` | Answer the call on your other device, then dial `###`. |
-| `You cannot pick up calls for extension {number}` | Ask your administrator to let you pick up this colleague's calls. |
-| `Voxbi does not know the code {code}` | Dial `###` alone, with nothing after it. |
+| `You cannot pick up calls for extension 104` | Ask your administrator to let you pick up this colleague's calls. |
+| `Voxbi does not know the code ###123` | Dial `###` alone, with nothing after it. |
 
 ### `Cmd+Shift+F8` does not call the selected number
 
 Without Accessibility permission, Voxbi offers the text you last copied, not your selection.
 
-1. If **Accessibility permission needed** shows in **Settings** > **Phone**, select **Open Accessibility settings**. In System Settings, enable Voxbi under Privacy & Security, then Accessibility.
+1. If **Accessibility permission needed** shows in **Settings** > **Shortcuts and automation**, select **Open Accessibility settings**. In System Settings, enable Voxbi under Privacy & Security, then Accessibility.
 2. Select or copy the number again, then press `Cmd+Shift+F8`.
 
 Related: [Copy a report for your administrator](../settings/diagnostics.md#copy-a-report-for-support), [A shortcut does nothing](notifications-and-desktop-app.md#a-shortcut-does-nothing).

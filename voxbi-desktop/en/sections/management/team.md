@@ -25,7 +25,7 @@ The view menu (1) reads **Employees**, and a round badge (2) counts the requests
 
 ![The Employees list: the view menu (1) and people by department, with a round badge 3 on Léa Martin (2).](images/team-employees-list.svg)
 
-Related: [Open their page](#open-their-page), [Approve or reject requests](validations.md).
+Related: [Open their page](#open-their-page), [Approve or reject requests](validations.md#approve-or-reject-a-request).
 
 ## Open their page
 
@@ -54,7 +54,7 @@ In the left panel, the page menu (1) reads **Attendance**, the period total and 
 
 If a person forgets to clock out, Voxbi by default leaves the timepoint open, and your administrator can change that. An open timepoint counts for at most 8 hours, within its start day.
 
-Related: [Check and fix your clock-ins](../attendance/timepoints-and-corrections.md), [Check your hours and decide on overtime](../attendance/hours-and-overtime.md).
+Related: [Check and fix your clock-ins](../attendance/timepoints-and-corrections.md#see-your-clock-ins), [Check your hours and decide on overtime](../attendance/hours-and-overtime.md#check-your-worked-hours).
 
 ## Check their absences and balance
 
@@ -64,7 +64,7 @@ Related: [Check and fix your clock-ins](../attendance/timepoints-and-corrections
 4. Optional: For a table of the year, select **Overview** right of the page menu. The **Overview** dialog opens, with **Export** at the top when the year has data.
 5. Optional: To see another year, select the left or right arrow beside the year in the dialog.
 
-Related: [Request time off](../calendar/request-time-off.md), [Check your team's hours and calendar settings](team-absence-and-hours.md).
+Related: [Request time off](../calendar/request-time-off.md#ask-for-time-off), [Check your team's hours and calendar settings](team-absence-and-hours.md#check-your-teams-hours).
 
 ## Troubleshooting
 
@@ -88,4 +88,4 @@ The list leaves out you and people who are not active.
 Only the person can ask for a correction of their own timepoints.
 
 1. Ask the person to request the correction from their own Attendance page.
-2. When the request reaches you, decide it as in [Approve or reject requests](validations.md).
+2. When the request reaches you, decide it as in [Approve or reject requests](validations.md#approve-or-reject-a-request).

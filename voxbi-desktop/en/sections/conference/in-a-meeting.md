@@ -4,26 +4,22 @@ manual: voxbi-desktop
 section: conference
 roles: [user]
 applies_to: { app: Voxbi Desktop, platforms: [web, macos], min_version: "" }
-index: [video meeting, video call, mute your microphone, turn off your camera, share your screen, meeting chat, raise your hand, blur your background, leave a meeting]
+index: [video meeting, video call, mute your microphone, turn off your camera, share your screen, meeting chat, raise your hand, blur your background, keyboard shortcuts, leave a meeting]
 legal: []
 locale: en
 ---
 
 ## Check your camera and microphone before joining
 
-On the card, find the microphone and camera icons (1), the device buttons (2), the level bar and **Test audio** (3), and **Join** (4).
-
-![Card before joining, here with the camera turned off: 1 microphone and camera icons, 2 device buttons, 3 level bar and Test audio, 4 Join](images/in-a-meeting-prejoin.svg)
-
 1. In the sidebar, select **Conference**, then select **Join** on the card of a room that has started. A card with a preview of your camera opens in the content area.
 2. Allow your camera and microphone if your browser or macOS asks whether Voxbi may use them.
-3. Optional: To use another device, select the microphone, speaker or camera button under the preview (2), then select a device in the list.
-4. Optional: To join with your camera or microphone off, select its icon at the bottom left of the preview (1). The icon turns red and crossed out.
-5. Speak and watch the level bar under the device buttons (3). The text under it reads "Your microphone is picking you up."
+3. Optional: To use another device, select a device name under the preview, then select a device in the list.
+4. Optional: To join with your microphone or camera off, turn off the switch beside it.
+5. Speak and watch the level bar under the device rows. The text under it changes from "Say something to test your microphone." to "Your microphone is working."
 6. Optional: To hear yourself, select **Test audio** at the right of the level bar and speak. The button now reads **Stop test**, so select it when you are done.
-7. Select **Join** (4) at the bottom right of the card. The meeting opens with a toolbar along its bottom.
+7. Select **Join** at the bottom right of the card. The meeting opens with a toolbar along its bottom.
 
-The microphone and speaker you pick here also become your devices for later calls.
+Voxbi saves the microphone and speaker you pick here as your devices, and the next waiting room opens on them.
 
 Related: [Join a room](find-and-join-rooms.md#join-a-room), [Join from an invitation](conference-invitations.md#join-from-an-invitation).
 
@@ -31,13 +27,14 @@ Related: [Join a room](find-and-join-rooms.md#join-a-room), [Join from an invita
 
 1. In the toolbar, select the microphone icon or the camera icon at its left end. When it is off, the icon is red and crossed out.
 2. Optional: To use another device, select the small arrow right of the icon, then select a device under **Microphone**, **Speaker** or **Camera**. A check mark moves to it.
-3. Optional: To blur your background or reduce noise, select the gear icon left of **Leave**. A menu opens with **Noise cancellation**, **Slight blur** and **Blur**.
-4. Select **Slight blur**, **Blur** or **Noise cancellation**. A colored border or switch shows what is on.
-5. Press Escape. The menu closes.
+3. Optional: Select the gear icon (**Meeting settings**) left of **Leave**. On **Audio**, turn on **Noise cancellation**, or turn off **Tell me when I talk while muted**, the reminder at the microphone button.
+4. Optional: To blur your background, select **Video**, then **Slight blur** or **Blur** under **Background blur**.
+5. Optional: To see the keyboard shortcuts, select **General**, then **Keyboard shortcuts**.
+6. Close the dialog.
 
 Blur and **Noise cancellation** are off again each time you join.
 
-Related: [Your camera or microphone does not turn on](#your-camera-or-microphone-does-not-turn-on), [Save a pair of devices](../settings/audio.md#save-a-pair-of-devices).
+Related: [Your camera or microphone does not turn on](#your-camera-or-microphone-does-not-turn-on), [Save a pair of devices](../settings/audio-and-devices.md#save-a-pair-of-devices).
 
 ## Share your screen
 
@@ -57,9 +54,9 @@ Related: [Turn your camera and microphone on or off](#turn-your-camera-and-micro
 4. Optional: To lower your hand, select the hand icon again.
 5. Select the icon of two people again. The panel closes.
 
-When other people raise a hand, a number on the icon of two people counts them.
+When other people raise a hand, a number on the icon of two people counts them. If guests wait to enter, a host sees **Waiting to join** with **Accept**, **Keep waiting** and **Reject** for each guest.
 
-Related: [Invite colleagues](create-a-conference.md#invite-colleagues), [Chat during a meeting](#chat-during-a-meeting).
+Related: [Invite people during a meeting](manage-a-room.md#invite-people-during-a-meeting), [Chat during a meeting](#chat-during-a-meeting).
 
 ## Chat during a meeting
 
@@ -85,7 +82,7 @@ Related: [Leave a meeting](#leave-a-meeting), [Chat during a meeting](#chat-duri
 
 In the toolbar, select **Leave** at the right end, or the red phone icon at the right end of the small window's toolbar. You leave at once, with no confirmation, and the meeting goes on for the others.
 
-In a room you created, the gear icon also has **End meeting for all**, which ends it for everyone at once.
+In a room you created, the arrow right of **Leave** opens a menu with **End meeting for all**. A dialog asks "End the meeting for everyone?" before it ends the meeting.
 
 Related: [Keep a meeting open in a small window](#keep-a-meeting-open-in-a-small-window), [Find a room](find-and-join-rooms.md#find-a-room).
 
@@ -93,11 +90,10 @@ Related: [Keep a meeting open in a small window](#keep-a-meeting-open-in-a-small
 
 ### Your camera or microphone does not turn on
 
-Your browser or macOS blocks it, and the meeting shows no message. Before you join, the card then says that access was denied.
+Your browser or macOS blocks it, and the card before the meeting says **Microphone blocked** or **Camera blocked**. In the meeting, a card says "Camera access is blocked" or "Microphone access is blocked".
 
 1. Allow it: see [Microphone](../getting-started/permissions.md#microphone) or [Camera](../getting-started/permissions.md#camera) in Permissions.
-2. In the toolbar, select **Leave**.
-3. Join the room again. On the card before the meeting, the icons are no longer red.
+2. Select **Try again**. The notice goes away.
 
 ### The meeting says "This room is locked"
 
@@ -111,7 +107,7 @@ A host locked the room, and you cannot enter until a host unlocks it.
 A host of the room did not let you in.
 
 1. Ask a host, such as the person who created the room, to let you in.
-2. Select **Try again**.
+2. Select **Ask again**.
 
 ### The meeting says "Could not connect to the meeting"
 

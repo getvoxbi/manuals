@@ -10,7 +10,7 @@ locale: en
 ---
 
 > [!NOTE]
-> Only a validator or a person who manages schedules sees **Management** in the sidebar. It also needs **Tempus version** set to `v2`, in Settings under **Experimental**, near the bottom of the list on the left.
+> Only a validator sees **Management** in the sidebar. It also needs **Tempus version** set to `v2`, in Settings under **Experimental**, near the bottom of the list on the left.
 
 ## Check your team's hours
 
@@ -26,7 +26,7 @@ locale: en
 
 | Column | What it shows |
 |---|---|
-| Each day or week | Time worked, or "–" for none. Where time is required, "/" and the required time follow. The person's work schedule sets the required time, and public holidays and approved absence lower it. With **Days** selected, the cell hides the required time. The bar turns green when the required time is reached. |
+| Each day or week | Time worked, or "–" for none. Where time is required, "/" and the required time follow. The person's work shift sets the required time, and public holidays and approved absence lower it. With **Days** selected, the cell hides the required time. The bar turns green when the required time is reached. |
 | **Total** | Time worked and time required over the whole range. |
 | **Missing** | Time required minus time worked. A check mark means nothing is missing. |
 
@@ -36,7 +36,7 @@ After you select the left arrow (1) once, **Back to current** (2) shows after th
 
 ![The Hours table for last week: the left arrow (1), Back to current (2) and the dates (3), above one row per person.](images/team-absence-and-hours-hours-week.svg)
 
-Related: [Check a person's attendance and absences](team.md), [Check your hours and decide on overtime](../attendance/hours-and-overtime.md).
+Related: [Check a person's attendance and absences](team.md#check-their-absences-and-balance), [Check your hours and decide on overtime](../attendance/hours-and-overtime.md#check-your-worked-hours).
 
 ## Set the week start and weekends of the team calendar
 
@@ -51,13 +51,13 @@ The change saves at once and applies to the calendar in **Management** and to th
 
 ![The Calendar card in Settings, General: Week starts on with Monday selected (1) and the Hide weekends switch turned off (2).](images/team-absence-and-hours-settings-calendar.svg)
 
-Related: [Approve or reject requests](validations.md), [View your calendar and who is off](../calendar/view-your-calendar.md).
+Related: [Approve or reject requests](validations.md#approve-or-reject-a-request), [View your calendar and who is off](../calendar/view-your-calendar.md#see-who-is-off-or-working-from-home).
 
 ## Troubleshooting
 
 ### Management is missing from the sidebar
 
-Only a validator or a person who manages schedules sees **Management**.
+Only a validator sees **Management**.
 
 1. If the sidebar shows **Tempus**, set **Tempus version** to `v2` in Settings, under **Experimental**.
 2. If the sidebar shows **Attendance**, ask your administrator to make you a validator for a kind of request.

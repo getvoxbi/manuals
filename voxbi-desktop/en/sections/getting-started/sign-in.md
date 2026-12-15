@@ -45,7 +45,7 @@ Related: [Reset a forgotten password](#reset-a-forgotten-password), [Sign in wit
 
 In the Mac app, sign in with your new password.
 
-Related: [Sign in with a verification code](#sign-in-with-a-verification-code), [Change your password](../settings/user.md#change-your-password), [No email arrives](#no-email-arrives).
+Related: [Sign in with a verification code](#sign-in-with-a-verification-code), [Change your password](../settings/account.md#change-your-password), [No email arrives](#no-email-arrives).
 
 ## Sign in with a verification code
 

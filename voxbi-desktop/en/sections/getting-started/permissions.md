@@ -27,7 +27,7 @@ To allow it after you blocked it:
 
 If the row says access is blocked, select **Open system settings** on it (Mac app) or repeat step 2. If it says no working microphone was found, connect one and select **Run again**.
 
-Related: [Dial a number](../main-interface/make-calls.md#dial-a-number), [Answer or reject an incoming call](../main-interface/answer-and-manage-calls.md#answer-or-reject-an-incoming-call), [Test your microphone and speakers](../settings/audio.md#test-your-microphone-and-speakers), [Run the diagnostic tests](../settings/diagnostics.md#run-the-diagnostic-tests).
+Related: [Dial a number](../main-interface/make-calls.md#dial-a-number), [Answer or reject an incoming call](../main-interface/answer-and-manage-calls.md#answer-or-reject-an-incoming-call), [Test your microphone and speakers](../settings/audio-and-devices.md#test-your-microphone-and-speakers), [Run the diagnostic tests](../settings/diagnostics.md#run-the-diagnostic-tests).
 
 ## Camera
 
@@ -73,14 +73,12 @@ In a browser, if you blocked notifications, the browser does not ask again. Open
 
 On the Mac app, to allow them after you blocked them:
 
-1. Select **Open notification settings** on the **Call banners are not being shown** banner, or from the gear icon > **Phone** > **Call notifications** (1). That row is there only while the Mac blocks Voxbi banners.
-
-   ![The Call notifications row in Settings, Phone, saying notifications are turned off for Voxbi, with the Open notification settings button marked 1](images/permissions-call-notifications-row.svg)
+1. Select **Open notification settings** on the **Call banners are not being shown** banner, or from the gear icon > **Alerts and sounds** > **Incoming call banner**. That row is there only while the Mac blocks Voxbi banners.
 
 2. In System Settings > Notifications, select Voxbi and switch on Allow notifications.
 3. Choose Banners or Alerts. Alerts stay on screen until you answer.
 
-When you return to Voxbi, the **Call notifications** row is gone. If banners still do not show, check that Focus and Do Not Disturb are off on your Mac.
+When you return to Voxbi, the **Incoming call banner** row is gone. If banners still do not show, check that Focus and Do Not Disturb are off on your Mac.
 
 Related: [Incoming or missed calls show no banner](../main-interface/notifications-and-desktop-app.md#incoming-or-missed-calls-show-no-banner), [Get notified when a colleague is available](../voxbi/colleague-actions.md#get-notified-when-a-colleague-is-available), [Set meeting reminders](../calendar/meetings-and-reminders.md#set-meeting-reminders).
 

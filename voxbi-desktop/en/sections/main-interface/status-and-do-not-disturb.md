@@ -37,7 +37,7 @@ The do not disturb button (1) in the top bar, turned on.
 
 Do not disturb stays on until you turn it off. Your status stays as it is, and colleagues see a do not disturb mark next to your name.
 
-When someone calls your extension or one of your work numbers, none of your phones rings. A forward labeled Always or On DND in [Call forwards](../settings/call-forwards.md) still sends the call on, except to voicemail.
+When someone calls your extension or one of your work numbers, none of your phones rings. A forward labeled Always or On DND in [Call forwards](../settings/call-routing.md) still sends the call on, except to voicemail.
 
 Otherwise a colleague hears a message that you are on do not disturb, and an outside caller is cut off with no message. Call handling set up by your administrator overrides this.
 

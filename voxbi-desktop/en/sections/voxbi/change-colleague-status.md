@@ -10,7 +10,7 @@ locale: en
 ---
 
 > [!NOTE]
-> By default, colleague cards have no **Change status** item. On the Voxbi page, it shows only for colleagues whose absences, home office or time corrections you approve. You approve them in **Management**, which needs **Tempus version** set to `v2`, as in [There is no Management in the sidebar](../management/team.md#there-is-no-management-in-the-sidebar). Queue managers can change a queue member's status on the **Queues** page, without a comment field.
+> By default, colleague cards have no **Change status** item. On the **Voxbi** page, it shows only for colleagues whose absences, home office or time corrections you approve. You approve them in **Management**, which needs **Tempus version** set to `v2`, as in [There is no Management in the sidebar](../management/team.md#there-is-no-management-in-the-sidebar). Queue managers can change a queue member's status on the **Queues** page, without a comment field.
 
 ## Set a new status for a colleague
 
@@ -22,18 +22,19 @@ locale: en
 
 4. Select the new status. A border marks your choice.
 5. If sub-status buttons appear, select one. Point to an icon to read its name.
-6. Optional: In **Add a comment**, type why you changed the status. Voxbi puts `Status changed by` and your name in front, even when you leave it empty.
-7. Select **Apply**. **Status changed** shows under the comment field, and the dialog closes.
+6. Optional: If **Choose a location** shows, select it, then select a location for the colleague. It shows only when your company uses locations.
+7. Optional: In **Add a comment**, type why you changed the status. Voxbi puts `Status changed by` and your name in front, even when you leave it empty.
+8. Select **Apply**. **Status changed** shows under the comment field, and the dialog closes.
 
 The new status starts now, and call queues and call flows use it. Your colleague reads your comment under the timepoint on their **Attendance** page, and you read it with **View employee** in their card menu, then **Attendance** in the page menu.
 
-Related: [Nothing happens when you select Change status](#nothing-happens-when-you-select-change-status), [Set your status](../main-interface/status-and-do-not-disturb.md#set-your-status), [Ask for a correction](../attendance/timepoints-and-corrections.md), [Review an employee's timepoints and hours](../management/team.md).
+Related: [Nothing happens when you select Change status](#nothing-happens-when-you-select-change-status), [Set your status](../main-interface/status-and-do-not-disturb.md#set-your-status), [Ask for a correction](../attendance/timepoints-and-corrections.md#request-a-correction), [Review an employee's timepoints and hours](../management/team.md#check-their-clock-ins-and-hours).
 
 ## Troubleshooting
 
 ### You do not see Change status
 
-On the Voxbi page, **Change status** shows only if you approve absences, home office or time corrections, and only for colleagues assigned to you. Ask your administrator to let you approve time corrections for this colleague.
+On the **Voxbi** page, **Change status** shows only if you approve absences, home office or time corrections, and only for colleagues assigned to you. Ask your administrator to let you approve time corrections for this colleague.
 
 ### Failed to change status
 
@@ -44,7 +45,7 @@ Changing a status needs approval of this colleague's time corrections, and they 
 
 ### Nothing happens when you select Change status
 
-The dialog opens only on the Voxbi and **Queues** pages. From search results on other pages, nothing opens right away.
+The dialog opens only on the **Voxbi** and **Queues** pages. From search results on other pages, nothing opens right away.
 
 1. In the sidebar, select **Voxbi** (the two-people icon).
 2. If the **Changing status** dialog from your earlier try opens, select **Cancel**.

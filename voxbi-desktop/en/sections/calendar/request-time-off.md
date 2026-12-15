@@ -33,7 +33,7 @@ locale: en
 
 A click on a day in the month grid, or a drag across days, opens the same dialog with those days filled in. The **Absences** card under **My stats** shows the request as pending until your validator for this kind of request decides.
 
-Related: [Check or withdraw a request](#check-or-withdraw-a-request), [Request home office days](home-office.md).
+Related: [Check or withdraw a request](#check-or-withdraw-a-request), [Request home office days](home-office.md#request-days).
 
 ## Read your absence balance
 
@@ -44,14 +44,14 @@ Related: [Check or withdraw a request](#check-or-withdraw-a-request), [Request h
 
 The overtime line at the bottom of the card is your overtime balance, not your leave.
 
-Related: [Check your hours and decide on overtime](../attendance/hours-and-overtime.md).
+Related: [Check your hours and decide on overtime](../attendance/hours-and-overtime.md#check-your-overtime-balance).
 
 ## Check or withdraw a request
 
 1. In the panel left of the calendar, open the **Calendar** menu and select **Absence**.
 2. Find your request. Requests that wait are at the top under **Waiting for approval**, and your absences of the year follow by month.
 3. To withdraw a request that waits, select the X on its row in the month list.
-4. In **Cancel request**, select **Cancel request**. The dialog closes, and the request leaves **Waiting for approval**.
+4. In **Cancel request**, select **Cancel request**, or **Keep** to leave the request as it is. The dialog closes, and a withdrawn request leaves **Waiting for approval**.
 
 Each row of the month list shows its status, such as **Pending**, except an accepted absence.
 
@@ -60,7 +60,7 @@ Related: [Remove an accepted absence](#remove-an-accepted-absence).
 ## Remove an accepted absence
 
 1. In the **Absence** panel, select the trash can on the absence's row.
-2. In **Remove absence**, select **Remove absence**.
+2. In **Remove absence**, select **Remove absence**, or **Keep** to leave the absence as it is.
 
 Until your validator for this kind of request decides, the row shows a pending status and the days stay booked. To keep the absence, select the X on that row and confirm.
 

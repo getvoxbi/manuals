@@ -11,15 +11,15 @@ locale: en
 
 ## Open the details of a call
 
-Recordings, summaries and transcripts show only after your administrator gives you access to your call recordings.
-
 1. In the sidebar, select **History**. Your calls are listed in the content area.
-2. Select the name on the call's row. The call details dialog opens over the list.
+2. Select the call's row. Its details open in a panel right of the list, or in a dialog when the window is narrow.
 3. Read the header: the other person's name or number (or **Unknown**), **Call started at**, **Call duration** and **Direction**. A green direction icon means answered, a red one unanswered.
 4. Optional: For the steps of the call, read **Timeline** under the header or in the right column. It shows only when the call has steps.
 5. Optional: To call back, select the number in parentheses next to the name, or the number in place of a name. The call starts at once.
 6. Optional: If **Save number** shows at the right of the header, select it to [save the number as a contact](../contacts/add-and-edit-contacts.md#save-a-number-as-a-contact).
-7. Select the X icon in the dialog's top right corner, press Escape, or click outside the dialog to close it. The list of calls shows again.
+7. Optional: To see your other calls with this number, select **Calls with this number** in the header, when there are other calls. A wide window lists them in a column beside the call instead.
+8. Optional: Select **Open full call detail** (the expand icon) in the panel header for a larger dialog.
+9. To close a dialog, select its X icon, press Escape, or click outside it.
 
 Related: [Listen to a recording](#listen-to-a-recording), [Add, edit or delete a call note](#add-edit-or-delete-a-call-note), [Call back from the history](browse-call-history.md#call-back-from-the-history), [Ask the assistant about a call](../main-interface/search-and-assistant.md#ask-the-assistant-about-a-call).
 
@@ -28,13 +28,13 @@ Related: [Listen to a recording](#listen-to-a-recording), [Add, edit or delete a
 This needs access to your call recordings, and a recorded call.
 
 1. In the sidebar, select **History**. A recorded call shows **Recorded** next to the name.
-2. Optional: To listen without opening the call, point at its row and select the play icon left of the green call button. Four moving bars show while it plays, and selecting them stops it.
-3. Select the call's row. The call details dialog opens.
-4. Find **Recording** in the right column above **Call notes**, or as a bar along the bottom of the dialog.
-5. Select the round play button at the left end of the controls. The time starts to count, and a pause icon replaces the play icon.
-6. Optional: Once it plays, select a point on the waveform to jump there. The two round arrow buttons right of the play button jump 10 seconds back or forward.
+2. Optional: To listen without opening the call, point at its row and select the play icon left of the green call button. Four moving bars show while it plays.
+3. Select the call's row. Its details open.
+4. Find the recording as a bar in the header or along the bottom of the details, or as a **Recording** card.
+5. Select the round play button at the left end of the controls. A pause icon replaces the play icon.
+6. Optional: Select a point on the waveform to jump there. The two round arrow buttons right of the play button jump 10 seconds back or forward.
 7. Optional: To change the speed, select `1x` right of the time, then a speed from `0.5x` to `2x`.
-8. Optional: In a web browser, select the download icon to save `recording.wav`. It sits at the top right of **Recording**, or at the right end of the bar.
+8. Optional: In a web browser, select the download icon at the right end of the player controls to save `recording.wav`.
 
 Look for the waveform (1), the play button (2), the speed (3) and the download icon (4) in **Recording**.
 
@@ -47,13 +47,13 @@ Related: [Open the details of a call](#open-the-details-of-a-call), [The Recordi
 You can write one note per call, and only you can change or delete it.
 
 1. [Open the details of the call](#open-the-details-of-a-call).
-2. Scroll down to **Call notes**, at the bottom of the dialog or of its right column, above any recording bar.
+2. Find **Call notes** in the details.
 3. Optional: To see who reads notes, select the info icon right of **Call notes**. A box says colleagues who can open the call read them, and the person you spoke with never does.
 4. Choose what to do:
 
    | To | Do this |
    |---|---|
-   | Add a note | Type in the **Add call notes here** box, then select **Save note** below it. Your note shows as a card, and the box disappears. |
+   | Add a note | Type in the **Add call notes here** box, then select **Save note** below it. Your note shows as a card. |
    | Change your note | At the bottom right of your note, select **Edit**. Change the text, then select **Save**. |
    | Delete your note | At the bottom right of your note, select **Delete**. The note disappears at once, with no confirmation and no undo. |
 
@@ -72,12 +72,12 @@ Related: [Read and translate a transcript](#read-and-translate-a-transcript), [T
 
 ## Read and translate a transcript
 
-This needs access to your call recordings, and AI analysis of your company's recorded calls.
+This needs the same access as the AI summary.
 
 1. [Open the details of the call](#open-the-details-of-a-call).
-2. Scroll down to **Transcript** and select **Show transcript**, the wide button under its heading. The conversation opens, with your lines on the right.
+2. Scroll down to **Transcript** and select **Show transcript**. The conversation opens, with your lines on the right.
 3. Optional: If **Translate** shows next to **Hide transcript**, select it to read the translation. **Show original** replaces it and brings back the original.
-4. Optional: To fold the conversation, select **Hide transcript** at the right of the **Transcript** heading. **Show transcript** shows again.
+4. Optional: To fold the conversation, select **Hide transcript**. **Show transcript** shows again.
 
 With that access, look for **Summary** (1) with its thumbs (2), and in an open transcript, **Translate** (3) and **Hide transcript** (4).
 
@@ -106,7 +106,7 @@ The Mac app does not save recordings, and it shows no message.
 
 **Playback error** under the player, or a notice above the list of calls, means the recording did not load or play.
 
-1. Select **Try again** in the notice. For **Playback error**, close the dialog, open the call again and select the play button.
+1. Select **Try again** in the notice. For **Playback error**, open another call, then open this one again and select the play button.
 2. If the message stays, tell your administrator what it says.
 
 ### Your note does not appear
@@ -114,4 +114,4 @@ The Mac app does not save recordings, and it shows no message.
 The note was not saved, and Voxbi Desktop shows no message. Your text is still in the box.
 
 1. Select **Save note** again, or **Save** for a change to your note.
-2. If the note still does not appear, copy your text, close the dialog and open the call again. Paste the text and save it.
+2. If the note still does not appear, copy your text, open another call, then open this one again. Paste the text and save it.

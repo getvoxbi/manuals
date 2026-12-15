@@ -15,7 +15,7 @@ locale: en
 ## Create a Teams meeting
 
 1. In the sidebar, select **Calendar**.
-2. Select **New Request** above the calendar or at the top of the calendar sidebar, then **Meeting** at the top of the dialog. The meeting form shows.
+2. Select **New request** above the calendar or at the top of the calendar sidebar, then **Meeting** at the top of the dialog. The meeting form shows.
 3. In **Add a meeting title** (1), type a title. If you leave it empty, Voxbi names the meeting after you and its date.
 4. Under the title, select the date field and pick the day, then pick the start and end times. For whole days, select **All day** and pick the first and last day instead.
 5. Optional: Select **Teams conference** (2) for a Teams link, **Voxbi conference** for a Voxbi conference link, or both.
@@ -49,21 +49,20 @@ Related: [Create a Teams meeting](#create-a-teams-meeting), [Add a calendar from
 ## Set meeting reminders
 
 1. At the right end of the top bar, select the gray gear icon. The settings dialog opens.
-2. In the list on the left, select **Advanced** (1). In a window narrower than 1050 px, the list shows only icons, and **Advanced** is the gear icon.
-3. In **Event Notifications**, check that **Calendar Notifications** (2) is on. When it is off, the settings under it are hidden.
-4. In **Reminder Time** (3), choose how many minutes before the start you want the reminder.
-5. Optional: To stop the reminder message inside Voxbi, turn off **In-App Notifications**.
-6. In a browser, if a message shows under **Reminder Time**, open your browser's settings for this site and allow notifications. In most browsers, the icon at the left end of the address bar opens them.
+2. In the list on the left, select **Alerts and sounds**. In a window narrower than 1050 px, the list shows only icons.
+3. Under **Meetings**, check that **Meeting reminders** is on. When it is off, the settings under it are hidden.
+4. In **Remind me**, choose how many minutes before the start you want the reminder.
+5. Optional: To stop the reminder message inside Voxbi, turn off **Show in the app**.
+6. Optional: To mute the reminder, turn off **Play a sound**.
+7. In a browser, if **Allow notifications** shows under the settings, select it. If a message says notifications are blocked, open your browser's settings for this site and allow notifications. In most browsers, the icon at the left end of the address bar opens them.
 
-The figure shows the default settings in a narrow window, and its message names an "Enable Notifications" button the card lacks. While the calendar screen is open, a message such as "Upcoming Event in 5 minutes" shows at the bottom right of Voxbi for 4 seconds.
-
-![The Event Notifications card in Settings, Advanced, with all switches on and Reminder Time at 5 minutes, numbered 1 to 3](images/meetings-and-reminders-reminder-settings.svg)
+While the calendar screen is open, a message such as "Upcoming event in 5 minutes" shows at the bottom right of Voxbi for 4 seconds.
 
 Related: [Notifications](../getting-started/permissions.md#notifications), [You get no reminder](#you-get-no-reminder).
 
 ## Troubleshooting
 
-### There is no Meeting button or Event Notifications card
+### There is no Meeting button or Meeting reminders
 
 Your company does not have the Microsoft Teams integration. Ask your administrator to set it up.
 
@@ -72,7 +71,7 @@ Your company does not have the Microsoft Teams integration. Ask your administrat
 Voxbi reminds you only while the calendar screen is open, and only of meetings.
 
 1. In the sidebar, select **Calendar** and keep it open until the reminder time.
-2. Select the gray gear icon at the right end of the top bar, then **Advanced**, and check that **Calendar Notifications** is on.
+2. Select the gray gear icon at the right end of the top bar, then **Alerts and sounds**, and check that **Meeting reminders** under **Meetings** is on.
 3. If your browser blocked notifications, open your browser's settings for this site and allow notifications. In most browsers, the icon at the left end of the address bar opens them.
 4. In a browser, reload Voxbi, then select **Calendar** in the sidebar.
 5. Check that the event is a meeting, not an event from a calendar you added. Those get no reminder.

@@ -28,7 +28,7 @@ locale: en
 
 The request then waits for approval, and the **Home office** box in the left panel lists its date as pending. Select that pending line to show the request under **Waiting for approval**.
 
-Related: [Read your home office balance](#read-your-home-office-balance), [Check your home office days](#check-your-home-office-days), [Request time off](request-time-off.md).
+Related: [Read your home office balance](#read-your-home-office-balance), [Check your home office days](#check-your-home-office-days), [Request time off](request-time-off.md#ask-for-time-off).
 
 ## Read your home office balance
 
@@ -49,7 +49,7 @@ Related: [Request days](#request-days).
 
 ![The Calendar panel with the menu on Home office (1), one request under Waiting for approval (2) and the day tiles listed by month (3).](images/home-office-day-list.svg)
 
-Related: [Cancel a home office request](#cancel-a-home-office-request), [View your calendar and who is off](view-your-calendar.md).
+Related: [Cancel a home office request](#cancel-a-home-office-request), [View your calendar and who is off](view-your-calendar.md#see-who-is-off-or-working-from-home).
 
 ## Cancel a home office request
 
@@ -70,10 +70,10 @@ Ask your administrator.
 
 ### You cannot select a day
 
-You can pick only a day from today on that has hours in your shift. Weekends, public holidays, absence days and home office days whose removal waits for approval stay off.
+You can pick only a day from today on that has hours in your work shift. Weekends, public holidays, absence days and home office days whose removal waits for approval stay off.
 
 1. Select another day.
-2. To check which days you work, see [Find your shifts](schedules.md).
+2. To check which days you work, ask your administrator which work shift you have.
 
 ### Submit request stays off
 

@@ -15,19 +15,19 @@ locale: en
 ## Check your worked hours
 
 1. In the sidebar, select **Attendance**. The bar above the weeks list shows the dates of your running period and **Current period**.
-2. At the top of the left panel, read **Period** (1): your worked time for the whole period, the time your schedule asks, and your overtime.
+2. At the top of the left panel, read **Period** (1): your worked time for the whole period, the time your work shift asks, and your overtime.
 3. Below it, in the week table, find your week. Weeks are listed by number, newest first.
-4. In **Worked** (2), read the time you worked against the time your schedule asks, such as `31h20 / 40h`.
+4. In **Worked** (2), read the time you worked against the time your work shift asks, such as `31h20 / 40h`.
 5. In **Overtime** (3), read the week's overtime, such as `+1h30` or `−8h40`.
 6. Optional: Select a week. The weeks list at the right scrolls to that week's days and timepoints.
 
-The **Period** summary (1) sits above the week table. In a week row, **Worked** (2) shows the time you worked against the time your schedule asks, and **Overtime** (3) shows the week's overtime.
+The **Period** summary (1) sits above the week table. In a week row, **Worked** (2) shows the time you worked against the time your work shift asks, and **Overtime** (3) shows the week's overtime.
 
 ![Left panel of Attendance: the Period summary (1), then the week table with Worked 41h30 of 40h (2) and Overtime +1h30 (3) for Week 50](images/hours-and-overtime-attendance-panel.svg)
 
 The week table counts up to today, today included, even though the bar shows the period's last date. If you worked on days off, **Period** and the selected week show the overtime on **Workdays** and **Days off** apart.
 
-Related: [Check and fix your clock-ins](timepoints-and-corrections.md), [Look at another period](#look-at-another-period).
+Related: [Check and fix your clock-ins](timepoints-and-corrections.md#see-your-clock-ins), [Look at another period](#look-at-another-period).
 
 ## Look at another period
 
@@ -58,13 +58,13 @@ Related: [Your period is missing from the list](#your-period-is-missing-from-the
 
 The lines show in this order: **Preferred decision** (1), **Balance before** (2), **Overtime this period** (3) and **Projected balance** (4). **Paid out** is missing here because no rule pays anything.
 
-![The Overtime block: Preferred decision Not set with a pencil (1), Balance before (2), Overtime this period (3), Projected balance (4), Decide and Convert balance into absence](images/hours-and-overtime-overtime-block.svg)
+![The Overtime block: Preferred decision with a pencil (1), Balance before (2), Overtime this period (3), Projected balance (4) and the Decide button.](images/hours-and-overtime-overtime-block.svg)
 
 Related: [Decide what happens to your overtime](#decide-what-happens-to-your-overtime).
 
 ## Decide what happens to your overtime
 
-1. Select **Decide** (the gavel icon) on the running period's card in the **Overtime decisions** panel. The **Decide** dialog opens with **Pay overtime** selected.
+1. Select **Decide** (the gavel icon) in the **Overtime** block, or on the running period's card in the **Overtime decisions** panel when it is open. The **Decide** dialog opens with **Pay overtime** selected.
 2. Choose an option:
 
    | Option | What happens |
@@ -113,7 +113,7 @@ Related: [Look at another period](#look-at-another-period).
 
 ## Convert overtime to absence
 
-1. In the **Overtime** block, select **Convert balance into absence**. It stays gray until your balance reaches one workday. A workday is the day length your schedule asks most often, or 8 hours.
+1. In the **Overtime** block, select **Convert balance into absence**. It stays gray until your balance reaches one workday. A workday is the day length your work shift asks most often, or 8 hours.
 2. In **Days to convert**, enter whole days, up to the maximum below the field.
 3. Optional: In **Comment**, type a note.
 4. Check **Remaining balance**. You cannot undo a conversion.
@@ -121,7 +121,7 @@ Related: [Look at another period](#look-at-another-period).
 
 Voxbi adds the days to your absence rights and takes the same hours from your overtime balance at once. The conversion books no dates, so request the days off as usual.
 
-Related: [Request time off](../calendar/request-time-off.md).
+Related: [Request time off](../calendar/request-time-off.md#ask-for-time-off).
 
 ## Troubleshooting
 
@@ -146,4 +146,4 @@ Your decision was not saved. A message above the buttons shows only for a proble
 1. If a message shows, change the option or **Hours to pay**, then select **Submit decision** again.
 2. If the dialog stays open, select **Cancel** and ask your administrator.
 
-Related: [Check and fix your clock-ins](timepoints-and-corrections.md), [Request time off](../calendar/request-time-off.md), [Find your shifts](../calendar/schedules.md).
+Related: [Check and fix your clock-ins](timepoints-and-corrections.md#see-your-clock-ins), [Request time off](../calendar/request-time-off.md#ask-for-time-off), [Find your shifts](../calendar/schedules.md#see-your-shifts-this-week).

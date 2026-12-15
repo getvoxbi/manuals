@@ -14,12 +14,12 @@ locale: en
 
 ## Assign an employee to a slot
 
-A slot is a block of time on the schedule.
+A slot is a block of time on the [schedule](glossary:tempus-schedule).
 
 1. In the sidebar, select **Calendar**.
-2. In the side panel, open the menu below **New request**, then select **Schedule** (1). The week grid and the **Manage** list (3) open.
-3. Optional: For another schedule, choose its name in the menu above **Manage** (2).
-4. Optional: For another week, select the left or right arrow above the grid.
+2. In the side panel, open the menu below **New request**, then select **Schedule** (1). The week grid and the **Manage** list (3) open. If the side panel has no **Manage** list, select the three-dot icon above the grid.
+3. Optional: For another schedule, choose its name in the menu above **Manage** (2). Before a schedule is chosen, that menu reads **Select a schedule**.
+4. Optional: For another week, select the left or right arrow above the grid. If one day shows as a timeline, select the week icon at the right of the bar above it.
 5. Select an empty slot (4), a dashed cell with a plus sign that [Add a slot](#add-a-slot) creates. The **Assign employee** dialog opens.
 6. In **Employee**, choose the person.
 7. Optional: Select **Apply to all future occurrences**.
@@ -64,7 +64,7 @@ A save that clashes with another entry or a holiday opens **Assignment conflict*
 2. If a **Schedule warning** appears, read it within 5 seconds. Its save went through.
 3. If it says dates were skipped and you need them, ask your administrator to renew the person's contract or work shift. A warning about an overlap or approved time off needs no action.
 
-Related: [Check a person's attendance and absences](team.md), [View your calendar and who is off](../calendar/view-your-calendar.md).
+Related: [Check a person's attendance and absences](team.md#check-their-absences-and-balance), [View your calendar and who is off](../calendar/view-your-calendar.md#see-who-is-off-or-working-from-home).
 
 ## Send the schedule
 
@@ -80,7 +80,7 @@ Related: [Assign an employee to a slot](#assign-an-employee-to-a-slot).
 
 1. Open the week, as in [steps 1 to 4 above](#assign-an-employee-to-a-slot).
 2. In the **Manage** list, select **Add slot**, or drag over free rows of one day. The **Add slot** dialog opens.
-3. In **Start time** (1), pick the hour, then the minutes. It offers only times inside the schedule's hours, in 5-minute steps.
+3. In **Start time** (1), pick the hour, then the minutes. It offers only times inside the hours of the [schedule](glossary:tempus-schedule), in 5-minute steps.
 4. In **End time** (1), pick the hour, then the minutes.
 5. Optional: Change how the slot repeats, as in steps 1 to 4 of [Repeat a slot](#repeat-a-slot). By default it repeats **Weekly** on **Mon** to **Fri**.
 6. Select **Save**. The slot appears on each of its days.
@@ -94,7 +94,7 @@ Related: [Repeat a slot](#repeat-a-slot), [You do not see Add slot](#you-do-not-
 ## Repeat a slot
 
 1. In the **Add slot** dialog, in **Recurrence** (2), select **One-time**, **Daily**, **Weekly** or **Custom days**. **Weekly** and **Custom days** both repeat every week on the days you select.
-2. Select the slot's days in **Days** (3), which enables only the schedule's days and is hidden for **One-time**. **Daily** takes exactly one day.
+2. Select the slot's days in **Days** (3), which enables only the days of the [schedule](glossary:tempus-schedule) and is hidden for **One-time**. **Daily** takes exactly one day.
 3. In **Start date** (4), choose the first day. A date before today becomes today.
 4. Optional: In **End date** (4), choose the last day.
 5. Select **Save**. The slot appears in the grid on its days.
@@ -104,14 +104,13 @@ Related: [Add a slot](#add-a-slot), [Edit or delete a slot](#edit-or-delete-a-sl
 ## Edit or delete a slot
 
 > [!WARNING]
-> **Delete slot** removes the slot and its assignments, and the assignment dialogs do not ask first.
+> **Delete slot** removes the slot and all its assignments. It deletes at once in the **Assign employee** and **Edit assignment** dialogs, and asks first in **Edit slot**.
 
 1. Open the week, as in [steps 1 to 4 above](#assign-an-employee-to-a-slot).
 2. Right-click the slot or its tile, then select **Edit slot**. The **Edit slot** dialog opens.
 3. Change **Start time**, **End time** or **Days**.
 4. Select **Save**. The slot flashes once in the grid with its new times.
-
-To delete the slot, select **Delete slot**, then **Delete**.
+5. To delete the slot instead, select **Delete slot**, then **Delete**.
 
 Related: [Add a slot](#add-a-slot).
 
@@ -125,7 +124,7 @@ Related: [Add a slot](#add-a-slot).
 6. Optional: In **Day start** and **Day end**, change the hours its slots can use. The dialog opens with 08:00 and 18:00.
 7. Select **Save**. The grid opens on the new schedule.
 
-**Edit schedule** in the same list adds **Active** and **Delete schedule**. A schedule with **Active** cleared stays in the menu and its grid.
+**Edit schedule** in the same list adds **Active** and **Delete schedule**. A [schedule](glossary:tempus-schedule) with **Active** cleared stays in the menu and its grid.
 
 Related: [Add a slot](#add-a-slot).
 
@@ -133,7 +132,7 @@ Related: [Add a slot](#add-a-slot).
 
 ### You do not see Add slot
 
-**Add slot** needs the right to manage schedules and a selected schedule.
+**Add slot** needs the right to manage [schedules](glossary:tempus-schedule) and a selected schedule.
 
 1. If one day shows as a timeline, select the week icon at the right of the bar above it.
 2. If the side panel has no **Manage** list, select the three-dot icon above the grid.
