@@ -53,7 +53,7 @@ Related: [Help a guest from outside the company join](conference-invitations.md#
 1. In the sidebar, select **Conference**.
 2. In the toolbar, right of **Schedule**, select **Show expired**. The button reads **Hide expired**, and your expired rooms appear under **My conferences** with **Expired** on their cards.
 3. On the expired card, select **Renew**, at the card's bottom left. A new room with the same name replaces it and expires 24 hours later.
-4. Select **Hide expired**. On the new card, select **Copy link** and send the new link to everyone you sent the old one to.
+4. If the button still reads **Hide expired**, select it. On the new card, select **Copy link** and send the new link to everyone you sent the old one to.
 
 Related: [Delete a room](#delete-a-room), [Set how long a room lasts](create-a-conference.md#set-when-a-room-expires).
 

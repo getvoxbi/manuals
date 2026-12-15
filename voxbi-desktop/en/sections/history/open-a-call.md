@@ -36,9 +36,9 @@ This needs access to your call recordings, and a recorded call.
 7. Optional: To change the speed, select `1x` right of the time, then a speed from `0.5x` to `2x`.
 8. Optional: In a web browser, select the download icon at the right end of the player controls to save `recording.wav`.
 
-Look for the waveform (1), the play button (2), the speed (3) and the download icon (4) in **Recording**.
+In the **Recording** card, look for the waveform (1), the play button (2), the speed (3) and the download icon (4).
 
-![The Recording section before playback: waveform, play button, speed 1x and the download icon, numbered 1 to 4, above Call notes](images/open-a-call-recording-player-sidebar.svg)
+![The Recording card before playback: waveform, play button, speed 1x and the download icon, numbered 1 to 4](images/open-a-call-recording-player-sidebar.svg)
 
 Related: [Open the details of a call](#open-the-details-of-a-call), [The Recording section is missing](#the-recording-section-is-missing), [Downloading a recording does nothing in the Mac app](#downloading-a-recording-does-nothing-in-the-mac-app).
 
