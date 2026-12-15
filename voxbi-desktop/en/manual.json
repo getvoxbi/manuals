@@ -36,6 +36,8 @@
         "history",
         "calendar",
         "tempus",
+        "attendance",
+        "management",
         "conference",
         "threads",
         "memos",
@@ -415,6 +417,46 @@
             "Set meeting reminders",
             "Troubleshooting"
           ]
+        },
+        {
+          "id": "request-time-off",
+          "title": "Request time off",
+          "status": "written",
+          "summary": "Ask for leave, follow the request, and withdraw or remove it.",
+          "topics": [
+            "Ask for time off",
+            "Read your absence balance",
+            "Check or withdraw a request",
+            "Remove an accepted absence",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "home-office",
+          "title": "Request home office days",
+          "status": "written",
+          "summary": "Request home office days, check your balance, and cancel a request.",
+          "topics": [
+            "Request days",
+            "Read your home office balance",
+            "Check your home office days",
+            "Cancel a home office request",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "schedules",
+          "title": "Find your shifts",
+          "status": "written",
+          "summary": "See the shifts planned for you and move between weeks.",
+          "topics": [
+            "See your shifts this week",
+            "Move between weeks",
+            "Choose another schedule",
+            "Focus on your own shifts",
+            "See who works on a day",
+            "Troubleshooting"
+          ]
         }
       ]
     },
@@ -557,6 +599,65 @@
             "Add a slot to a schedule",
             "Repeat a slot",
             "Edit or delete a slot",
+            "Troubleshooting"
+          ]
+        }
+      ]
+    },
+    "attendance": {
+      "title": "Attendance",
+      "menu": "sidebar > Attendance. Shown after Settings > Experimental > Tempus version is set to v2",
+      "roles": [
+        "user"
+      ],
+      "chapters": [
+        {
+          "id": "timepoints-and-corrections",
+          "title": "Check and fix your clock-ins",
+          "status": "written",
+          "summary": "See your clock-ins, add a timepoint, and ask for corrections.",
+          "topics": [
+            "See your clock-ins",
+            "Request a correction",
+            "Add a timepoint",
+            "Check your corrections",
+            "Withdraw a correction",
+            "Add travel time",
+            "Troubleshooting"
+          ]
+        }
+      ]
+    },
+    "management": {
+      "title": "Management",
+      "menu": "sidebar > Management, shown to a validator or a person who manages schedules. Shown after Settings > Experimental > Tempus version is set to v2",
+      "roles": [
+        "validator"
+      ],
+      "chapters": [
+        {
+          "id": "validations",
+          "title": "Approve or reject requests",
+          "status": "written",
+          "summary": "Approve or reject the requests your team sends you.",
+          "topics": [
+            "Approve or reject a request",
+            "Find the requests waiting for you",
+            "Approve or reject all requests from one person",
+            "Check a correction before you decide",
+            "See a request on the team calendar",
+            "How your turn to decide works",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "team-absence-and-hours",
+          "title": "Check your team's hours and calendar settings",
+          "status": "written",
+          "summary": "See how many hours your team worked, and set the week start and weekends of the team calendar.",
+          "topics": [
+            "Check your team's hours",
+            "Set the week start and weekends of the team calendar",
             "Troubleshooting"
           ]
         }
