@@ -22,26 +22,30 @@ Related: [Schedule a meeting](#schedule-a-room-for-later), [Join a room](find-an
 ## Schedule a meeting {#schedule-a-room-for-later}
 
 1. In the sidebar, select **Conference**, then **Schedule** in the toolbar. A dialog opens with **Conference name** at the top.
-2. Optional: In **Conference name**, type a name of up to 80 characters. An empty name becomes your name followed by `'s meeting`.
-3. Under **When**, pick the date, the start time and the duration. The form starts at the next half hour with `30 min`, in your computer's time zone.
+2. Optional: In **Conference name** (1), type a name of up to 80 characters. An empty name becomes your name followed by `'s meeting`.
+3. Under **When** (2), pick the date, the start time and the duration. The form starts at the next half hour with `30 min`, in your computer's time zone.
 4. Optional: To set the duration yourself, select **Custom** in the duration list and type 5 to 1440 minutes in **Duration in minutes**.
 5. Check that no red text shows under **When**. **Create** stays off while it does.
-6. Select **Create**.
+6. Select **Create** (4).
 
 The dialog closes and **Meeting created** appears with **Copy link**. The room shows under **My conferences**, and its card shows `Starts in` with the time left.
+
+![The Schedule dialog with More options open: Conference name (1), When fields (2), privacy and keep-room options (3) and Create (4).](images/create-a-conference-schedule-options.svg)
 
 Related: [Set how long a room lasts](#set-when-a-room-expires), [The Join button stays off at the start time](#the-join-button-stays-off-at-the-start-time), [Invite colleagues](#invite-colleagues).
 
 ## Invite colleagues
 
 1. In the sidebar, select **Conference**, then **Schedule**.
-2. Select **Participants** and type part of a name or an extension number. The list below the field narrows to matching colleagues.
-3. Select a colleague in the list. A tag with their name appears below the field, and the list stays open.
+2. Select **Participants** (1) and type part of a name or an extension number. The list below the field narrows to matching colleagues.
+3. Select a colleague in the list. A tag (2) with their name appears below the field, and the list stays open.
 4. Repeat for each colleague, then select outside the list to close it.
-5. Optional: To remove a colleague, select the x at the right end of their tag.
+5. Optional: To remove a colleague, select the x at the right end of their tag (2).
 6. Finish the room as in [Schedule a meeting](#schedule-a-room-for-later), from step 3.
 
-Under **Suggested**, select a name to add it in one click. Invited colleagues see the room in their **Conference** list.
+Under **Suggested** (4), select a name to add it in one click. Invited colleagues see the room in their **Conference** list.
+
+![The Participants field (1) in Schedule with a colleague tag (2), a phone number tag with a message icon (3) and the Suggested list (4).](images/create-a-conference-schedule-participants.svg)
 
 Related: [Join from an invitation](conference-invitations.md#join-from-an-invitation), [Add people to a room](manage-a-room.md#add-people-to-a-room), [Check the details of a room](manage-a-room.md#check-the-details-of-a-room).
 

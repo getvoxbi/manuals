@@ -12,10 +12,12 @@ locale: en
 ## View your account information
 
 1. In the top bar, select **Settings** (the gear icon).
-2. In the list on the left, select **Account**.
-3. At the top, check your picture, your name, your email and your extension number.
+2. In the list on the left, select **Account** (1).
+3. At the top, check your picture, your name, your email and your extension number (2).
 
 To change these details or your picture, ask your administrator, the person who manages Voxbi in your company. To sign out, select **Sign out** on this card or at the bottom of the list on the left.
+
+![Settings open on Account, showing Account selected in the left list (1) and the account card with name, email, extension and Sign out (2).](images/account-settings-orient.svg)
 
 Related: [Change your password](#change-your-password), [Sign out](../getting-started/sign-in.md#sign-out).
 
@@ -27,9 +29,11 @@ You need your current password. If you do not know it, see [Reset a forgotten pa
 2. In the list on the left, select **Account**.
 3. In **Security**, select **Change password**.
 4. In **Current password**, type your password.
-5. In **New password**, type at least 8 characters, with one uppercase letter, one lowercase letter and one number. Use only letters without accents, numbers, spaces and these symbols: `$ % . : , ; _ < > | { } ( ) [ ] + * !`.
-6. In **Confirm new password**, type the new password again. "Passwords match" shows under the field.
+5. In **New password**, type at least 8 characters, with one uppercase letter, one lowercase letter and one number (1). Use only letters without accents, numbers, spaces and these symbols: `$ % . : , ; _ < > | { } ( ) [ ] + * !`.
+6. In **Confirm new password**, type the new password again. "Passwords match" (2) shows under the field.
 7. Select **Save password**. The form closes and "Password updated" shows.
+
+![The Security group with Password open: all four rules under Your new password needs checked (1), Passwords match (2) and Save password enabled.](images/account-change-password.svg)
 
 Related: [Sign out](../getting-started/sign-in.md#sign-out), [You cannot sign in with your new password](#you-cannot-sign-in-with-your-new-password).
 

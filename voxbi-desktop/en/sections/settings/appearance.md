@@ -13,9 +13,11 @@ locale: en
 
 1. In the top bar, select **Settings** (the gear icon).
 2. In the list on the left, select **Appearance** (the palette icon).
-3. Under **Theme**, select **Light**, **Dark** or **System**, which follows the light or dark setting of your computer. The colors change at once, and the card you selected has an outline in the accent color.
+3. Under **Theme** (1), select **Light**, **Dark** or **System**, which follows the light or dark setting of your computer. The colors change at once, and the card you selected has an outline in the accent color.
 
 **System** is the default. Voxbi keeps the theme only in the browser or Mac app where you set it.
+
+![Settings > Appearance in default state: Theme on System (1), Text size on Default (2), nine Accent color circles (3) and Colleague cards preview (4).](images/appearance-settings.svg)
 
 Related: [Turn on high contrast](#turn-on-high-contrast), [Open a page, a setting or an action from search](../main-interface/search-and-assistant.md#open-a-page-a-setting-or-an-action-from-search).
 
@@ -34,7 +36,7 @@ Related: [Change the theme](#change-the-theme), [Change the text size](#change-t
 
 1. In the top bar, select **Settings** (the gear icon).
 2. In the list on the left, select **Appearance** (the palette icon).
-3. Under **Text size**, select **Small**, **Default**, **Large** or **Larger**. Text and spacing in the window change size at once, and the card you selected has an outline.
+3. Under **Text size** (2), select **Small**, **Default**, **Large** or **Larger**. Text and spacing in the window change size at once, and the card you selected has an outline.
 
 In the Mac app, the call popup and the other popup windows keep the default size. Voxbi keeps the text size only in the browser or Mac app where you set it.
 
@@ -45,7 +47,7 @@ Related: [Turn on high contrast](#turn-on-high-contrast), [Answer from the call 
 1. In the top bar, select **Settings** (the gear icon).
 2. In the list on the left, select **Appearance** (the palette icon).
 3. Optional: If the circles under **Accent color** are dimmed, select **Light**, **Dark** or **System** under **Theme**. This turns high contrast off, and the circles become available.
-4. Under **Accent color**, select one of the nine color circles. Buttons and links take the new color at once, and a ring shows around the circle you selected.
+4. Under **Accent color** (3), select one of the nine color circles. Buttons and links take the new color at once, and a ring shows around the circle you selected.
 
 Voxbi saves the accent color to your account. When you sign in on another computer or browser, Voxbi uses it there too.
 
@@ -55,8 +57,8 @@ Related: [Change the theme](#change-the-theme), [Turn on high contrast](#turn-on
 
 1. In the top bar, select **Settings** (the gear icon).
 2. In the list on the left, select **Appearance** (the palette icon).
-3. Under **Colleague cards**, select **Big cards** or **Small cards**. The sample card under **Preview** takes that size.
-4. Optional: With **Big cards** selected, turn off **Show avatars** to hide the photos. Small cards have no photos, so the switch is locked while they are selected.
+3. Under **Colleague cards** (4), select **Big cards** or **Small cards**. The sample card under **Preview** takes that size.
+4. Optional: With **Big cards** selected, turn off **Show avatars** (4) to hide the photos. Small cards have no photos, so the switch is locked while they are selected.
 
 These settings change how your colleagues show on the Voxbi page. **Big cards** and **Show avatars** are on by default, and Voxbi saves both to your account.
 

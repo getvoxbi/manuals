@@ -73,7 +73,9 @@ In a browser, if you blocked notifications, the browser does not ask again. Open
 
 On the Mac app, to allow them after you blocked them:
 
-1. Select **Open notification settings** on the **Call banners are not being shown** banner, or from the gear icon > **Alerts and sounds** > **Incoming call banner**. That row is there only while the Mac blocks Voxbi banners.
+1. Select **Open notification settings** on the **Call banners are not being shown** banner, or from the gear icon > **Alerts and sounds** > **Incoming call banner** (1). That row is there only while the Mac blocks Voxbi banners.
+
+   ![The Calls group in Alerts and sounds on Mac with the Incoming call banner row and Open notification settings button marked 1.](images/permissions-incoming-call-banner.svg)
 
 2. In System Settings > Notifications, select Voxbi and switch on Allow notifications.
 3. Choose Banners or Alerts. Alerts stay on screen until you answer.

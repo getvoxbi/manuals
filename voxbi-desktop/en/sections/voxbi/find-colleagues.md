@@ -64,10 +64,12 @@ Related: [Change how the list is displayed](#change-how-the-list-is-displayed), 
 
 1. At the right end of the top bar, select **Settings** (the gear icon).
 2. In the list on the left, select **Appearance**.
-3. Under **Colleague cards**, select **Big cards** or **Small cards**. Small cards show the status icon and name on one line.
-4. Optional: With **Big cards**, turn **Show avatars** off or on.
+3. Under **Colleague cards**, select **Big cards** or **Small cards** (1). Small cards show the status icon and name on one line.
+4. Optional: With **Big cards**, turn **Show avatars** (2) off or on.
 
 On the **Voxbi** page, each card takes the color of the colleague's status, and is gray when they have no status. Big cards show the photo, extension number, status icon and name, plus the return time or location if set.
+
+![Colleague cards in Settings > Appearance: Big cards and Small cards (1), Show avatars on (2), and the Preview card.](images/find-colleagues-appearance-cards.svg)
 
 Related: [Sort the list](#sort-the-list), [Call a colleague](colleague-actions.md#call-a-colleague).
 

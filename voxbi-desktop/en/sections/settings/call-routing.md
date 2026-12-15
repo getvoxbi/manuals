@@ -47,10 +47,12 @@ Related: [Turn a forward off or on](#turn-a-forward-off-or-on), [How forwards wo
 A forward has no end date and keeps working after you close Voxbi Desktop. Nothing in the sidebar or the top bar shows that it is on.
 
 1. In the top bar, select **Settings** (the gear icon). In the list on the left, select **Call routing**.
-2. In **Call forwards**, find the forward by its **When** choice and by where it sends calls.
-3. Select the switch on the forward's row.
+2. In **Call forwards**, find the forward by its **When** choice (1) and by where it sends calls (2).
+3. Select the switch (3) on the forward's row.
 4. If you made one **External** forward for each number in **Caller ID**, turn off each of them. The rows do not show which number each one is for.
 5. Select the switch again to turn the forward back on.
+
+![Call forwards shows Internal (Anna Becker) and External (+442079460912) forwards: When title and badge (1), target (2), switch (3) and trash icon (4).](images/call-routing-forwards-list.svg)
 
 Related: [How forwards work](#how-forwards-work), [Change or delete a forward](#change-or-delete-a-forward), [Turn do not disturb on or off](../main-interface/status-and-do-not-disturb.md#turn-do-not-disturb-on-or-off).
 
@@ -70,11 +72,13 @@ A mobile twinning rings your mobile along with your phones when someone calls yo
 
 1. In the top bar, select **Settings** (the gear icon). In the list on the left, select **Call routing**.
 2. At the right of **Mobile twinnings**, select **Add twinning**. A card titled **New twinning** opens.
-3. In **Dial strategy**, select **GSM only**, a normal call to your mobile. Leave **FMC** off.
-4. In **Phone number**, type your mobile number with the country code, for example `+442079460913`. Spaces are fine.
-5. In **Delay**, select **Simultaneously with extension**, or **After a delay of** and 5 to 30 seconds to answer at your desk first.
-6. Select **Create twinning**.
+3. In **Dial strategy** (1), select **GSM only**, a normal call to your mobile. Leave **FMC** off.
+4. In **Phone number** (2), type your mobile number with the country code, for example `+442079460913`. Spaces are fine.
+5. In **Delay**, select **Simultaneously with extension**, or **After a delay of** (3) and 5 to 30 seconds to answer at your desk first.
+6. Select **Create twinning** (4).
 7. Ask your administrator to apply phone system changes.
+
+![New twinning card in Call routing: FMC off, Dial strategy GSM only (1), mobile number (2), After a delay of 10 seconds (3) and Create twinning (4).](images/call-routing-twinning-form.svg)
 
 Related: [Turn off, change or delete a twinning](#turn-off-change-or-delete-a-twinning), [Your mobile does not ring](#your-mobile-does-not-ring).
 

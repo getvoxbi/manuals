@@ -12,9 +12,9 @@ locale: en
 ## Find a room
 
 1. In the sidebar, select **Conference**. After "Loading conferences...", the content area shows a toolbar and room cards, or "No conferences available" if there are none.
-2. Optional: At the left of the toolbar, type part of the room's name in **Filter conferences...**
+2. Optional: At the left of the toolbar, type part of the room's name in **Filter conferences...** (1).
    Only the cards whose name contains it stay, under **My conferences** and **Other conferences**.
-3. On the room's card, read the line under its name.
+3. On the room's card, read the line under its name (2).
 
 | On the card | What it means |
 |---|---|
@@ -23,6 +23,8 @@ locale: en
 | Avatars and `2 connected` | 2 people are in the room now. Point to it to see their names. |
 
 Rooms with people in them come first in their list. Select a room's name to open its details.
+
+![The Conference page toolbar and room cards: Filter conferences (1), room expiry and connected count (2), Join (3) and Copy link (4).](images/find-and-join-rooms-toolbar-cards.svg)
 
 Related: [Join a room](#join-a-room), [Start a meeting now](create-a-conference.md#create-a-room-that-starts-now), [Check the details of a room](manage-a-room.md#check-the-details-of-a-room).
 
@@ -51,9 +53,11 @@ Related: [Help a guest from outside the company join](conference-invitations.md#
 **Show expired** is there only when you created a room that expired in the last 30 days.
 
 1. In the sidebar, select **Conference**.
-2. In the toolbar, right of **Schedule**, select **Show expired**. The button reads **Hide expired**, and your expired rooms appear under **My conferences** with **Expired** on their cards.
-3. On the expired card, select **Renew**, at the card's bottom left. A new room with the same name replaces it and expires 24 hours later.
+2. In the toolbar, right of **Schedule**, select **Show expired**. The button reads **Hide expired** (1), and your expired rooms appear under **My conferences** with **Expired** on their cards.
+3. On the expired card, select **Renew** (2), at the card's bottom left. A new room with the same name replaces it and expires 24 hours later.
 4. If the button still reads **Hide expired**, select it. On the new card, select **Copy link** and send the new link to everyone you sent the old one to.
+
+![An expired room card with Hide expired active (1), Renew (2) and the Delete trash icon (3).](images/find-and-join-rooms-expired-release.svg)
 
 Related: [Delete a room](#delete-a-room), [Set how long a room lasts](create-a-conference.md#set-when-a-room-expires).
 

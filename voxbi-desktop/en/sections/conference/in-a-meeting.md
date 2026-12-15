@@ -13,13 +13,15 @@ locale: en
 
 1. In the sidebar, select **Conference**, then select **Join** on the card of a room that has started. A card with a preview of your camera opens in the content area.
 2. Allow your camera and microphone if your browser or macOS asks whether Voxbi may use them.
-3. Optional: To use another device, select a device name under the preview, then select a device in the list.
-4. Optional: To join with your microphone or camera off, turn off the switch beside it.
-5. Speak and watch the level bar under the device rows. The text under it changes from "Say something to test your microphone." to "Your microphone is working."
-6. Optional: To hear yourself, select **Test audio** at the right of the level bar and speak. The button now reads **Stop test**, so select it when you are done.
-7. Select **Join** at the bottom right of the card. The meeting opens with a toolbar along its bottom.
+3. Optional: To use another device, select a device name (1) under the preview, then select a device in the list.
+4. Optional: To join with your microphone or camera off, turn off the switch (2) beside it.
+5. Speak and watch the level bar (3) under the device rows. The text under it changes from "Say something to test your microphone." to "Your microphone is working."
+6. Optional: To hear yourself, select **Test audio** (3) at the right of the level bar and speak. The button now reads **Stop test**, so select it when you are done.
+7. Select **Join** (4) at the bottom right of the card. The meeting opens with a toolbar along its bottom.
 
 Voxbi saves the microphone and speaker you pick here as your devices, and the next waiting room opens on them.
+
+![The join card in a browser: device selector (1), device switch (2), level bar with Test audio (3) and Join (4).](images/in-a-meeting-join-card.svg)
 
 Related: [Join a room](find-and-join-rooms.md#join-a-room), [Join from an invitation](conference-invitations.md#join-from-an-invitation).
 

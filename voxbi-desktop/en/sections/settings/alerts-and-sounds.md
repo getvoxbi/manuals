@@ -19,6 +19,8 @@ locale: en
 
 **Second call alert** starts at **None**. Your choices save by themselves and apply on every computer where you sign in to Voxbi.
 
+![Alerts and sounds in the Mac app: Calls with Ringtone Classic, volume 50%, Second call alert None and call popup on, and Action sounds Chime.](images/alerts-and-sounds-default.svg)
+
 Related: [Choose where calls ring](#choose-where-calls-ring), [Choose or turn off action sounds](#turn-action-sounds-on-or-off).
 
 ## Choose where calls ring

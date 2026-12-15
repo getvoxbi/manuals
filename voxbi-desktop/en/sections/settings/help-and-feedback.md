@@ -26,13 +26,15 @@ Related: [Open the user guide](../main-interface/get-around.md#open-the-user-gui
 
 1. In the top bar, select **Settings** (the gear icon). In the list on the left, select **Help and feedback**.
 2. In the **Send feedback** row under **Tell us**, select **Write**. The form opens below the row, and it is already open if you left a draft.
-3. Optional: To keep the app in view, select **Open in side panel**. Settings closes, and the form opens in a side panel.
-4. Type a short title for the bug or idea in **Summary**, the first field of the form. **Send** turns on.
+3. Optional: To keep the app in view, select **Open in side panel** (1). Settings closes, and the form opens in a side panel.
+4. Type a short title for the bug or idea in **Summary** (2), the first field of the form. **Send** turns on.
 5. Optional: In **Details**, below **Summary**, write what happened and what you expected.
-6. Optional: To add up to 3 screenshots, select **Add image** under **Screenshots**, drag images onto the form, or paste one.
+6. Optional: To add up to 3 screenshots, select **Add image** (3) under **Screenshots**, drag images onto the form, or paste one.
 7. Select **Send**. A banner above **Send** shows your ticket number for 5 seconds, for example `Ticket #4821 sent`, and the form clears.
 
 Below **Screenshots**, the form names the email address that gets updates about the ticket. Your summary and details stay in the form until you send them or sign out.
+
+![Send feedback open under Tell us: Hide and Open in side panel (1), empty Summary (2), Details, and Add image under Screenshots (3).](images/help-and-feedback-feedback-form.svg)
 
 Related: [Your feedback could not be sent](#your-feedback-could-not-be-sent), [Get help with a problem](#get-help-with-a-problem).
 
@@ -48,9 +50,9 @@ Related: [Check your version and updates](#check-your-version-and-updates), [The
 ## Check your version and updates
 
 1. In the top bar, select **Settings** (the gear icon). In the list on the left, select **Help and feedback**.
-2. At the top right, read the line that starts with `Voxbi`, for example `Voxbi v2.14.0 · macOS`. The number after `v` is your Voxbi version.
-3. In the Mac app, read the middle part of the line, for example `macOS app 2.1.4`. It is the version of the Mac app on your computer.
-4. Optional: In the Mac app, select **Check for updates** in the **Updates** row under **About**. A message shows in the row.
+2. At the top right, read the line that starts with `Voxbi` (1), for example `Voxbi v2.14.0 · macOS`. The number after `v` is your Voxbi version.
+3. In the Mac app, read the middle part of the line (1), for example `macOS app 2.1.4`. It is the version of the Mac app on your computer.
+4. Optional: In the Mac app, select **Check for updates** (2) in the **Updates** row under **About**. A message shows in the row.
 
 | Message | What to do |
 |---|---|
@@ -59,6 +61,8 @@ Related: [Check your version and updates](#check-your-version-and-updates), [The
 | **Could not check for updates** | Check that your computer is online, then select **Check for updates** again. |
 
 The Mac app also opens the **Update available** dialog when it finds an update by itself.
+
+![Help and feedback in the Mac app: version line in the header (1) and the About group with Updates and Check for updates (2).](images/help-and-feedback-about.svg)
 
 Related: [Update the desktop app](../main-interface/notifications-and-desktop-app.md#update-the-desktop-app), [The update could not be installed](#the-update-could-not-be-installed).
 

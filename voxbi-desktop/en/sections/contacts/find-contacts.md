@@ -57,10 +57,12 @@ Related: [Search your contacts](#search-your-contacts), [Filter contacts by type
 In a contact's details, the green button at the end of each number row calls that number.
 
 1. In the list, select the contact. Its details open to the right of the list.
-2. Under **Phone numbers**, select the green call button at the right end of the number's row. On a contact you can edit with two or more numbers, the gray trash icon left of it removes the number instead.
+2. Under **Phone numbers** (1), select the green call button at the right end of the number's row. On a contact you can edit with two or more numbers, the gray trash icon left of it removes the number instead.
 3. Allow Voxbi to use your microphone when your browser asks on your first call, or macOS asks as the Mac app starts.
 
 A card labeled **Calling** opens at the top right, below the top bar, and a call you were on goes on hold.
+
+![Contact details for Martin Keller: Phone numbers (1), the Block button (2) and Recent calls (3).](images/find-contacts-detail-panel.svg)
 
 Related: [See a contact's recent calls](#see-a-contacts-recent-calls), [Mark a contact as a favorite](#mark-a-contact-as-a-favorite), [Choose the line you call from](../main-interface/make-calls.md#choose-the-line-you-call-from), [Control a call on your deskphone](../main-interface/answer-and-manage-calls.md#control-a-call-on-your-deskphone).
 

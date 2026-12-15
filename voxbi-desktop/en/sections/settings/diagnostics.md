@@ -14,7 +14,7 @@ locale: en
 1. End any call first: a call stops the tests.
 2. In the top bar, select **Settings** (the gear icon). In the list on the left, select **Diagnostics**.
 3. Select **Run tests**, the filled button at the top right. If Voxbi asks for access to your microphone, allow it.
-4. Wait until the headline reads **Everything checks out** or **Something needs attention**.
+4. Wait until the headline reads **Everything checks out** or **Something needs attention** (1).
 5. Select **Test call**, the last tile under **Call checks**, then **Place test call** in its details. The call is silent and shows in your call history.
 6. If **Test call** does not read **Looks good**, or the headline reads **Something needs attention**, see [Fix a problem the tests found](#fix-a-problem-the-tests-found).
 
@@ -24,13 +24,15 @@ Related: [Read the results](#read-the-results), [Microphone](../getting-started/
 
 ## Read the results
 
-After a run, each tested tile reads **Looks good**, **Slow** or **Failed**. **Test call** stays **Ready to check** until you place one.
+After a run, each tested tile reads **Looks good**, **Slow** (2) or **Failed**. **Test call** stays **Ready to check** until you place one.
 
-Select a tile to read what happened. Slow and failed tiles are also listed under **Needs attention**.
+Select a tile to read what happened. Slow and failed tiles are also listed under **Needs attention** (3).
 
-**Call audio route** checks the server that lets call audio cross your router.
+**Call audio route** (2) checks the server that lets call audio cross your router.
 
 **Last call** rates your most recent call on this device as **Good**, **Degraded**, **Poor** or **Not rated**. Select **Call detail** on that row to open the call.
+
+![Settings > Diagnostics after a run: Something needs attention (1), Call checks with Call audio route reading Slow (2) and Needs attention (3).](images/diagnostics-results.svg)
 
 Related: [Fix a problem the tests found](#fix-a-problem-the-tests-found), [Open the details of a call](../history/open-a-call.md#open-the-details-of-a-call), [Read caller details and call quality](../main-interface/answer-and-manage-calls.md#read-caller-details-and-call-quality).
 
@@ -42,11 +44,13 @@ Select the tile that reads **Slow** or **Failed**. If its details show a sentenc
 |---|---|
 | **Network quality** (**Failed**) or **SIP registration** | If the details show **Reconnect**, select it. The result shows under the button. If the tile says the phone system rejected the login, sign out and sign in again. If it says your line setup is missing, tell your administrator. |
 | **Network quality** (**Slow**) | Calls take longer to connect. There is no fix button; select **Run again**. |
-| **Call audio route** | If the details show **Place test call** (**Test again** if you placed one), select it. If **Test call** does not read **Looks good**, select **Use Google's STUN server** under **What you can do**, below **Needs attention**. |
+| **Call audio route** | If the details show **Place test call** (1) (**Test again** if you placed one), select it. If **Test call** does not read **Looks good**, select **Use Google's STUN server** under **What you can do**, below **Needs attention**. |
 | **Microphone** | If access is blocked and the tile's details show **Open system settings**, select it and allow Voxbi. Without that button, follow [Microphone](../getting-started/permissions.md#microphone). If no microphone was found, connect one. Then select **Test audio** in the details. |
 | **Speakers** | Connect a speaker or headset, then select **Audio settings** in the tile's details and choose it. |
 
 **Use Google's STUN server** swaps Voxbi's STUN server for Google's public one, from your next call. To switch back, select **Use our server**, below the **Call checks** tiles. After a fix, select **Run again**.
+
+![The Call audio route tile reading Slow with its details open, showing Why it matters, the server address and Place test call (1).](images/diagnostics-tile-details.svg)
 
 Related: [Copy a report for your administrator](#copy-a-report-for-support), [Sign out](../getting-started/sign-in.md#sign-out).
 

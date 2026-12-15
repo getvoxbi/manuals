@@ -52,10 +52,12 @@ Related: [Switch between week, month and year](../calendar/view-your-calendar.md
 
 1. In the top bar, select **Settings** (the gear icon).
 2. In the list on the left, select **General**.
-3. Under **Startup**, turn **Start at login** off or on. It applies at once.
+3. Under **Startup**, turn **Start at login** (1) off or on. It applies at once.
 4. Optional: After your next sign-in, select the Voxbi icon in the menu bar, then **Open**, to show the window.
 
 While it is on, Voxbi opens in the background when you sign in to your computer.
+
+![Settings open on General in the Mac app, showing Language and region (Language, Date format) and Startup with the Start at login switch (1).](images/general-settings.svg)
 
 Related: [Use the menu bar icon and quit](../main-interface/notifications-and-desktop-app.md#use-the-menu-bar-icon-and-quit).
 

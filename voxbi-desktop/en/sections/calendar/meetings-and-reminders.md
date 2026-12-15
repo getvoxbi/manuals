@@ -50,13 +50,15 @@ Related: [Create a Teams meeting](#create-a-teams-meeting), [Add a calendar from
 
 1. At the right end of the top bar, select the gray gear icon. The settings dialog opens.
 2. In the list on the left, select **Alerts and sounds**. In a window narrower than 1050 px, the list shows only icons.
-3. Under **Meetings**, check that **Meeting reminders** is on. When it is off, the settings under it are hidden.
-4. In **Remind me**, choose how many minutes before the start you want the reminder.
+3. Under **Meetings**, check that **Meeting reminders** (1) is on. When it is off, the settings under it are hidden.
+4. In **Remind me** (2), choose how many minutes before the start you want the reminder.
 5. Optional: To stop the reminder message inside Voxbi, turn off **Show in the app**.
 6. Optional: To mute the reminder, turn off **Play a sound**.
-7. In a browser, if **Allow notifications** shows under the settings, select it. If a message says notifications are blocked, open your browser's settings for this site and allow notifications. In most browsers, the icon at the left end of the address bar opens them.
+7. In a browser, if **Allow notifications** (3) shows under the settings, select it. If a message says notifications are blocked, open your browser's settings for this site and allow notifications. In most browsers, the icon at the left end of the address bar opens them.
 
 While the calendar screen is open, a message such as "Upcoming event in 5 minutes" shows at the bottom right of Voxbi for 4 seconds.
+
+![Meetings under Alerts and sounds: Meeting reminders on (1), Remind me at 5 minutes (2), Show in the app, Play a sound and Allow notifications (3).](images/meetings-and-reminders-alerts-meetings.svg)
 
 Related: [Notifications](../getting-started/permissions.md#notifications), [You get no reminder](#you-get-no-reminder).
 

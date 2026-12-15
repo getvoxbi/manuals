@@ -31,6 +31,8 @@ Related: [Test your microphone and speakers](#test-your-microphone-and-speakers)
 
 The test call is silent and shows in your call history.
 
+![Audio and devices, Devices group: Microphone and Speakers lists on Default with Test microphone and Test speakers, and Test call below them.](images/audio-and-devices-devices.svg)
+
 Related: [Choose your microphone and speaker](#choose-your-microphone-and-speaker), [Choose where calls ring](alerts-and-sounds.md#choose-where-calls-ring), [Run the diagnostic tests](diagnostics.md#run-the-diagnostic-tests).
 
 ## Save a pair of devices {#save-a-pair-of-devices}
@@ -54,11 +56,13 @@ While a pair is active, the top of **Devices** shows its name, or its devices, n
 
 | To | Do this |
 |---|---|
-| Turn a pair off or on | Select the switch at the right of its row. The switch is grayed out while a device of the pair is unplugged. |
-| Change a pair | Select the pencil icon, change the fields, then select **Save pair**. |
-| Delete a pair | Select the trash can icon, then **Delete**. |
+| Turn a pair off or on | Select the switch (1) at the right of its row. The switch is grayed out while a device of the pair is unplugged. |
+| Change a pair | Select the pencil icon (2), change the fields, then select **Save pair**. |
+| Delete a pair | Select the trash can icon (3), then **Delete**. |
 | Put a pair first | Drag its row by an empty spot to the top of the list. |
 | Choose devices by hand again | At the top of **Devices**, select **Disable pairs**. It turns off every pair. |
+
+![Device pairs with Desk headset Active: switch (1), pencil icon (2) and trash can icon (3) on the right of the row, and Create pair below it.](images/audio-and-devices-pair-row.svg)
 
 Related: [Save a pair of devices](#save-a-pair-of-devices), [Choose your microphone and speaker](#choose-your-microphone-and-speaker).
 

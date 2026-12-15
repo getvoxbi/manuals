@@ -14,7 +14,10 @@ locale: en
 You can edit the rooms you created. To reopen an expired room, select **Renew** on its card instead.
 
 1. In the sidebar, select **Conference**.
-2. Under **My conferences**, on the room's card, select the pencil icon (**Edit**) at the card's bottom right. On a narrow card, select the room's name, then **Edit**.
+2. Under **My conferences**, on the room's card, select the pencil icon (**Edit**) (2) at the card's bottom right. On a narrow card, select the room's name, then **Edit**.
+
+   ![A room card under My conferences with the Participants (1), Edit (2) and Delete (3) icons at the bottom right.](images/manage-a-room-card-actions.svg)
+
 3. Optional: Change **Conference name**, up to 80 characters.
 4. Optional: If the dialog has **Start date** (before the room starts), change it and the time next to it.
 5. Optional: Change **Expiration date** and the time next to it.
@@ -26,11 +29,13 @@ Related: [Choose who can see a room](create-a-conference.md#choose-who-can-see-a
 ## Add people to a room
 
 1. In **Conference**, on your room's card, select the **Participants** icon (two people) at the card's bottom right. On a narrow card, select the room's name, then **Participants**.
-2. In **Add participants**, type a colleague's name and select it, or select a name under **Suggested**. Repeat for each person.
+2. In **Add participants** (1), type a colleague's name and select it, or select a name under **Suggested**. Repeat for each person.
 3. Optional: Once the room has started, type a message of up to 200 characters in **Add a message... (optional)**.
-4. Select **Invite**, or **Add** before the room starts. The people join the list below, and the dialog stays open.
+4. Select **Invite** (4), or **Add** before the room starts. The people join the list below, and the dialog stays open.
 
 Once the room has started, each colleague named in "Invite sent to" gets an invitation card with your name, the room name and your message. Messages name who is "Already in the conference" or "Not online right now", and **Add** before it starts sends no card or message.
+
+![The Participants dialog: Add participants (1), Invite again (2), remove button (3) and Invite (4), with Copy link and Suggested.](images/manage-a-room-participants-dialog.svg)
 
 Related: [Join from an invitation](conference-invitations.md#join-from-an-invitation), [Invite someone again](#invite-someone-again), [Invite colleagues](create-a-conference.md#invite-colleagues).
 

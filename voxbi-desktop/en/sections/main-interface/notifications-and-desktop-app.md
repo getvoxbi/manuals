@@ -92,12 +92,14 @@ To change a key, use the key button of the shortcut.
 
 1. In the top bar, select **Settings** (the gear icon), then select **Shortcuts and automation**.
 2. Scroll to **Keyboard shortcuts**.
-3. Select the key button of the shortcut. It reads **Press a key**.
+3. Select the key button (1) of the shortcut. It reads **Press a key**.
 4. Press the new combination, or Escape to cancel. F1 to F12 work alone; a letter or number needs Command, Control, Option or Shift.
 5. If **Not available** appears next to the key button, read the message under the row, then select a key under **Try one of these**.
-6. Optional: Under **In a meeting**, turn **Single-key shortcuts** off or on. They are Space to talk and `?` to show the list of meeting shortcuts.
+6. Optional: Under **In a meeting**, turn **Single-key shortcuts** (2) off or on. They are Space to talk and `?` to show the list of meeting shortcuts.
 
 The key button now shows your new combination, and it works at once.
+
+![Keyboard shortcuts in Settings: shortcut key button (1) and the Single-key shortcuts switch under In a meeting (2).](images/notifications-and-desktop-app-shortcuts-settings.svg)
 
 Related: [Call a number you selected](make-calls.md#call-a-number-you-selected), [Answer or reject an incoming call](answer-and-manage-calls.md#answer-or-reject-an-incoming-call).
 

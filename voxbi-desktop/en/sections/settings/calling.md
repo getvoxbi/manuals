@@ -12,7 +12,7 @@ locale: en
 ## Add a key to your deskphone
 
 1. In the top bar, select **Settings** (the gear icon). In the list on the left, select **Calling**.
-2. Under **Desk phone keys**, select **Add a key**.
+2. Under **Desk phone keys**, select **Add a key** (4).
 3. Optional: In **Position**, select another free key. Numbers continue after the keys under **Lines, set by the phone system**.
 4. In **Type**, select **Extension** to call a colleague or **Speed dial** to call an outside number.
 5. In **Label**, type a name for the key.
@@ -31,12 +31,14 @@ Related: [Change, move or delete a key](#change-move-or-delete-a-key), [A deskph
 
    | To | Do this |
    |---|---|
-   | Change your key | Select **Edit** (the pencil icon), change the form, then select **Save**. |
+   | Change your key | Select **Edit** (the pencil icon) (1), change the form, then select **Save**. |
    | Move your key | Drag the row from any point to another place in the list. |
-   | Delete your key | Select **Delete** (the trash icon), then **Delete** again. |
-   | Replace a key set by a higher level, for you only | Select **Override** (the pencil-in-a-square icon), fill in the form, then select **Add**. |
+   | Delete your key | Select **Delete** (the trash icon) (1), then **Delete** again. |
+   | Replace a key set by a higher level, for you only | Select **Override** (the pencil-in-a-square icon) (2), fill in the form, then select **Add**. |
 
-A row with a lock icon cannot be changed. A row with a warning icon is your key that a higher level replaced, so it does nothing and you can delete it.
+A row with a lock icon (3) cannot be changed. A row with a warning icon is your key that a higher level replaced, so it does nothing and you can delete it.
+
+![Desk phone keys: automatic line, own key with edit and delete icons (1), editable key with Override icon (2), locked key (3) and Add a key (4).](images/calling-desk-phone-keys.svg)
 
 Related: [Add a key to your deskphone](#add-a-key-to-your-deskphone), [A deskphone key does nothing](#a-deskphone-key-does-nothing).
 
