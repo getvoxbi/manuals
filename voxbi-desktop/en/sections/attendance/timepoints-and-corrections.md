@@ -24,7 +24,7 @@ locale: en
 6. Optional: If a row shows several status icons after the time, select them to show each timepoint of that minute.
 7. Optional: For older weeks, select the left arrow in the date bar above the weeks.
 
-Related: [Request a correction](#request-a-correction), Check your hours and decide on overtime, [Attendance is missing from the sidebar](#attendance-is-missing-from-the-sidebar).
+Related: [Request a correction](#request-a-correction), [Check your hours and decide on overtime](hours-and-overtime.md), [Attendance is missing from the sidebar](#attendance-is-missing-from-the-sidebar).
 
 ## Request a correction
 
@@ -83,7 +83,7 @@ Related: [Check your corrections](#check-your-corrections), [Request a correctio
 3. Optional: In the comment field, type a note.
 4. Select **Add travel time**. The message "Travel time added" shows the minutes and the day.
 
-Related: [Travel time is missing or refused](#travel-time-is-missing-or-refused), Check your hours and decide on overtime.
+Related: [Travel time is missing or refused](#travel-time-is-missing-or-refused), [Check your hours and decide on overtime](hours-and-overtime.md).
 
 ## Troubleshooting
 

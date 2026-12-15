@@ -625,6 +625,22 @@
             "Add travel time",
             "Troubleshooting"
           ]
+        },
+        {
+          "id": "hours-and-overtime",
+          "title": "Check your hours and decide on overtime",
+          "status": "written",
+          "summary": "Check your hours and overtime, and decide what happens to overtime.",
+          "topics": [
+            "Check your worked hours",
+            "Look at another period",
+            "Check your overtime balance",
+            "Decide what happens to your overtime",
+            "Set your overtime preference",
+            "See your past decisions",
+            "Convert overtime to absence",
+            "Troubleshooting"
+          ]
         }
       ]
     },
@@ -647,6 +663,37 @@
             "Check a correction before you decide",
             "See a request on the team calendar",
             "How your turn to decide works",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "team",
+          "title": "Check a person's attendance and absences",
+          "status": "written",
+          "summary": "Find a person and check their clock-ins, hours, absences and balance.",
+          "topics": [
+            "Find a person",
+            "Open their page",
+            "Check their clock-ins and hours",
+            "Check their absences and balance",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "edit-schedules",
+          "title": "Plan your team's schedule",
+          "status": "written",
+          "summary": "Add, change and assign schedule slots for your team.",
+          "topics": [
+            "Assign an employee to a slot",
+            "Change or remove an assignment",
+            "Assign several slots at once",
+            "Handle an assignment conflict",
+            "Send the schedule",
+            "Add a slot",
+            "Repeat a slot",
+            "Edit or delete a slot",
+            "Add a schedule",
             "Troubleshooting"
           ]
         },

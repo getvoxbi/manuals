@@ -40,7 +40,7 @@ Related: [Check or withdraw a request](#check-or-withdraw-a-request), [Request h
 
 The overtime line at the bottom of the card is your overtime balance, not your leave.
 
-Related: Check your hours and decide on overtime.
+Related: [Check your hours and decide on overtime](../attendance/hours-and-overtime.md).
 
 ## Check or withdraw a request
 

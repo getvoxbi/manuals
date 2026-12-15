@@ -37,7 +37,7 @@ Related: [Find the requests waiting for you](#find-the-requests-waiting-for-you)
 
 With nothing waiting, the panel opens on **Employees**, and **Requests** reads **All caught up**.
 
-Related: Check a person's attendance and absences, [Request time off](../calendar/request-time-off.md), [Request home office days](../calendar/home-office.md).
+Related: [Check a person's attendance and absences](team.md), [Request time off](../calendar/request-time-off.md), [Request home office days](../calendar/home-office.md).
 
 ## Approve or reject all requests from one person
 
@@ -58,7 +58,7 @@ Related: [Approve or reject a request](#approve-or-reject-a-request).
 5. At the left of the week's header, select **Close**. The team calendar shows again.
 6. On the correction card, select the check or the cross icon, as in [Approve or reject a request](#approve-or-reject-a-request). The card leaves the list.
 
-Related: [Check and fix your clock-ins](../attendance/timepoints-and-corrections.md), Check a person's attendance and absences.
+Related: [Check and fix your clock-ins](../attendance/timepoints-and-corrections.md), [Check a person's attendance and absences](team.md).
 
 ## See a request on the team calendar
 
@@ -68,7 +68,7 @@ Related: [Check and fix your clock-ins](../attendance/timepoints-and-corrections
 
 On the calendar, selecting another person's pending request highlights its card in **Requests**.
 
-Related: [View your calendar and who is off](../calendar/view-your-calendar.md), [Watch your team's absence and hours](team-absence-and-hours.md).
+Related: [View your calendar and who is off](../calendar/view-your-calendar.md), [Check your team's hours and calendar settings](team-absence-and-hours.md).
 
 ## How your turn to decide works
 
@@ -96,7 +96,7 @@ It is not your turn to decide, or you see this request for information only. See
 
 The day is before the current period in which your company counts overtime. There, a correction that changes the time or whether the time is paid is not in **Requests**, and you can only refuse it.
 
-1. Open the person's **Attendance** page at the period of that day, as in Check a person's attendance and absences.
+1. Open the person's **Attendance** page at the period of that day, as in [Check a person's attendance and absences](team.md#check-their-clock-ins-and-hours).
 2. On the correction row of that day, select the cross icon. **Refuse with a comment** opens with an explanation filled in.
 3. Select **Reject**.
 

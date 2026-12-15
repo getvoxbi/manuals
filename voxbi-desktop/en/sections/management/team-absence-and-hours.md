@@ -32,7 +32,7 @@ locale: en
 
 The **Team** row at the bottom adds up the people shown. **Hours** always starts its weeks on Monday.
 
-Related: Check a person's attendance and absences, Check your hours and decide on overtime.
+Related: [Check a person's attendance and absences](team.md), [Check your hours and decide on overtime](../attendance/hours-and-overtime.md).
 
 ## Set the week start and weekends of the team calendar
 

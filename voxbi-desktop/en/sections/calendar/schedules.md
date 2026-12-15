@@ -73,7 +73,7 @@ Related: [Your name is not under Employees](#your-name-is-not-under-employees).
 4. Optional: Check the departments to show under **Departments** in the left panel, or in the menu right of the day title.
 5. To return to the week, select **Grid**. The week grid shows again.
 
-Related: Plan your team's schedule.
+Related: [Plan your team's schedule](../management/edit-schedules.md).
 
 ## Troubleshooting
 
@@ -120,4 +120,4 @@ A checked department hides the schedules of the other departments.
 1. If the left panel lists **Departments**, select **All departments**. If a menu right of the day title lists them, clear every check in it.
 2. If the message stays, select **Grid** and check the week there.
 
-Related: [View your calendar and who is off](view-your-calendar.md), [Request time off](request-time-off.md), Plan your team's schedule.
+Related: [View your calendar and who is off](view-your-calendar.md), [Request time off](request-time-off.md), [Plan your team's schedule](../management/edit-schedules.md).
