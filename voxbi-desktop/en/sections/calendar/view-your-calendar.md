@@ -69,7 +69,7 @@ With two departments chosen in **Departments** (2), the button right of **Compan
 
 ![Company view panel open under the Sales +1 button, with Company, Departments and Show all entries numbered 1 to 3](images/view-your-calendar-vyc-company.svg)
 
-Related: [Ask for time off](../tempus/request-time-off.md#ask-for-time-off), [Request home office days](../tempus/home-office.md#request-home-office-days).
+Related: [Ask for time off](../calendar/request-time-off.md#ask-for-time-off), [Request home office days](../calendar/home-office.md).
 
 ## View a colleague's calendar
 
@@ -82,7 +82,7 @@ If you approve absence, home office or correction requests, you can open the cal
 
 With two or more colleagues, only **Month** view is available and each bar shows a name.
 
-Related: [Open a request in the calendar](../tempus/validations.md#open-a-request-in-the-calendar), [See who is off or working from home](#see-who-is-off-or-working-from-home).
+Related: [Open a request in the calendar](../management/validations.md), [See who is off or working from home](#see-who-is-off-or-working-from-home).
 
 ## Show or hide a calendar
 

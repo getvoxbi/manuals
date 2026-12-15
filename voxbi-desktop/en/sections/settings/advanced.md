@@ -64,7 +64,7 @@ Ringtones and call sounds do not change.
 
 It follows your account to other computers and the web app.
 
-Related: [Change how incoming calls sound](phone.md#change-how-incoming-calls-sound), [Ask for time off](../tempus/request-time-off.md#ask-for-time-off), [Get notified when a colleague is available](../voxbi/colleague-actions.md#get-notified-when-a-colleague-is-available).
+Related: [Change how incoming calls sound](phone.md#change-how-incoming-calls-sound), [Ask for time off](../calendar/request-time-off.md#ask-for-time-off), [Get notified when a colleague is available](../voxbi/colleague-actions.md#get-notified-when-a-colleague-is-available).
 
 ## Control Voxbi from Shortcuts and other apps
 

@@ -34,14 +34,13 @@
         "voxbi",
         "contacts",
         "history",
-        "calendar",
-        "tempus",
-        "attendance",
-        "management",
-        "conference",
-        "threads",
         "memos",
         "queues",
+        "calendar",
+        "management",
+        "attendance",
+        "conference",
+        "threads",
         "settings"
       ]
     }
@@ -455,150 +454,6 @@
             "Choose another schedule",
             "Focus on your own shifts",
             "See who works on a day",
-            "Troubleshooting"
-          ]
-        }
-      ]
-    },
-    "tempus": {
-      "title": "Tempus",
-      "menu": "sidebar > Tempus, then the tabs Overview, Timepoints, Schedules, Overtime, Absences, Home office, Validations, Team",
-      "roles": [
-        "user",
-        "validator"
-      ],
-      "chapters": [
-        {
-          "id": "hours-and-overtime",
-          "title": "Hours and overtime",
-          "status": "published",
-          "summary": "Check your hours, leave and overtime, and decide what happens to overtime.",
-          "roles": [
-            "user"
-          ],
-          "topics": [
-            "Check your worked hours",
-            "Check your overtime balance",
-            "Decide what happens to your overtime",
-            "Set your overtime preference",
-            "Check your leave balance",
-            "Convert overtime to leave days",
-            "Troubleshooting"
-          ]
-        },
-        {
-          "id": "timepoints-and-corrections",
-          "title": "Timepoints and corrections",
-          "status": "published",
-          "summary": "Review your timepoints, add one, and ask for corrections.",
-          "roles": [
-            "user"
-          ],
-          "topics": [
-            "Review your timepoints",
-            "Add a timepoint",
-            "Add travel time",
-            "Ask for a correction",
-            "Check or cancel a correction request",
-            "Troubleshooting"
-          ]
-        },
-        {
-          "id": "schedules",
-          "title": "Schedules",
-          "status": "published",
-          "summary": "Find your shifts in a schedule and move between weeks.",
-          "roles": [
-            "user"
-          ],
-          "topics": [
-            "Find your shifts",
-            "Choose another schedule",
-            "Move between weeks",
-            "Troubleshooting"
-          ]
-        },
-        {
-          "id": "request-time-off",
-          "title": "Request time off",
-          "status": "published",
-          "summary": "Ask for leave, follow the request, and cancel or remove it.",
-          "roles": [
-            "user"
-          ],
-          "topics": [
-            "Ask for time off",
-            "Check your request",
-            "Cancel or remove a request",
-            "Troubleshooting"
-          ]
-        },
-        {
-          "id": "home-office",
-          "title": "Home office",
-          "status": "published",
-          "summary": "Request home office days and check your balance.",
-          "roles": [
-            "user"
-          ],
-          "topics": [
-            "Request home office days",
-            "Select several days at once",
-            "Check your home office days",
-            "Withdraw or remove a home office day",
-            "Troubleshooting"
-          ]
-        },
-        {
-          "id": "validations",
-          "title": "Validations",
-          "status": "published",
-          "summary": "Approve or reject the requests your team sends you.",
-          "roles": [
-            "validator"
-          ],
-          "topics": [
-            "Approve or reject a request",
-            "Approve or reject all home office days of one person",
-            "Check whether it is your turn",
-            "Review a time correction before you decide",
-            "Open a request in the calendar",
-            "Find requests by person",
-            "Troubleshooting"
-          ]
-        },
-        {
-          "id": "team",
-          "title": "Team",
-          "status": "published",
-          "summary": "See your team's timepoints, leave and pending corrections.",
-          "roles": [
-            "validator"
-          ],
-          "topics": [
-            "Find a person on your team",
-            "Open an employee's record",
-            "Review an employee's timepoints and hours",
-            "Check an employee's leave and home office",
-            "Approve or reject corrections and home office days",
-            "Troubleshooting"
-          ]
-        },
-        {
-          "id": "edit-schedules",
-          "title": "Edit schedules",
-          "status": "published",
-          "summary": "Add, change and assign schedule slots for your team.",
-          "roles": [
-            "validator"
-          ],
-          "topics": [
-            "Assign an employee to a slot",
-            "Handle an assignment conflict",
-            "Send the schedule to your team",
-            "Add a slot to a schedule",
-            "Repeat a slot",
-            "Edit or delete a slot",
             "Troubleshooting"
           ]
         }

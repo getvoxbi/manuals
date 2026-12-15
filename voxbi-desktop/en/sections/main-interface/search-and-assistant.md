@@ -34,7 +34,7 @@ Related: [Dial a number](make-calls.md#dial-a-number), [Call a colleague](../vox
 
 **Toggle do not disturb** runs at once, without asking. Check the first round icon at the left of the top bar: it is red while do not disturb is on. It is a moon on a Mac and a circle with a line elsewhere.
 
-Related: [Turn do not disturb on or off](status-and-do-not-disturb.md#turn-do-not-disturb-on-or-off), [Ask for time off](../tempus/request-time-off.md#ask-for-time-off), [A page or setting is missing from the results](#a-page-or-setting-is-missing-from-the-results).
+Related: [Turn do not disturb on or off](status-and-do-not-disturb.md#turn-do-not-disturb-on-or-off), [Ask for time off](../calendar/request-time-off.md#ask-for-time-off), [A page or setting is missing from the results](#a-page-or-setting-is-missing-from-the-results).
 
 ## Open the Voxbi assistant
 

@@ -69,7 +69,7 @@ Related: [View your calendar](../calendar/view-your-calendar.md#switch-between-w
 
 On the Tempus page, ask for time off with **Request absence** on the **Absences** tab. Until someone decides, the absence shows **Pending**.
 
-Related: [Hours and overtime](../tempus/hours-and-overtime.md#check-your-worked-hours), [Timepoints and corrections](../tempus/timepoints-and-corrections.md#review-your-timepoints), [Request time off](../tempus/request-time-off.md#ask-for-time-off).
+Related: [Check your hours and decide on overtime](../attendance/hours-and-overtime.md#check-your-worked-hours), [Check and fix your clock-ins](../attendance/timepoints-and-corrections.md), [Request time off](../calendar/request-time-off.md#ask-for-time-off).
 
 ## Choose where to run Voxbi
 

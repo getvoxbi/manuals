@@ -27,7 +27,7 @@ locale: en
 
 The new status starts now in Tempus, and call queues and call flows use it. Your colleague reads your comment in **Tempus** > **Timepoints**, and you read it with **View employee** in their card menu.
 
-Related: [Nothing happens when you select Change status](#nothing-happens-when-you-select-change-status), [Set your status](../main-interface/status-and-do-not-disturb.md#set-your-status), [Ask for a correction](../tempus/timepoints-and-corrections.md#ask-for-a-correction), [Review an employee's timepoints and hours](../tempus/team.md#review-an-employees-timepoints-and-hours).
+Related: [Nothing happens when you select Change status](#nothing-happens-when-you-select-change-status), [Set your status](../main-interface/status-and-do-not-disturb.md#set-your-status), [Ask for a correction](../attendance/timepoints-and-corrections.md), [Review an employee's timepoints and hours](../management/team.md).
 
 ## Troubleshooting
 
