@@ -37,6 +37,7 @@
         "calendar",
         "tempus",
         "conference",
+        "memos",
         "queues",
         "settings"
       ]
@@ -635,6 +636,47 @@
             "Decline an invitation",
             "Ignore an invitation",
             "Help a guest from outside the company join",
+            "Troubleshooting"
+          ]
+        }
+      ]
+    },
+    "memos": {
+      "title": "Memos",
+      "menu": "sidebar > Memos, after History, marked Beta. Shown when your account can make calls, the company has a memo line and Settings > Experimental > Voice memos is on",
+      "roles": [
+        "user"
+      ],
+      "chapters": [
+        {
+          "id": "record-a-memo",
+          "title": "Record a memo",
+          "status": "written",
+          "summary": "Record a voice memo from Memos, search, the number field or the menu bar, and open the memo when the AI text is ready.",
+          "topics": [
+            "Record from the Memos page",
+            "Record from search, the number field or the menu bar",
+            "Choose the line to record on",
+            "Open a finished memo from the message",
+            "Troubleshooting"
+          ]
+        },
+        {
+          "id": "read-and-edit-memos",
+          "title": "Read and edit memos",
+          "status": "written",
+          "summary": "Read a memo, edit its AI text as Markdown, go back to an earlier version, and keep your memos in order.",
+          "topics": [
+            "Read a memo",
+            "Edit a memo",
+            "Go back to an earlier version",
+            "Rename a memo",
+            "Copy a memo",
+            "Color a memo",
+            "Group memos in a pile",
+            "Arrange your memos",
+            "Search memos",
+            "Delete a memo",
             "Troubleshooting"
           ]
         }
